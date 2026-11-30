@@ -194,51 +194,188 @@ class Transliteration_Shortcodes extends Transliteration
      * @return string Escaped URL, link HTML, or an empty string.
      */
     public function link($attr = []): string
-    {
-        $attr = shortcode_atts([
-            'cyr'  => '',
-            'lat'  => '',
-            'text' => '',
-        ], $attr, 'rstr_link');
+	{
+		$attr = is_array($attr) ? $attr : [];
 
-        $script = Transliteration_Utilities::get_current_script();
-        $url    = trim((string) ($attr[$script] ?? ''));
-        // Accept HTML-escaped ampersands from editor content.
-        $url    = html_entity_decode($url, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+		// Preserve original attributes for custom HTML attributes.
+		$custom_attr = $attr;
 
-        if ($url === '' || preg_match('~[\x00-\x20\x7f<>"\\\\]~', $url)) {
-            return '';
-        }
+		$attr = shortcode_atts([
+			'cyr'  => '',
+			'lat'  => '',
+			'text' => '',
+		], $attr, 'rstr_link');
 
-        $parts = wp_parse_url($url);
-        if ($parts === false || (isset($parts['scheme']) && !in_array(strtolower($parts['scheme']), ['http', 'https'], true))) {
-            return '';
-        }
+		$script = Transliteration_Utilities::get_current_script();
+		$url    = trim((string) ($attr[$script] ?? ''));
 
-        $relative = !isset($parts['scheme']) && strpos($url, '//') !== 0;
-        if (!$relative && !isset($parts['host'])) {
-            return '';
-        }
+		// Accept HTML-escaped ampersands from editor content.
+		$url = html_entity_decode($url, ENT_QUOTES | ENT_HTML5, 'UTF-8');
 
-        // A relative path cannot contain a colon in its first segment.
-        if ($relative && strpos(substr($url, 0, strcspn($url, '/?#')), ':') !== false) {
-            return '';
-        }
+		if ($url === '' || preg_match('~[\x00-\x20\x7f<>"\\\\]~', $url)) {
+			return '';
+		}
 
-        // Check relative references with a leading slash so WordPress preserves their syntax.
-        $url_to_check = $relative ? '/' . $url : $url;
-        if (esc_url_raw($url_to_check, ['http', 'https']) !== $url_to_check) {
-            return '';
-        }
+		$parts = wp_parse_url($url);
 
-        $url = htmlspecialchars($url, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+		if (
+			$parts === false ||
+			(
+				isset($parts['scheme']) &&
+				!in_array(strtolower($parts['scheme']), ['http', 'https'], true)
+			)
+		) {
+			return '';
+		}
 
-        if ($attr['text'] === '') {
-            return $url;
-        }
+		$relative = !isset($parts['scheme']) && strpos($url, '//') !== 0;
 
-        return sprintf('<a href="%s">%s</a>', $url, esc_html($attr['text']));
-    }
+		if (!$relative && !isset($parts['host'])) {
+			return '';
+		}
+
+		// A relative path cannot contain a colon in its first segment.
+		if (
+			$relative &&
+			strpos(substr($url, 0, strcspn($url, '/?#')), ':') !== false
+		) {
+			return '';
+		}
+
+		// Check relative references with a leading slash.
+		$url_to_check = $relative ? '/' . $url : $url;
+
+		if (esc_url_raw($url_to_check, ['http', 'https']) !== $url_to_check) {
+			return '';
+		}
+
+		$url = htmlspecialchars(
+			$url,
+			ENT_QUOTES | ENT_SUBSTITUTE,
+			'UTF-8'
+		);
+
+		// Preserve plain URL output when no link text is provided.
+		if ($attr['text'] === '') {
+			return $url;
+		}
+
+		// Explicitly allowed HTML attributes.
+		$allowed_attributes = [
+			'id',
+			'class',
+			'title',
+			'target',
+			'rel',
+			'download',
+			'hreflang',
+			'lang',
+			'dir',
+			'type',
+			'role',
+			'tabindex',
+			'referrerpolicy',
+		];
+
+		$html_attributes = [];
+
+		foreach ($custom_attr as $name => $value) {
+			if (!is_string($name) || !is_scalar($value)) {
+				continue;
+			}
+
+			$name = strtolower($name);
+
+			// Allow standard attributes and valid data-* or aria-* attributes.
+			if (
+				!in_array($name, $allowed_attributes, true) &&
+				!preg_match('/^(?:data|aria)-[a-z0-9][a-z0-9_-]*$/D', $name)
+			) {
+				continue;
+			}
+
+			$value = (string) $value;
+
+			// Validate attributes with restricted values.
+			switch ($name) {
+				case 'target':
+					if (!in_array($value, [
+						'_blank',
+						'_self',
+						'_parent',
+						'_top',
+					], true)) {
+						continue 2;
+					}
+					break;
+
+				case 'dir':
+					if (!in_array($value, ['ltr', 'rtl', 'auto'], true)) {
+						continue 2;
+					}
+					break;
+
+				case 'tabindex':
+					if (!preg_match('/^-?[0-9]+$/D', $value)) {
+						continue 2;
+					}
+					break;
+
+				case 'referrerpolicy':
+					if (!in_array($value, [
+						'no-referrer',
+						'no-referrer-when-downgrade',
+						'origin',
+						'origin-when-cross-origin',
+						'same-origin',
+						'strict-origin',
+						'strict-origin-when-cross-origin',
+						'unsafe-url',
+					], true)) {
+						continue 2;
+					}
+					break;
+			}
+
+			$html_attributes[$name] = $value;
+		}
+
+		// Prevent reverse tabnabbing for links opened in a new tab.
+		if (($html_attributes['target'] ?? '') === '_blank') {
+			$rel = preg_split(
+				'/\s+/',
+				strtolower(trim($html_attributes['rel'] ?? '')),
+				-1,
+				PREG_SPLIT_NO_EMPTY
+			);
+
+			$rel = array_diff($rel, ['opener']);
+			$rel = array_merge($rel, ['noopener', 'noreferrer']);
+
+			$html_attributes['rel'] = implode(
+				' ',
+				array_unique($rel)
+			);
+		}
+
+		// Escape all attribute values before rendering.
+		$attributes = '';
+
+		foreach ($html_attributes as $name => $value) {
+			$attributes .= sprintf(
+				' %s="%s"',
+				$name,
+				esc_attr($value)
+			);
+		}
+
+		return sprintf(
+			'<a href="%s"%s>%s</a>',
+			$url,
+			$attributes,
+			esc_html($attr['text'])
+		);
+	}
 
     /*
      * Image shortcode
