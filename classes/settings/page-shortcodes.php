@@ -56,9 +56,6 @@
 	<?php printf('<li><code>%1$s</code> - %2$s</li>', 'cyr_caption', esc_html__('(string) Text for Cyrillic link. Default: Cyrillic', 'serbian-transliteration')); ?>
 	<?php printf('<li><code>%1$s</code> - %2$s</li>', 'lat_caption', esc_html__('(string) Text for Latin link. Default: Latin', 'serbian-transliteration')); ?>
 </ul>
-<br><br>
-<?php printf('<p><b>%s</b></p>', esc_html__('This shortcodes work independently of the plugin settings and can be used anywhere within WordPress pages, posts, taxonomies and widgets (if they support it).', 'serbian-transliteration')); ?>
-
 <br>
 <h2 style="margin:0;"><?php esc_html_e('Link for the active script', 'serbian-transliteration'); ?></h2>
 <p><?php esc_html_e('The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing.', 'serbian-transliteration'); ?></p>
@@ -68,3 +65,5 @@
 <p><?php esc_html_e('For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content.', 'serbian-transliteration'); ?></p>
 <p><code class="lang-txt">[<span class="hljs-title">rstr_link</span> <span class="hljs-params"><span class="hljs-keyword">cyr</span>="https://example.com/cyr/files.zip?version=2&amp;view=full#files"</span> <span class="hljs-params"><span class="hljs-keyword">lat</span>="https://example.com/lat/files.zip?version=2&amp;view=full#files"</span> <span class="hljs-params"><span class="hljs-keyword">text</span>="<?php esc_html_e('Download files', 'serbian-transliteration'); ?>"</span> <span class="hljs-params"><span class="hljs-keyword">class</span>="button button-link custom-css"</span> <span class="hljs-params"><span class="hljs-keyword">id</span>="some-link-id"</span>]</code></p>
 <p><?php esc_html_e('Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content.', 'serbian-transliteration'); ?></p>
+<br><br>
+<?php printf('<p><b>%s</b></p>', esc_html__('This shortcodes work independently of the plugin settings and can be used anywhere within WordPress pages, posts, taxonomies and widgets (if they support it).', 'serbian-transliteration')); ?>

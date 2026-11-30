@@ -1,3 +1,13 @@
+= 2.5.19 =
+* Improved and completed translations for all 19 supported languages.
+* Added the [rstr_link] shortcode for script-specific URLs and document links.
+* Updated shortcode documentation.
+
+= 2.5.18 =
+* Fixed incorrect Serbian Latin-to-Cyrillic conversion of the "dz" letter combination.
+* Removed non-Serbian character mappings from the Serbian language scheme.
+* Fixed uppercase digraph transliteration in the Montenegrin language scheme.
+
 = 2.5.17 =
 * Security: Fixed a stored cross-site scripting vulnerability (CVE-2026-136937).
 * Security: Improved HTML attribute integrity and inline transliteration marker handling.
