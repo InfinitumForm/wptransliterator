@@ -1070,9 +1070,8 @@ msgstr "შორტკოდები"
 msgid "PHP Functions"
 msgstr "PHP ფუნქციები"
 
-#: classes/settings.php:88
-msgid "5 stars?"
-msgstr "5 ვარსკვლავი?"
+#~ msgid "5 stars?"
+#~ msgstr "5 ვარსკვლავი?"
 
 #: classes/settings.php:97
 msgid "Transliteration Settings"
@@ -1370,7 +1369,7 @@ msgstr "გამორთულია"
 
 #: classes/settings/page-debug.php:45
 msgid "WordPress multisite"
-msgstr "WordPress multisite"
+msgstr "WordPress-ის მრავალსაიტიანი ქსელი"
 
 #: classes/settings/page-debug.php:50
 msgid "WooCommerce active"
@@ -2168,3 +2167,115 @@ msgstr "მიმდინარე REST მოთხოვნა"
 #: classes/settings/page-debug.php:58
 msgid "Current AJAX request"
 msgstr "მიმდინარე AJAX მოთხოვნა"
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr "ბმული აქტიური დამწერლობისთვის"
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr "კირილიცისთვის გამოიყენება cyr-ის URL, ხოლო ლათინურისთვის — lat-ის URL. თუ არჩეული URL მითითებული არ არის ან არასწორია, მოკლე კოდი არაფერს აჩვენებს."
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr "გვერდებისა და ისეთი ფაილებისთვის, როგორიცაა PDF, DOCX, XLSX და ZIP, გამოიყენეთ ფარდობითი მისამართები ან აბსოლუტური HTTP(S) URL-ები. მხარდაჭერილია მოთხოვნის სტრიქონები და URL-ის ფრაგმენტები."
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr "text-ის გარეშე მოკლე კოდი არჩეულ URL-ს ჩვეულებრივ ტექსტად აჩვენებს. საიტის შიგთავსის ფილტრებმა შეიძლება ამ ტექსტის ტრანსლიტერაცია მოახდინოს."
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr "დაწკაპუნებადი ბმულის შესაქმნელად text-ში მიუთითეთ ბმულის ტექსტი. ჩასვით სრული მოკლე კოდი ბლოკების რედაქტორის „მოკლე კოდის“ ბლოკში ან კლასიკური რედაქტორის შიგთავსში."
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr "ფაილების ჩამოტვირთვა"
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr "ისეთ რედაქტორებში, როგორიცაა Gutenberg, ბმულის URL-ის ველმა შეიძლება მოკლე კოდი კოდირებულ URL-ად შეინახოს. გამოიყენეთ დაწკაპუნებადი ფორმა შიგთავსში, რომელსაც მოკლე კოდების მხარდაჭერა აქვს."
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr "ეს ფუნქცია მოძველებულია და წაიშლება. ჩაანაცვლეთ ის `get_script()` ფუნქციით"
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr "მხარდაჭერა Ko-fi-ით"
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr "გაეცანით WordPress-ის სხვა უფასო დანამატებს, რომლებიც შეიძლება გამოგადგეთ."
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr "შეფასება"
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr "აქტიური ინსტალაციები"
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr "დანამატის ნახვა"
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr "სხვა სასარგებლო დანამატები"
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr "Transliterator-ს სჭირდება PHP-ის mbstring გაფართოება"
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr "Transliterator ვერ უშვებს არჩეულ რეჟიმს"
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr "Transliterator ვერ ტვირთავს არჩეულ ენობრივ შესაბამისობათა ცხრილს"
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr "მრავალბაიტიან სტრიქონებთან სამუშაოდ საჭირო ფუნქციები მიუწვდომელია. Unicode ტექსტის ტრანსლიტერაციისას შეიძლება წარმოიშვას შეცდომა."
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr "სთხოვეთ ჰოსტინგის მომწოდებელს, ამ საიტისთვის ჩართოს PHP-ის mbstring გაფართოება."
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr "არჩეულია Phantom რეჟიმი, თუმცა PHP-ის DOM გაფართოება მიუწვდომელია. ეს რეჟიმი სათანადოდ ვერ გაეშვება."
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr "არჩეულია მხოლოდ WooCommerce-ის რეჟიმი, თუმცა Transliterator ვერ ხედავს გააქტიურებულ WooCommerce-ს. ეს რეჟიმი მიუწვდომელია."
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr "არჩეული ტრანსლიტერაციის რეჟიმი „%s“ მიუწვდომელია. ტრანსლიტერაცია შეიძლება სათანადოდ ვერ გაეშვას."
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr "გადაამოწმეთ Transliterator-ის პარამეტრები და აირჩიეთ ხელმისაწვდომი რეჟიმი"
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr "კონფიგურაციაში მითითებული ენობრივ შესაბამისობათა ცხრილი „%s“ ვერ ჩაიტვირთა. ამ ენისთვის ტრანსლიტერაცია სათანადოდ არ იმუშავებს."
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr "აირჩიეთ ხელმისაწვდომი ენობრივ შესაბამისობათა ცხრილი ან აღადგინეთ დაკარგული ფაილი"
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr "კონფიგურაციის ან თავსებადობის რთული პრობლემების მოგვარებაში პროფესიულ დახმარებას გთავაზობთ"
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
+msgstr "INFINITUM FORM"

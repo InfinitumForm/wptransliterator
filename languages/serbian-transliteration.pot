@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Transliterator\n"
-"POT-Creation-Date: 2026-05-27 21:57+0200\n"
+"POT-Creation-Date: 2026-11-30 16:26+0100\n"
 "PO-Revision-Date: 2023-08-24 13:48+0200\n"
 "Last-Translator: Ivijan-Stefan Stipić <infinitumform@gmail.com>\n"
 "Language-Team: Ivijan-Stefan Stipić <infinitumform@gmail.com>\n"
@@ -942,9 +942,8 @@ msgstr ""
 msgid "PHP Functions"
 msgstr ""
 
-#: classes/settings.php:88
-msgid "5 stars?"
-msgstr ""
+#~ msgid "5 stars?"
+#~ msgstr ""
 
 #: classes/settings.php:97
 msgid "Transliteration Settings"
@@ -1929,4 +1928,116 @@ msgstr ""
 
 #: classes/settings/page-debug.php:58
 msgid "Current AJAX request"
+msgstr ""
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr ""
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr ""
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr ""
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr ""
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr ""
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr ""
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr ""
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr ""
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr ""
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr ""
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr ""
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr ""
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr ""
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr ""
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr ""
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr ""
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr ""
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr ""
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr ""
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr ""
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr ""
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr ""
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr ""
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr ""
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr ""
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr ""
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
 msgstr ""

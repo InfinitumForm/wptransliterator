@@ -1,0 +1,2026 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Transliterator\n"
+"Language: kir\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-11-30 16:26+0100\n"
+"Last-Translator: Transliterator contributors\n"
+"Language-Team: kir\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr "Активдүү жазуу үчүн шилтеме"
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr "Кирилл жазуусунда cyr параметриндеги URL, латын жазуусунда lat параметриндеги URL колдонулат. Тандалган URL жок же жараксыз болсо, кыска код эч нерсе көрсөтпөйт."
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr "Барактар жана PDF, DOCX, XLSX, ZIP сыяктуу файлдар үчүн салыштырмалуу жолдорду же абсолюттук HTTP(S) URL даректерин колдонуңуз. Сурам саптары жана URL фрагменттери колдоого алынат."
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr "text параметри жок болсо, кыска код тандалган URL дарегин жөнөкөй текст катары көрсөтөт. Сайттын мазмун чыпкалары бул текстти транслитерациялашы мүмкүн."
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr "Басууга боло турган шилтеме үчүн анын текстин text параметрине жазыңыз. Толук кыска кодду блок редакторундагы «Кыска код» блогуна же классикалык редактордун мазмунуна чаптаңыз."
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr "Файлдарды жүктөп алуу"
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr "Gutenberg сыяктуу редакторлордогу шилтеменин URL талаасы кыска кодду коддолгон URL катары сакташы мүмкүн. Шилтеме түзүүчү түрүн кыска коддорду колдогон мазмунда колдонуңуз."
+
+#: classes/blocks.php:19
+msgctxt "Block Editor: Script selector"
+msgid "Latin"
+msgstr "Латын жазуусу"
+
+#: classes/blocks.php:22
+msgctxt "Block Editor: Script selector"
+msgid "Cyrillic"
+msgstr "Кирилл жазуусу"
+
+#: classes/blocks.php:45
+msgctxt "Block Editor: Script selector"
+msgid "Script Selector"
+msgstr "Жазууну тандоо"
+
+#: classes/menus.php:34 classes/settings.php:52 classes/settings.php:98
+#: classes/settings.php:362 classes/settings.php:438 classes/settings.php:476
+#: classes/settings.php:514 classes/settings.php:561 classes/settings.php:592
+#: classes/settings.php:630 classes/settings.php:660
+msgid "Transliteration"
+msgstr "Транслитерация"
+
+#: classes/menus.php:49 classes/menus.php:51 classes/settings-fields.php:506
+#: classes/settings-fields.php:582 classes/settings.php:128
+#: classes/settings.php:203 classes/settings/page-functions.php:164
+#: classes/shortcodes.php:38 classes/utilities.php:1292
+#: classes/utilities.php:1677 functions.php:445
+msgid "Latin"
+msgstr "Латын жазуусу"
+
+#: classes/menus.php:50 classes/menus.php:51 classes/settings-fields.php:505
+#: classes/settings-fields.php:583 classes/settings.php:129
+#: classes/settings.php:204 classes/settings/page-functions.php:159
+#: classes/shortcodes.php:37 classes/utilities.php:1293
+#: classes/utilities.php:1681 functions.php:441
+msgid "Cyrillic"
+msgstr "Кирилл жазуусу"
+
+#: classes/menus.php:87
+msgid "Help"
+msgstr "Жардам"
+
+#: classes/menus.php:97
+msgid "Add to Menu"
+msgstr "Менюга кошуу"
+
+#: classes/requirements.php:51
+msgid "Suggested text:"
+msgstr "Сунушталган текст:"
+
+#: classes/settings-fields.php:77
+msgid "Global Settings"
+msgstr "Жалпы Жөндөөлөр"
+
+#: classes/settings-fields.php:92
+msgid "Transliteration Mode"
+msgstr "Транслитерация режими"
+
+#: classes/settings-fields.php:100
+msgid "First visit mode"
+msgstr "Биринчи кирүү режими"
+
+#: classes/settings-fields.php:108
+msgid "Language scheme"
+msgstr "Тил схемасы"
+
+#: classes/settings-fields.php:116
+msgid "Plugin Mode"
+msgstr "Плагин режими"
+
+#: classes/settings-fields.php:135
+msgid "Filters"
+msgstr "Чыпкалар"
+
+#: classes/settings-fields.php:142
+msgid "Transliteration Filters"
+msgstr "Транслитерация чыпкалары"
+
+#: classes/settings-fields.php:171
+msgid "Special Settings"
+msgstr "Атайын жөндөөлөр"
+
+#: classes/settings-fields.php:178
+msgid "Enable cache support"
+msgstr "Кэшти колдоону күйгүзүү"
+
+#: classes/settings-fields.php:231
+msgid "WP Admin"
+msgstr "WP Admin"
+
+#: classes/settings-fields.php:267
+msgid "Media Settings"
+msgstr "Медиа жөндөөлөрү"
+
+#: classes/settings-fields.php:320
+msgid "Search Mode"
+msgstr "Издөө режими"
+
+#: classes/settings-fields.php:333
+msgid "SEO Settings"
+msgstr "SEO жөндөөлөрү"
+
+#: classes/settings-fields.php:361 classes/utilities.php:1598
+msgid "Exclusion"
+msgstr "Өзгөчөлүк"
+
+#: classes/settings-fields.php:510
+msgid "Arabic"
+msgstr "Арапча"
+
+#: classes/settings-fields.php:543
+msgid "Transliteration disabled"
+msgstr "Транслитерация өчүрүлгөн"
+
+#: classes/settings-fields.php:544 classes/settings.php:736
+#: classes/settings/page-shortcodes.php:11 classes/settings/page-tags.php:11
+#: classes/utilities.php:1669
+msgid "Cyrillic to Latin"
+msgstr "Кирилл жазуусунан латын жазуусуна"
+
+#: classes/settings-fields.php:545 classes/settings.php:737
+#: classes/settings/page-shortcodes.php:17 classes/settings/page-tags.php:14
+#: classes/utilities.php:1673
+msgid "Latin to Cyrillic"
+msgstr "Латын жазуусунан кирилл жазуусуна"
+
+#: classes/settings-fields.php:729 classes/settings-fields.php:749
+#: classes/settings-fields.php:769 classes/settings-fields.php:789
+#: classes/settings-fields.php:808 classes/settings-fields.php:827
+#: classes/settings-fields.php:849 classes/settings-fields.php:869
+#: classes/settings-fields.php:888 classes/settings-fields.php:910
+#: classes/settings-fields.php:932 classes/settings-fields.php:978
+#: classes/settings-fields.php:997 classes/settings-fields.php:1059
+#: classes/settings-fields.php:1098 classes/settings.php:740
+#: classes/settings.php:744 classes/settings.php:748 classes/settings.php:752
+#: classes/utilities.php:1657
+msgid "Yes"
+msgstr "Ооба"
+
+#: classes/settings-fields.php:730 classes/settings-fields.php:750
+#: classes/settings-fields.php:770 classes/settings-fields.php:790
+#: classes/settings-fields.php:809 classes/settings-fields.php:828
+#: classes/settings-fields.php:850 classes/settings-fields.php:870
+#: classes/settings-fields.php:889 classes/settings-fields.php:911
+#: classes/settings-fields.php:933 classes/settings-fields.php:979
+#: classes/settings-fields.php:998 classes/settings-fields.php:1060
+#: classes/settings-fields.php:1099 classes/settings.php:741
+#: classes/settings.php:745 classes/settings.php:749 classes/settings.php:753
+#: classes/utilities.php:1661
+msgid "No"
+msgstr "Жок"
+
+#: classes/settings-fields.php:970
+msgid "my-upload-file.jpg"
+msgstr "my-upload-file.jpg"
+
+#: classes/settings-fields.php:1077
+msgid "Transliterate"
+msgstr "Транслитерациялоо"
+
+#: classes/settings-sidebars.php:18 classes/settings/page-credits.php:56
+msgid "Banca Intesa a.d. Beograd"
+msgstr "Banca Intesa a.d. Beograd"
+
+#: classes/settings.php:64 serbian-transliteration.php:188
+msgid "Settings saved."
+msgstr "Ырастоолор сакталды."
+
+#: classes/settings.php:77 classes/settings.php:758
+msgid "Settings"
+msgstr "Жөндөөлөр"
+
+#: classes/settings.php:86 classes/settings.php:237
+msgid "Shortcodes"
+msgstr "Кыска коддор"
+
+#: classes/settings.php:87 classes/settings.php:238
+msgid "PHP Functions"
+msgstr "PHP функциялары"
+
+#: classes/settings.php:97
+msgid "Transliteration Settings"
+msgstr "Транслитерация жөндөөлөрү"
+
+#: classes/settings.php:130 classes/settings.php:205
+msgid "To Latin"
+msgstr "Латын жазуусуна"
+
+#: classes/settings.php:131 classes/settings.php:206
+msgid "To Cyrillic"
+msgstr "Кирилл жазуусуна"
+
+#: classes/settings.php:239
+msgid "Tags"
+msgstr "Тегдер"
+
+#: classes/settings.php:245
+msgid "Transliteration Tool"
+msgstr "Транслитерация куралы"
+
+#: classes/settings.php:246
+msgid "Permalink Tool"
+msgstr "Туруктуу шилтемелер куралы"
+
+#: classes/settings.php:267
+msgid "General Settings"
+msgstr "Жалпы орнотуулар"
+
+#: classes/settings.php:271 classes/settings.php:759
+msgid "Documentation"
+msgstr "Документтер"
+
+#: classes/settings.php:275 classes/settings.php:760
+msgid "Tools"
+msgstr "Аспаптар"
+
+#: classes/settings.php:279 classes/settings.php:761
+msgid "Debug"
+msgstr "Мүчүлүштүктөрдү оңдоо"
+
+#: classes/settings.php:283 classes/settings.php:660 classes/settings.php:762
+#: classes/settings/page-credits.php:60
+msgid "Credits"
+msgstr "Катышуучулар"
+
+#: classes/settings.php:300 classes/settings/page-credits.php:52
+msgid "Support"
+msgstr "Колдоо"
+
+#: classes/settings.php:383 classes/settings.php:392
+msgid "Save Changes"
+msgstr "Өзгөрүүлөрдү сактоо"
+
+#: classes/settings.php:763
+msgid "Rate us"
+msgstr "Бизге баа бериңиз"
+
+#: classes/settings/page-debug.php:29
+msgid "PHP version"
+msgstr "PHP нускасы"
+
+#: classes/settings/page-debug.php:42 classes/settings/page-debug.php:46
+#: classes/settings/page-debug.php:51
+msgid "On"
+msgstr "Күйгүзүү"
+
+#: classes/settings/page-debug.php:42 classes/settings/page-debug.php:46
+#: classes/settings/page-debug.php:51
+msgid "Off"
+msgstr "Өчүрүү"
+
+#: classes/settings/page-debug.php:69
+msgid "Tagline"
+msgstr "Кыска баяндама"
+
+#: classes/settings/page-debug.php:85
+msgid "Encoding for pages and feeds"
+msgstr "Барак жана түрмөк коддоосу"
+
+#: classes/settings/page-debug.php:89
+msgid "Content-Type"
+msgstr "Content-Type"
+
+#: classes/settings/page-permalinks.php:4
+msgid "Warning:"
+msgstr "Көңүл бургула!:"
+
+#: classes/settings/page-shortcodes.php:5 classes/settings/page-tags.php:5
+msgid "Keep exact content"
+msgstr "Мазмунду өзгөртпөй сактоо"
+
+#: classes/settings/page-shortcodes.php:8 classes/settings/page-tags.php:8
+msgid "Skip active transliteration"
+msgstr "Активдүү транслитерацияны өткөрүп жиберүү"
+
+#: classes/settings/page-transliteration.php:13
+msgid "Reset"
+msgstr "Түшүрүү"
+
+#: classes/utilities.php:1621 classes/utilities.php:1635
+msgid "Value"
+msgstr "Маани"
+
+#: classes/utilities.php:1634
+msgid "Key"
+msgstr "Ачкыч"
+
+#: classes/utilities.php:1685
+msgid "Disabled"
+msgstr "Өчүрүлгөн"
+
+#: classes/wp-cli.php:126
+#, php-format
+msgid "%d permalink was successfully transliterated."
+msgid_plural "%d permalinks were successfully transliterated."
+msgstr[0] "%d туруктуу шилтеме ийгиликтүү транслитерацияланды."
+
+#: serbian-transliteration.php:156 serbian-transliteration.php:157
+msgid "Transliterator"
+msgstr "Transliterator"
+
+#: serbian-transliteration.php:236
+msgid "Enable"
+msgstr "Күйгүзүү"
+
+#: serbian-transliteration.php:237
+msgid "Site"
+msgstr "Сайт"
+
+msgid "https://wordpress.org/plugins/serbian-transliteration/"
+msgstr "https://wordpress.org/plugins/serbian-transliteration/"
+
+msgid "Ivijan-Stefan Stipić"
+msgstr "Ivijan-Stefan Stipić"
+
+msgid "https://profiles.wordpress.org/ivijanstefan/"
+msgstr "https://profiles.wordpress.org/ivijanstefan/"
+
+#: classes/settings-sidebars.php:70
+msgid "Contributors"
+msgstr "Өнүктүрүү катышуучулары"
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr "Ko-fi аркылуу колдоо"
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr "Баалоо"
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr "Активдүү орнотуулар"
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr "Плагинди көрүү"
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr "Башка пайдалуу плагиндер"
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
+msgstr "INFINITUM FORM"
+
+#: classes/blocks.php:43
+msgctxt "Block Editor: Script selector"
+msgid "Choose your display type:"
+msgstr "Дисплей түрүңүздү тандаңыз:"
+
+#: classes/blocks.php:47
+msgctxt "Block Editor: Script selector"
+msgid "Inline"
+msgstr "Бир сапта"
+
+#: classes/blocks.php:48
+msgctxt "Block Editor: Script selector"
+msgid "Select"
+msgstr "Тандоо"
+
+#: classes/blocks.php:49
+msgctxt "Block Editor: Script selector"
+msgid "List"
+msgstr "Тизме"
+
+#: classes/blocks.php:50
+msgctxt "Block Editor: Script selector"
+msgid "List items"
+msgstr "Тизме элементтери"
+
+#: classes/blocks.php:53
+msgctxt "Block Editor: Script selector"
+msgid "Separator:"
+msgstr "Бөлгүч:"
+
+#: classes/blocks.php:54
+msgctxt "Block Editor: Script selector"
+msgid "Cyrillic caption:"
+msgstr "Кириллицадагы коштомо жазуу:"
+
+#: classes/blocks.php:55
+msgctxt "Block Editor: Script selector"
+msgid "Latin Caption:"
+msgstr "Латын жазуусу:"
+
+#: classes/debug.php:341
+msgid "undefined"
+msgstr "аныкталбаган"
+
+#: classes/filters.php:129
+msgid "Freelance Jobs - Find or post freelance jobs"
+msgstr "Freelance Jobs - Фриланс жумуштарын табыңыз же жарыялаңыз"
+
+#: classes/filters.php:134
+msgid "Contra Team - A complete hosting solution in one place"
+msgstr "Contra Team - бир жерде толук хостинг чечими"
+
+#: classes/menus.php:90
+msgid ""
+"To insert language script selector just add a relative link after the link's "
+"keyword, example :"
+msgstr "Жазуу тутумунун селекторун киргизүү үчүн жөн гана шилтеменин ачкыч сөзүнөн кийин салыштырмалуу шилтемени кошуңуз, мисалы:"
+
+#: classes/menus.php:91
+msgid "You can also use"
+msgstr "Сиз да колдоно аласыз"
+
+#: classes/menus.php:91
+msgid "for change to Latin or use"
+msgstr "латын тилине өзгөртүү же колдонуу үчүн"
+
+#: classes/menus.php:91
+msgid "for change to Cyrillic"
+msgstr "кириллицага өзгөртүү үчүн"
+
+#: classes/menus.php:118
+#, php-format
+msgid ""
+"The name of this navigation is written by always putting the Latin name "
+"first, then the Cyrillic one second, separated by the sign %s"
+msgstr "Бул навигациянын аталышы ар дайым биринчи латын атын, андан кийин кириллицаны бир секунда коюу менен жазылат, %s белгиси менен бөлүнөт."
+
+#: classes/menus.php:119
+msgid "Example: Latinica | Ћирилица"
+msgstr "Мисал: Latinica | Ћирилица"
+
+#: classes/menus.php:120
+msgid "Note that the white space around them will be cleared."
+msgstr "Алардын тегерегиндеги ак боштук тазаланып кетерин эске алыңыз."
+
+#: classes/notifications.php:158
+#, php-format
+msgid ""
+"You have been using <b> %1$s </b> plugin for a while. We hope you liked it!"
+msgstr "Сиз бир аздан бери <b> %1$s</b> плагинин колдонуп жатасыз. Сизге жакты деп ишенебиз!"
+
+#: classes/notifications.php:158
+msgid ""
+"Please give us a quick rating, it works as a boost for us to keep working on "
+"the plugin!"
+msgstr "Сураныч, бизге тез баа бериңиз, бул плагиндин үстүндө иштөөнү улантууга жардам берет!"
+
+#: classes/notifications.php:158
+msgid "Rate Now!"
+msgstr "Азыр баалаңыз!"
+
+#: classes/notifications.php:158
+msgid "I've already done that!"
+msgstr "Мен муну эчак эле жасадым!"
+
+#: classes/notifications.php:177
+#, php-format
+msgid ""
+"Hey there! It's been a while since you've been using the <b> %1$s </b> plugin"
+msgstr "Салам! <b> %1$s</b> плагинин колдонуп жатканыңызга бир топ убакыт болду"
+
+#: classes/notifications.php:182
+#, php-format
+msgid ""
+"I'm glad to hear you're enjoying the plugin. I've put a lot of time and "
+"effort into ensuring that your website runs smoothly. If you're feeling "
+"generous, how about %s for my hard work? 😊"
+msgstr "Плагин сизге жакканды укканыма кубанычтамын. Мен сиздин веб-сайтыңыздын үзгүлтүксүз иштешин камсыз кылуу үчүн көп убакыт жана күч жумшадым. Эгер өзүңүздү берешен сезип жатсаңыз, менин оор эмгегим үчүн %s жөнүндө эмне айтууга болот? 😊"
+
+#: classes/notifications.php:183
+msgid "treating me to a coffee"
+msgstr "мени кофе менен сыйлап жатат"
+
+#: classes/notifications.php:186 classes/notifications.php:213
+#, php-format
+msgid "Or simply %s forever."
+msgstr "Же жөн гана %s түбөлүккө."
+
+#: classes/notifications.php:187 classes/notifications.php:214
+msgid "hide this message"
+msgstr "бул билдирүүнү жашырат"
+
+#: classes/notifications.php:200
+#, php-format
+msgid ""
+"Hey there! It's been a while since you've been using the <b>%1$s</b> plugin"
+msgstr "Салам! <b>%1$s</b> плагинин колдонуп жатканыңызга бир топ убакыт болду"
+
+#: classes/notifications.php:204
+msgid ""
+"I'm really happy to see this plugin being useful for your website. If you "
+"ever feel like giving back, here's one way to do it."
+msgstr "Бул плагиндин веб-сайтыңыз үчүн пайдалуу экенин көргөнүмө абдан кубанычтамын. Кайтарууну кааласаңыз, муну жасоонун бир жолу."
+
+#: classes/notifications.php:206
+msgid "Bank account (Banca Intesa a.d. Beograd):"
+msgstr "Банк эсеби (Banca Intesa a.d. Beograd):"
+
+#: classes/notifications.php:210
+msgid "Every little bit helps, and I truly appreciate it! ❤️"
+msgstr "Ар бир кичинекей нерсе жардам берет жана мен аны чындап баалайм! ❤️"
+
+#: classes/notifications.php:228
+#, php-format
+msgid "Find Work or %1$s in Serbia, Bosnia, Croatia, and Beyond!"
+msgstr "Жумуш табыңыз же %1$s Сербия, Босния, Хорватия жана андан тышкары!"
+
+#: classes/notifications.php:228
+#, php-format
+msgid ""
+"Visit %2$s to connect with skilled professionals across the region. Whether "
+"you need a project completed or are looking for work, our platform is your "
+"gateway to successful collaboration."
+msgstr "Аймак боюнча дасыккан адистер менен байланышуу үчүн %2$s сайтына баш багыңыз. Аяктаган долбоор керекпи же жумуш издеп жатасызбы, биздин платформа ийгиликтүү кызматташуунун дарбазасы болуп саналат."
+
+#: classes/notifications.php:229
+msgid "Hire Top Freelancers"
+msgstr "Мыкты фрилансерлерди жалдоо"
+
+#: classes/notifications.php:230
+msgid "Freelance Jobs"
+msgstr "Эркин иштөө боюнча жумуштар"
+
+#: classes/notifications.php:231
+msgid "Join us today!"
+msgstr "Бүгүн бизге кошулуңуз!"
+
+#: classes/requirements.php:47
+msgid ""
+"This plugin uses cookies and should be listed in your Privacy Policy page to "
+"prevent privacy issues."
+msgstr "Бул плагин кукилерди колдонот жана купуялык маселелерин алдын алуу үчүн Купуялык саясаты бетиңизде көрсөтүлүшү керек."
+
+#: classes/requirements.php:54
+#, php-format
+msgid "This website uses the %1$s plugin to transliterate content."
+msgstr "Бул веб-сайт мазмунду транслитерациялоо үчүн %1$s плагинин колдонот."
+
+#: classes/requirements.php:59
+msgid ""
+"This is a simple and easy add-on with which this website translates content "
+"from Cyrillic to Latin and vice versa. This transliteration plugin also "
+"supports special shortcodes and functions that use cookies to specify the "
+"language script."
+msgstr "Бул веб-сайт мазмунду кириллицадан латынга жана тескерисинче которгон жөнөкөй жана оңой кошумча. Бул транслитерация плагини ошондой эле жазуу тутумун көрсөтүү үчүн кукилерди колдонгон атайын кыска коддорду жана функцияларды колдойт."
+
+#: classes/requirements.php:62
+#, php-format
+msgid ""
+"These cookies do not affect your privacy because they are not intended for "
+"tracking and analytics. These cookies can have only two values: \"%1$s\" or "
+"\"%2$s\"."
+msgstr "Бул кукилер сиздин купуялыгыңызга таасирин тийгизбейт, анткени алар көз салуу жана аналитика үчүн арналган эмес. Бул кукилер эки гана мааниге ээ болушу мүмкүн: \"%1$s\" же \"%2$s\"."
+
+#: classes/requirements.php:97
+#, php-format
+msgid "Important upgrade notice for the version %s:"
+msgstr "%s версиясы үчүн маанилүү жаңыртуу эскертүүсү:"
+
+#: classes/requirements.php:112
+msgid ""
+"NOTE: Before doing the update, it would be a good idea to backup your "
+"WordPress installations and settings."
+msgstr "ЭСКЕРТҮҮ: Жаңыртуудан мурун, WordPress орнотууларыңыздын жана жөндөөлөрүңүздүн камдык көчүрмөсүн алуу жакшы болмок."
+
+#: classes/requirements.php:151
+#, php-format
+msgid ""
+"The %1$s cannot run on PHP versions older than PHP %2$s. Please contact your "
+"host and ask them to upgrade."
+msgstr "%1$s PHP %2$s караганда эски PHP версияларында иштей албайт. Сураныч, хостуңуз менен байланышыңыз жана алардан жаңыртууну сураныңыз."
+
+#: classes/requirements.php:160
+msgid "Transliteration plugin requires attention:"
+msgstr "Транслитерация плагини көңүл бурууну талап кылат:"
+
+#: classes/requirements.php:162
+#, php-format
+msgid ""
+"Your plugin works under Only WooCoomerce mode and you need to %s because "
+"WooCommerce is no longer active."
+msgstr "Плагиниңиз WooCoomerce гана режиминде иштейт жана сизге %s керек, анткени WooCommerce мындан ары жигердүү эмес."
+
+#: classes/requirements.php:163
+msgid "update your settings"
+msgstr "орнотууларыңызды жаңыртыңыз"
+
+#: classes/requirements.php:174
+msgid ""
+"Transliteration plugin requires a Multibyte String PHP extension (mbstring)."
+msgstr "Транслитерация плагини көп байт сап PHP кеңейтүүсүн (mbstring) талап кылат."
+
+#: classes/requirements.php:176
+#, php-format
+msgid "Without %s you will not be able to use this plugin."
+msgstr "%s болбосо, бул плагинди колдоно албайсыз."
+
+#: classes/requirements.php:177
+msgid "Multibyte String Installation"
+msgstr "Көп байт сап орнотуу"
+
+#: classes/requirements.php:177
+msgid "this PHP extension"
+msgstr "бул PHP кеңейтүүсү"
+
+#: classes/requirements.php:200
+#, php-format
+msgid ""
+"The %1$s cannot run on WordPress versions older than %2$s. Please update "
+"your WordPress installation."
+msgstr "%1$s %2$s караганда эски WordPress версияларында иштей албайт. Сураныч, WordPress орнотууңузду жаңыртыңыз."
+
+#: classes/settings-fields.php:84
+msgid "My site is"
+msgstr "Менин сайтым"
+
+#: classes/settings-fields.php:124
+msgid "Force transliteration permalinks to latin"
+msgstr "Транслитерация туруктуу шилтемелерин латын тилине мажбурлоо"
+
+#: classes/settings-fields.php:150
+msgid ""
+"Exclude Latin words that you do not want to be transliterated to the "
+"Cyrillic."
+msgstr "Кириллицага транслитерациялангыңыз келбеген латын сөздөрдү кошпоңуз."
+
+#: classes/settings-fields.php:158
+msgid ""
+"Exclude Cyrillic words that you do not want to be transliterated to the "
+"Latin."
+msgstr "Латынга транслитерация кылгыңыз келбеген кириллица сөздөрдү кошпоңуз."
+
+#: classes/settings-fields.php:186
+msgid "Force widget transliteration"
+msgstr "Виджет транслитерациясын мажбурлоо"
+
+#: classes/settings-fields.php:194
+msgid "Force e-mail transliteration"
+msgstr "E-mail транслитерациясын мажбурлоо"
+
+#: classes/settings-fields.php:202
+msgid "Force transliteration for WordPress REST API"
+msgstr "WordPress REST API үчүн транслитерациялоону мажбурлоо"
+
+#: classes/settings-fields.php:210
+msgid "Force transliteration for AJAX calls"
+msgstr "AJAX чалуулары үчүн транслитерациялоону мажбурлаңыз"
+
+#: classes/settings-fields.php:210 classes/settings-fields.php:218
+msgid "EXPERIMENTAL"
+msgstr "ЭКСПЕРИМЕНТАЛДЫК"
+
+#: classes/settings-fields.php:218
+msgid "JavaScript Dynamic Transliteration"
+msgstr "JavaScript Динамикалык транслитерация"
+
+#: classes/settings-fields.php:238
+msgid "WP-Admin transliteration"
+msgstr "WP-Admin транслитерациясы"
+
+#: classes/settings-fields.php:246
+msgid "Allow Cyrillic Usernames"
+msgstr "Кириллицадагы колдонуучу аттарга уруксат берүү"
+
+#: classes/settings-fields.php:254
+msgid "Allow Admin Tools"
+msgstr "Администратор куралдарына уруксат берүү"
+
+#: classes/settings-fields.php:274
+msgid "Transliterate filenames to latin"
+msgstr "Файл атын латынчага транслитерациялоо"
+
+#: classes/settings-fields.php:282
+msgid "Filename delimiter"
+msgstr "Файл атын бөлгүч"
+
+#: classes/settings-fields.php:295
+msgid "WordPress Search"
+msgstr "WordPress Издөө"
+
+#: classes/settings-fields.php:302
+msgid "Enable search transliteration"
+msgstr "Издөө транслитерациясын иштетүү"
+
+#: classes/settings-fields.php:311
+msgid "Fix Diacritics"
+msgstr "Диакритиканы оңдоо"
+
+#: classes/settings-fields.php:340
+msgid "Parameter URL selector"
+msgstr "Параметр URL тандагыч"
+
+#: classes/settings-fields.php:348
+msgid "RSS transliteration"
+msgstr "RSS транслитерациясы"
+
+#: classes/settings-fields.php:371
+#, php-format
+msgid "Language: %s"
+msgstr "Тил: %s"
+
+#: classes/settings-fields.php:394
+msgid "Misc."
+msgstr "Башка."
+
+#: classes/settings-fields.php:401
+msgid "Enable body class"
+msgstr "Дене классын иштетүү"
+
+#: classes/settings-fields.php:409
+msgid "Theme Support"
+msgstr "Теманы колдоо"
+
+#: classes/settings-fields.php:426
+msgid "Support the Project"
+msgstr "Долбоорду колдоо"
+
+#: classes/settings-fields.php:437
+msgid "Contributors & Developers"
+msgstr "салым кошуучулар жана иштеп чыгуучулар"
+
+#: classes/settings-fields.php:451
+msgid ""
+"This setting determines the mode of operation for the Transliteration plugin."
+msgstr "Бул жөндөө Transliteration плагининин иштөө режимин аныктайт."
+
+#: classes/settings-fields.php:452
+msgid ""
+"Carefully choose the option that is best for your site and the plugin will "
+"automatically set everything you need for optimal performance."
+msgstr "Сайтыңызга эң ылайыктуу вариантты кылдаттык менен тандаңыз жана плагин оптималдуу иштөө үчүн сизге керектүү нерселердин баарын автоматтык түрдө орнотот."
+
+#: classes/settings-fields.php:457
+msgid ""
+"This section contains filters for exclusions, allowing you to specify "
+"content that should be excluded from transliteration, and also includes a "
+"filter to disable certain WordPress filters related to transliteration."
+msgstr "Бул бөлүм транслитерациядан алынып салынышы керек болгон мазмунду көрсөтүүгө мүмкүндүк берүүчү чыпкаларды камтыйт, ошондой эле транслитерацияга байланыштуу айрым WordPress чыпкаларын өчүрүү үчүн чыпканы камтыйт."
+
+#: classes/settings-fields.php:462
+msgid ""
+"These are special settings that can enhance transliteration and are used "
+"only if you need them."
+msgstr "Бул транслитерацияны өркүндөтө турган атайын орнотуулар жана алар керек болгондо гана колдонулат."
+
+#: classes/settings-fields.php:467
+msgid "These settings apply to the administrative part."
+msgstr "Бул орнотуулар административдик бөлүккө колдонулат."
+
+#: classes/settings-fields.php:472
+msgid "Upload, view and control media and files."
+msgstr "Медиа жана файлдарды жүктөө, көрүү жана көзөмөлдөө."
+
+#: classes/settings-fields.php:477
+msgid ""
+"Our plugin also has special SEO options that are very important for your "
+"project."
+msgstr "Биздин плагинде сиздин долбооруңуз үчүн абдан маанилүү болгон атайын SEO параметрлери бар."
+
+#: classes/settings-fields.php:482
+msgid ""
+"Within this configuration section, you have the opportunity to customize "
+"your experience by selecting the particular languages for which you wish to "
+"turn off the transliteration function. This feature is designed to give you "
+"greater control and adaptability over how the system handles "
+"transliteration, allowing you to disable it for specific languages based on "
+"your individual needs or preferences."
+msgstr "Бул конфигурация бөлүмүндө транслитерация функциясын өчүргүңүз келген тилдерди тандоо менен тажрыйбаңызды ыңгайлаштыруу мүмкүнчүлүгүңүз бар. Бул функция сиздин жеке муктаждыктарыңызга же каалоолоруңузга жараша белгилүү бир тилдер үчүн аны өчүрүүгө мүмкүндүк берип, система транслитерацияны кантип иштетээрин көбүрөөк көзөмөлдөө жана ыңгайлаштыруу үчүн иштелип чыккан."
+
+#: classes/settings-fields.php:487
+msgid ""
+"Various interesting settings that can be used in the development of your "
+"project."
+msgstr "Долбооруңузду иштеп чыгууда колдонула турган ар кандай кызыктуу орнотуулар."
+
+#: classes/settings-fields.php:495
+msgid ""
+"This setting determines the search mode within the WordPress core depending "
+"on the type of language located in the database."
+msgstr "Бул жөндөө маалымат базасында жайгашкан тилдин түрүнө жараша WordPress өзөгүндөгү издөө режимин аныктайт."
+
+#: classes/settings-fields.php:496
+msgid ""
+"The search type setting is mostly experimental and you need to test each "
+"variant so you can get the best result you need."
+msgstr "Издөө түрүнүн жөндөөсү негизинен эксперименталдык жана сизге керектүү эң жакшы натыйжаны алуу үчүн ар бир вариантты сынап көрүү керек."
+
+#: classes/settings-fields.php:512
+msgid "Armenian"
+msgstr "армян"
+
+#: classes/settings-fields.php:528
+msgid ""
+"Define whether your primary alphabet on the site is Latin or Cyrillic. If "
+"the primary alphabet is Cyrillic then choose Cyrillic. If it is Latin, then "
+"choose Latin. This option is crucial for the plugin to work properly."
+msgstr "Сайттагы негизги алфавитиңиз латын же кириллица экенин аныктаңыз. Эгерде негизги алфавит кириллица болсо, анда кириллицаны тандаңыз. Латын болсо, анда латынчаны тандаңыз. Бул параметр плагиндин туура иштеши үчүн абдан маанилүү."
+
+#: classes/settings-fields.php:530
+msgid "Define whether your primary alphabet on the site."
+msgstr "Сайттын негизги жазуусун тандаңыз."
+
+#: classes/settings-fields.php:551
+msgid "Arabic to Latin"
+msgstr "Арабчадан Латынчага"
+
+#: classes/settings-fields.php:552
+msgid "Latin to Arabic"
+msgstr "Латындан арабчага"
+
+#: classes/settings-fields.php:554
+msgid "Armenian to Latin"
+msgstr "Армяндан Латынчага"
+
+#: classes/settings-fields.php:555
+msgid "Latin to Armenian"
+msgstr "Латындан армянчага"
+
+#: classes/settings-fields.php:573
+msgid ""
+"This option determines the global transliteration of your web site. If you "
+"do not want to transliterate the entire website and use this plugin for "
+"other purposes, disable this option. This option does not affect to the "
+"functionality of short codes and tags."
+msgstr "Бул параметр веб-сайтыңыздын глобалдык транслитерациясын аныктайт. Эгер сиз веб-сайтты толугу менен транслитерациялоону жана бул плагинди башка максаттарда колдонууну каалабасаңыз, бул параметрди өчүрүңүз. Бул параметр кыска коддордун жана тегдердин иштөөсүнө таасирин тийгизбейт."
+
+#: classes/settings-fields.php:593
+msgid ""
+"This option determines the type of language script that the visitors sees "
+"when they first time come to your site."
+msgstr "Бул параметр коноктор сиздин сайтка биринчи жолу киргенде көрө турган жазуу системасынын түрүн аныктайт."
+
+#: classes/settings-fields.php:602
+msgid "Automatical"
+msgstr "Автоматтык"
+
+#: classes/settings-fields.php:623
+msgid ""
+"This option defines the language script. Automatic script detection is the "
+"best way but if you are using a WordPress installation in a language that "
+"does not match the scripts supported by this plugin, then choose on which "
+"script you want the transliteration to be performed."
+msgstr "Бул параметр жазуу системасын аныктайт. Автоматтык түрдө скрипт аныктоо эң жакшы жол, бирок сиз WordPress орнотуусун бул плагин колдогон скрипттерге дал келбеген тилде колдонуп жатсаңыз, транслитерацияны кайсы скриптте аткаргыңыз келгенин тандаңыз."
+
+#: classes/settings-fields.php:649
+msgid ""
+"This option configures the operating mode of the entire plugin and affects "
+"all aspects of the site related to transliteration. Each mode has its own "
+"set of filters, which are activated based on your specific needs. It's "
+"important to take the time to review and customize these settings according "
+"to your preferences."
+msgstr "Бул параметр бүт плагиндин иштөө режимин конфигурациялайт жана транслитерацияга байланыштуу сайттын бардык аспектилерине таасир этет. Ар бир режимде сиздин өзгөчө муктаждыктарыңызга жараша иштетилген өзүнүн чыпкалары бар. Бул жөндөөлөрдү өз каалооңузга жараша карап чыгууга жана ыңгайлаштырууга убакыт бөлүү маанилүү."
+
+#: classes/settings-fields.php:651
+msgid ""
+"Forced transliteration can sometimes cause problems if Latin is translated "
+"into Cyrillic in pages and posts. To this combination must be approached "
+"experimentally."
+msgstr "Мажбурлап транслитерациялоо кээде барактарда жана посттордо латынча кириллицага которулса көйгөйлөрдү жаратышы мүмкүн. Бул айкалыштыруу үчүн эксперименталдык мамиле керек."
+
+#: classes/settings-fields.php:663
+msgid "Exclude filters you don't need (optional)"
+msgstr "Сизге кереги жок чыпкаларды чыгарыңыз (милдеттүү эмес)"
+
+#: classes/settings-fields.php:669
+msgid "Select the transliteration filters you want to exclude."
+msgstr "Сиз чыгарып салгыңыз келген транслитерация чыпкаларын тандаңыз."
+
+#: classes/settings-fields.php:670
+msgid ""
+"The filters you select here will not be transliterated (these filters do not "
+"work on forced transliteration)."
+msgstr "Бул жерде тандаган чыпкалар транслитерацияланбайт (бул чыпкалар мажбурлап транслитерацияда иштебейт)."
+
+#: classes/settings-fields.php:683
+msgid "TIPS & TRICKS:"
+msgstr "КЕҢЕШТЕР ЖАНА ТРИКТЕР:"
+
+#: classes/settings-fields.php:684
+msgid "You can find details about some of the listed filters in this article:"
+msgstr "Сиз бул макалада саналып өткөн чыпкалардын айрымдары тууралуу маалымат таба аласыз:"
+
+#: classes/settings-fields.php:692
+#, php-format
+msgid ""
+"Since you are already a WooCommerce user, you also can see the following "
+"documentation: %s"
+msgstr "Сиз буга чейин WooCommerce колдонуучусу болгондуктан, төмөнкү документтерди көрө аласыз: %s"
+
+#: classes/settings-fields.php:711 classes/settings-fields.php:721
+#, php-format
+msgid ""
+"Separate words, phrases, names and expressions with the sign %s or put it in "
+"a new row. HTML is not allowed."
+msgstr "Сөздөрдү, фразаларды, аттарды жана сөз айкаштарын %s белгиси менен бөлүңүз же жаңы сапка коюңуз. HTML уруксат берилбейт."
+
+#: classes/settings-fields.php:741
+msgid ""
+"JavaScript Dynamic Transliteration ensures that all dynamically loaded "
+"content is properly transliterated in real time. It processes AJAX, builder-"
+"generated, and frontend-rendered elements while preserving HTML structure, "
+"URLs, and excluded words. <b>This option is only needed if some content is "
+"not transliterated correctly.</b>"
+msgstr "JavaScript аркылуу динамикалык транслитерация AJAX менен жүктөлгөн, бет түзгүчтө жасалган жана сайттын ачык бөлүгүндө көрсөтүлгөн мазмунду дароо иштетет. HTML түзүлүшү, URL даректери жана кошулбаган сөздөр сакталат. <b>Бул жөндөөнү айрым мазмун туура транслитерацияланбай жатканда гана күйгүзүңүз.</b>"
+
+#: classes/settings-fields.php:761
+msgid ""
+"If you have a problem caching your pages, our plugin solves this problem by "
+"clearing the cache when changing the language script."
+msgstr "Эгер баракчаларыңызды кэштөө көйгөйү бар болсо, биздин плагин жазуу системасын өзгөртүүдө кэшти тазалоо менен бул көйгөйдү чечет."
+
+#: classes/settings-fields.php:781
+msgid ""
+"This option forces the widget to transliterate. There may be some unusual "
+"behaviour in the rare cases."
+msgstr "Бул параметр виджетти транслитерациялоого мажбурлайт. Сейрек учурларда кээ бир адаттан тыш жүрүм-турум болушу мүмкүн."
+
+#: classes/settings-fields.php:800
+msgid ""
+"Enable this feature if you want to force transliteration of email content."
+msgstr "Эгер сиз электрондук почтанын мазмунун транслитерациялоону мажбурлагыңыз келсе, бул функцияны иштетиңиз."
+
+#: classes/settings-fields.php:819
+msgid ""
+"Enable this feature if you want to force transliteration of WordPress REST "
+"API calls. The WordPress REST API is also used in many AJAX calls, "
+"WooCommerce, and page builders. It is recommended to be enabled by default."
+msgstr "WordPress REST API чалууларынын транслитерациясын мажбурлоону кааласаңыз, бул функцияны иштетиңиз. WordPress REST API ошондой эле көптөгөн AJAX чалууларында, WooCommerce жана бет куруучуларда колдонулат. Аны демейки боюнча иштетүү сунушталат."
+
+#: classes/settings-fields.php:838
+#, php-format
+msgid ""
+"Enable this feature if you want to force transliteration of AJAX calls. If "
+"you want to avoid transliteration of specific individual AJAX calls, you "
+"must add a new POST or GET parameter to your AJAX call: %s"
+msgstr "Эгер AJAX чалууларын транслитерациялоону мажбурлагыңыз келсе, бул функцияны иштетиңиз. Эгер сиз жеке AJAX чалуулар транслитерациясын болтурбоо үчүн, AJAX чалууңузга жаңы POST же GET параметрин кошушуңуз керек: %s"
+
+#: classes/settings-fields.php:861
+msgid "Enable if you want the WP-Admin area to be transliterated."
+msgstr "WP-Admin аймагынын транслитерацияланышын кааласаңыз, иштетиңиз."
+
+#: classes/settings-fields.php:880
+msgid "Allows to create users with usernames containing Cyrillic characters."
+msgstr "Кириллица тамгаларын камтыган колдонуучу аттары менен колдонуучуларды түзүүгө мүмкүндүк берет."
+
+#: classes/settings-fields.php:899
+msgid ""
+"This feature enables you to easily transliterate titles and content directly "
+"within the WordPress editor. This functionality is available for various "
+"content types, including categories, pages, posts, and custom post types, "
+"ensuring a seamless experience when managing multilingual content on your "
+"site. With just a few clicks, you can switch between scripts, making your "
+"content accessible to a broader audience."
+msgstr "Бул функция титулдарды жана мазмунду WordPress редакторунун ичинде оңой транслитерациялоого мүмкүндүк берет. Бул функция ар кандай мазмун түрлөрү үчүн, анын ичинде категориялар, барактар, билдирүүлөр жана ыңгайлаштырылган пост түрлөрү үчүн жеткиликтүү, бул сиздин сайтыңыздагы көп тилдүү мазмунду башкарууда үзгүлтүксүз тажрыйбаны камсыз кылат. Болгону бир нече чыкылдатуу менен сиз скрипттердин ортосунда которуштуруп, мазмунуңузду кеңири аудиторияга жеткиликтүү кыла аласыз."
+
+#: classes/settings-fields.php:921
+msgid "Enable if you want to force cyrillic permalinks to latin."
+msgstr "Кириллицадагы туруктуу шилтемелерди латын арибине мажбурлоону кааласаңыз, иштетиңиз."
+
+#: classes/settings-fields.php:943
+msgid "Enable if you want to convert cyrillic filenames to latin."
+msgstr "Кириллицадагы файл атын латынга айландыргыңыз келсе, иштетиңиз."
+
+#: classes/settings-fields.php:954
+msgid "hyphen (default)"
+msgstr "дефис (демейки)"
+
+#: classes/settings-fields.php:955
+msgid "underscore"
+msgstr "астын сызуу"
+
+#: classes/settings-fields.php:956
+msgid "dot"
+msgstr "чекит"
+
+#: classes/settings-fields.php:957
+msgid "tilde"
+msgstr "тильда"
+
+#: classes/settings-fields.php:958
+msgid "vartical bar"
+msgstr "вартикалык тилке"
+
+#: classes/settings-fields.php:959
+msgid "asterisk"
+msgstr "жылдызча"
+
+#: classes/settings-fields.php:970
+msgid "Filename delimiter, example:"
+msgstr "Файл атын бөлгүч, мисал:"
+
+#: classes/settings-fields.php:989
+msgid "Approve if you want transliteration for the search field."
+msgstr "Издөө талаасы үчүн транслитерацияны кааласаңыз, жактырыңыз."
+
+#: classes/settings-fields.php:1008
+msgid "Try to fix the diacritics in the search field."
+msgstr "Издөө талаасындагы диакритикаларды оңдоого аракет кылыңыз."
+
+#: classes/settings-fields.php:1016
+msgid "Automatical (recommended)"
+msgstr "Автоматтык (сунушталат)"
+
+#: classes/settings-fields.php:1017
+msgid "Based on the plugin mode"
+msgstr "Плагин режиминин негизинде"
+
+#: classes/settings-fields.php:1027
+msgid ""
+"The search has two working modes. Choose the one that works best with your "
+"search."
+msgstr "Издөөнүн эки иштөө режими бар. Издөөңүзгө эң ылайыктуусун тандаңыз."
+
+#: classes/settings-fields.php:1035
+msgid "(safe)"
+msgstr "(коопсуз)"
+
+#: classes/settings-fields.php:1036
+msgid "(standard)"
+msgstr "(стандартты)"
+
+#: classes/settings-fields.php:1037 classes/settings-fields.php:1038
+#: classes/settings-fields.php:1039 classes/settings-fields.php:1040
+#: classes/settings-fields.php:1041
+msgid "(optional)"
+msgstr "(милдеттүү эмес)"
+
+#: classes/settings-fields.php:1051
+msgid ""
+"This option dictates which URL parameter will be used to change the language."
+msgstr "Бул параметр тилди өзгөртүү үчүн кайсы URL параметр колдонулаарын аныктайт."
+
+#: classes/settings-fields.php:1071
+msgid "This option transliterate the RSS feed."
+msgstr "Бул параметр RSS түрмөгүн транслитерациялайт."
+
+#: classes/settings-fields.php:1078
+msgid "Omit the transliteration"
+msgstr "Транслитерацияны калтырыңыз"
+
+#: classes/settings-fields.php:1109
+msgid ""
+"This option adds CSS classes to your body HTML tag. These CSS classes vary "
+"depending on the language script."
+msgstr "Бул параметр денеңиздин HTML тегине CSS класстарын кошот. Бул CSS класстары жазуу системасына жараша өзгөрөт."
+
+#: classes/settings-fields.php:1117
+msgid "Enable Theme Support"
+msgstr "Теманы колдоону иштетүү"
+
+#: classes/settings-fields.php:1118
+msgid "Disable Theme Support"
+msgstr "Теманы колдоону өчүрүү"
+
+#: classes/settings-fields.php:1128
+msgid ""
+"If you don't require transliteration support for your theme, you can disable "
+"it for your current theme here."
+msgstr "Эгер темаңыз үчүн транслитерация колдоосун талап кылбасаңыз, аны учурдагы темаңыз үчүн бул жерден өчүрүп койсоңуз болот."
+
+#: classes/settings-fields.php:1179
+msgid "This mode has no filters."
+msgstr "Бул режимде чыпкалар жок."
+
+#: classes/settings-sidebars.php:10
+msgid ""
+"Transliterator is free to use and actively maintained. Ongoing updates, "
+"performance improvements, and new features require continuous time and "
+"resources."
+msgstr "Transliterator колдонууга акысыз жана жигердүү колдоого алынат. Үзгүлтүксүз жаңыртуулар, өндүрүмдүүлүктү жакшыртуу жана жаңы функциялар үзгүлтүксүз убакытты жана ресурстарды талап кылат."
+
+#: classes/settings-sidebars.php:11
+msgid ""
+"If the plugin adds value to your work, you are welcome to support its "
+"further development with a voluntary contribution."
+msgstr "Эгер плагин ишиңизге баалуулук кошсо, анда сиз анын мындан аркы өнүгүшүн ыктыярдуу салымыңыз менен колдоого аласыз."
+
+#: classes/settings-sidebars.php:26
+msgid "Thank you for your support."
+msgstr "Колдооңуз үчүн рахмат."
+
+#: classes/settings-sidebars.php:43
+#, php-format
+msgid ""
+"If you want to support our work and effort, if you have new ideas or want to "
+"improve the existing code, %s."
+msgstr "Биздин ишибизди жана аракетибизди колдогуңуз келсе, жаңы идеяларыңыз болсо же учурдагы кодду жакшырткыңыз келсе, %s."
+
+#: classes/settings-sidebars.php:43
+msgid "join our team"
+msgstr "биздин командага кошулуңуз"
+
+#: classes/settings.php:132 classes/settings.php:207
+msgid "Transliterate:"
+msgstr "Транслитерация:"
+
+#: classes/settings.php:133 classes/settings.php:175 classes/settings.php:208
+msgid "Loading..."
+msgstr "Жүктөө..."
+
+#: classes/settings.php:173 classes/settings/page-permalinks.php:37
+msgid ""
+"Please wait! Do not close the window or leave the page until this operation "
+"is completed!"
+msgstr "Күтө туруңуз! Бул операция бүтмөйүнчө терезени жаппаңыз же баракчадан чыкпаңыз!"
+
+#: classes/settings.php:174
+msgid "DONE!!!"
+msgstr "БҮТКӨН!!!"
+
+#: classes/settings.php:220
+msgid "PLEASE UPDATE PLUGIN SETTINGS"
+msgstr "ПЛАГИН ЖӨНДӨӨЛӨРҮН ЖАҢЫРТЫҢЫЗ"
+
+#: classes/settings.php:221
+msgid ""
+"Carefully review the transliteration plugin settings and adjust how it fits "
+"your WordPress installation. It is important that every time you change the "
+"settings, you test the parts of the site that are affected by this plugin."
+msgstr "Транслитерация плагининин жөндөөлөрүн кылдат карап чыгып, анын WordPress орнотууңузга канчалык туура келерин тууралаңыз. Орнотууларды өзгөрткөн сайын сайттын бул плагиндин таасири тийген бөлүктөрүн сынап көрүү маанилүү."
+
+#: classes/settings.php:438
+msgid "Available shortcodes"
+msgstr "Жеткиликтүү кыска коддор"
+
+#: classes/settings.php:476
+msgid "Available PHP Functions"
+msgstr "Жеткиликтүү PHP Функциялары"
+
+#: classes/settings.php:514
+msgid "Available Tags"
+msgstr "Жеткиликтүү тегдер"
+
+#: classes/settings.php:561
+msgid "Converter for transliterating Cyrillic into Latin and vice versa"
+msgstr "Кириллицаны латын жана тескерисинче транслитерациялоо үчүн конвертер"
+
+#: classes/settings.php:592
+msgid "Permalink Transliteration Tool"
+msgstr "Туруктуу шилтемелерди транслитерациялоо куралы"
+
+#: classes/settings.php:630
+msgid "Debug information"
+msgstr "Мүчүлүштүктөрдү оңдоо маалыматы"
+
+#: classes/settings.php:715
+msgid "WordPress Transliterator"
+msgstr "WordPress үчүн Transliterator"
+
+#: classes/settings.php:756
+msgid "Quick Access:"
+msgstr "Ыкчам жетүү:"
+
+#: classes/settings.php:767
+msgid "Current Settings:"
+msgstr "Учурдагы Орнотуулар:"
+
+#: classes/settings.php:769
+msgid "Transliteration Mode:"
+msgstr "Транслитерация режими:"
+
+#: classes/settings.php:770
+msgid "Cache Support:"
+msgstr "Кэшти колдоо:"
+
+#: classes/settings.php:771
+msgid "Media Transliteration:"
+msgstr "Медиа транслитерациясы:"
+
+#: classes/settings.php:772
+msgid "Permalink Transliteration:"
+msgstr "Туруктуу шилтеме транслитерациясы:"
+
+#: classes/settings.php:775
+msgid ""
+"Transliterator plugin options are not yet available. Please update plugin "
+"settings!"
+msgstr "Transliterator плагин параметрлери азырынча жеткиликтүү эмес. Сураныч, плагин жөндөөлөрүн жаңыртыңыз!"
+
+#: classes/settings/page-credits.php:53
+msgid ""
+"This plugin is 100% free. If you want to buy us one coffee, beer or in "
+"general help the development of this plugin through a monetary donation, you "
+"can do it in the following ways:"
+msgstr "Бул плагин 100% акысыз. Бизге кофе же сыра алып бергиңиз келсе же плагинди өнүктүрүүгө акчалай жардам бергиңиз келсе, төмөнкү жолдорду колдонсоңуз болот:"
+
+#: classes/settings/page-credits.php:56
+msgid "From Serbia"
+msgstr "Сербиядан"
+
+#: classes/settings/page-credits.php:61
+msgid ""
+"This is a light weight, simple and easy plugin with which you can "
+"transliterate your WordPress installation from Cyrillic to Latin and vice "
+"versa in a few clicks. This transliteration plugin also supports special "
+"shortcodes that you can use to partially transliterate parts of the content."
+msgstr "Бул жеңил, жөнөкөй жана оңой плагин, анын жардамы менен сиз WordPress орнотууну кириллицадан латынга жана тескерисинче бир нече чыкылдатуу менен транслитерациялай аласыз. Бул транслитерация плагини ошондой эле мазмундун бөлүктөрүн жарым-жартылай транслитерациялоо үчүн колдоно турган атайын кыска коддорду колдойт."
+
+#: classes/settings/page-credits.php:81
+msgid "Sponsors of this plugin:"
+msgstr "Бул плагиндин демөөрчүлөрү:"
+
+#: classes/settings/page-credits.php:85
+#, php-format
+msgid ""
+"If you want to help develop this plugin and be one of the sponsors, please "
+"contact us at: %s"
+msgstr "Бул плагинди иштеп чыгууга жана демөөрчүлөрдүн бири болгуңуз келсе, биз менен байланышыңыз: %s"
+
+#: classes/settings/page-credits.php:111
+msgid "Special thanks to the contributors in the development of this plugin:"
+msgstr "Бул плагинди иштеп чыгууга салым кошкондорго өзгөчө рахмат:"
+
+#: classes/settings/page-credits.php:117
+msgid "Copyright"
+msgstr "Автордук укук"
+
+#: classes/settings/page-credits.php:121
+#, php-format
+msgid "Copyright &copy; 2020 - %1$d %2$s by %3$s. All Right Reserved."
+msgstr "Автордук укук &copy; 2020 - %1$d %2$s тарабынан %3$s. Бардык укуктар корголгон."
+
+#: classes/settings/page-credits.php:123
+msgid "Transliterator – WordPress Transliteration"
+msgstr "Transliterator – WordPress Транслитерация"
+
+#: classes/settings/page-credits.php:128
+msgid ""
+"This program is free software; you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation; either version 2 of the License, or (at your option) "
+"any later version."
+msgstr "Бул программа бекер программалык камсыздоо; сиз аны кайра бөлүштүрө аласыз жана/же аны Free Software Foundation тарабынан жарыяланган GNU General Public License шарттарына ылайык өзгөртө аласыз; Лицензиянын 2-версиясы же (сиздин тандооңуз боюнча) кийинки версиясы."
+
+#: classes/settings/page-credits.php:129
+msgid ""
+"This program is distributed in the hope that it will be useful, but WITHOUT "
+"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
+"FITNESS FOR A PARTICULAR PURPOSE."
+msgstr "Бул программа пайдалуу болот деген үмүт менен таратылган, бирок ЭЧ КЕПИЛДИКСИЗ; САКТООГО КЕРЕКТҮҮГӨ же ӨЗГӨЧӨ МАКСАТКА ЖАРАКЧЫЛЫГЫНЫН кыйыр кепилдиги жок."
+
+#: classes/settings/page-credits.php:130
+msgid "See the GNU General Public License for more details."
+msgstr "Көбүрөөк маалымат алуу үчүн GNU General Public License караңыз."
+
+#: classes/settings/page-credits.php:131
+msgid ""
+"You should have received a copy of the GNU General Public License along with "
+"this program; if not, write to the Free Software Foundation, Inc., 51 "
+"Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA."
+msgstr "Сиз бул программа менен бирге GNU General Public License көчүрмөсүн алышыңыз керек; болбосо, Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA жазыңыз."
+
+#: classes/settings/page-debug.php:13
+msgid "Plugin ID"
+msgstr "Плагин ID"
+
+#: classes/settings/page-debug.php:17
+msgid "Plugin version"
+msgstr "Плагин версиясы"
+
+#: classes/settings/page-debug.php:21
+msgid "WordPress version"
+msgstr "WordPress версиясы"
+
+#: classes/settings/page-debug.php:25
+msgid "Last plugin update"
+msgstr "Акыркы плагин жаңыртуу"
+
+#: classes/settings/page-debug.php:33
+msgid "PHP version ID"
+msgstr "PHP версия ID"
+
+#: classes/settings/page-debug.php:37
+msgid "PHP architecture"
+msgstr "PHP архитектурасы"
+
+#: classes/settings/page-debug.php:38 classes/settings/page-debug.php:106
+#, php-format
+msgid "%d bit"
+msgstr "%d бит"
+
+#: classes/settings/page-debug.php:41
+msgid "WordPress debug"
+msgstr "WordPress мүчүлүштүктөрдү оңдоо"
+
+#: classes/settings/page-debug.php:45
+msgid "WordPress multisite"
+msgstr "WordPress көп сайт"
+
+#: classes/settings/page-debug.php:50
+msgid "WooCommerce active"
+msgstr "WooCommerce активдүү"
+
+#: classes/settings/page-debug.php:55
+msgid "WooCommerce version"
+msgstr "WooCommerce версиясы"
+
+#: classes/settings/page-debug.php:61
+msgid "Site title"
+msgstr "Сайттын аталышы"
+
+#: classes/settings/page-debug.php:77
+msgid "WordPress address (URL)"
+msgstr "WordPress дареги (URL)"
+
+#: classes/settings/page-debug.php:81
+msgid "Admin email"
+msgstr "Администратордун электрондук почтасы"
+
+#: classes/settings/page-debug.php:93
+msgid "Site Language"
+msgstr "Сайттын тили"
+
+#: classes/settings/page-debug.php:97
+msgid "Server time"
+msgstr "Сервер убактысы"
+
+#: classes/settings/page-debug.php:101
+msgid "WordPress directory path"
+msgstr "WordPress каталог жолу"
+
+#: classes/settings/page-debug.php:105
+msgid "Operting system"
+msgstr "Операция системасы"
+
+#: classes/settings/page-debug.php:109
+msgid "User agent"
+msgstr "Колдонуучу агент"
+
+#: classes/settings/page-debug.php:113
+msgid "Plugin directory path"
+msgstr "Плагин каталогунун жолу"
+
+#: classes/settings/page-debug.php:129
+msgid "Plugin settings"
+msgstr "Плагин орнотуулары"
+
+#: classes/settings/page-functions.php:4
+msgid ""
+"These are available PHP functions that you can use in your themes and "
+"plugins."
+msgstr "Булар сиз темаларыңызда жана плагиндериңизде колдоно ала турган жеткиликтүү PHP функциялары."
+
+#: classes/settings/page-functions.php:21
+msgid "Determines whether the site is already in Cyrillic."
+msgstr "Сайт мурунтан эле кириллицада экенин аныктайт."
+
+#: classes/settings/page-functions.php:103
+msgid ""
+"This function provides information on whether the currently active language "
+"is excluded from transliteration."
+msgstr "Бул функция учурда активдүү тил транслитерациядан чыгарылып салынбаганы жөнүндө маалымат берет."
+
+#: classes/settings/page-functions.php:107
+msgid "Transliteration of some text or content into the desired script."
+msgstr "Кээ бир текстти же мазмунду каалаган сценарийге транслитерациялоо."
+
+#: classes/settings/page-functions.php:109
+msgid ""
+"The <b><i>$type</i></b> parameter has two values: <code>cyr_to_lat</code> "
+"(Cyrillic to Latin) and <code>lat_to_cyr</code> (Latin to Cyrillic)"
+msgstr "<b><i>$type</i></b> параметринин эки мааниси бар: <code>cyr_to_lat</code> (кириллицадан латынчага) жана <code>lat_to_cyr</code> (латынча)"
+
+#: classes/settings/page-functions.php:112
+msgid "Transliteration from Cyrillic to Latin."
+msgstr "Кириллицадан латынга транслитерация."
+
+#: classes/settings/page-functions.php:116
+msgid "Transliteration from Latin to Cyrillic."
+msgstr "Латын тилинен кириллицага транслитерация."
+
+#: classes/settings/page-functions.php:120
+msgid ""
+"Transliterates Cyrillic characters to Latin, converting them to their basic "
+"ASCII equivalents by removing diacritics."
+msgstr "Кириллица тамгаларын латынчага транслитерациялап, диакритикаларды алып салуу менен аларды негизги ASCII эквиваленттерине айландырат."
+
+#: classes/settings/page-functions.php:124
+msgid "Get active script."
+msgstr "Активдүү жазуу тутумун алыңыз."
+
+#: classes/settings/page-functions.php:128
+msgid "This function displays a selector for the transliteration script."
+msgstr "Бул функция транслитерация үчүн жазуу системасы үчүн селекторду көрсөтөт."
+
+#: classes/settings/page-functions.php:130
+msgid "Parameters"
+msgstr "Параметрлер"
+
+#: classes/settings/page-functions.php:131
+msgid ""
+"This attribute contains an associative set of parameters for this function:"
+msgstr "Бул атрибут бул функция үчүн параметрлердин ассоциативдик топтомун камтыйт:"
+
+#: classes/settings/page-functions.php:137
+#, php-format
+msgid ""
+"(string) The type of selector that will be displayed on the site. It can be: "
+"%1$s, %2$s, %3$s, %4$s, %5$s or %6$s. Default: %1$s"
+msgstr "(string) Сайтта көрсөтүлө турган селектордун түрү. Бул: %1$s, %2$s, %3$s, %4$s, %5$s же %6$s болушу мүмкүн. Демейки: %1$s"
+
+#: classes/settings/page-functions.php:149
+#, php-format
+msgid ""
+"(bool) determines whether it will be displayed through an echo or as a "
+"string. Default: %s"
+msgstr "(bool) Натыйжа echo аркылуу чыгарылабы же сап катары кайтарылабы, ошону аныктайт. Демейки маани: %s"
+
+#: classes/settings/page-functions.php:154
+#: classes/settings/page-shortcodes.php:55
+#, php-format
+msgid "(string) Separator to be used when the selector type is %s. Default: %s"
+msgstr "(string) Сепаратордун түрү %s болгондо колдонула турган бөлгүч. Демейки: %s"
+
+#: classes/settings/page-functions.php:159
+#, php-format
+msgid "(string) Text for Cyrillic link. Default: %s"
+msgstr "(string) Кириллица шилтемеси үчүн текст. Демейки: %s"
+
+#: classes/settings/page-functions.php:164
+#, php-format
+msgid "(string) Text for Latin link. Default: %s"
+msgstr "(string) Латын шилтемеси үчүн текст. Демейки: %s"
+
+#: classes/settings/page-permalinks.php:2
+msgid ""
+"This tool enables you to convert all existing Cyrillic permalinks in your "
+"database to Latin characters."
+msgstr "Бул курал базаңыздагы бардык кириллица туруктуу шилтемелерин латын тамгаларына айландырууга мүмкүндүк берет."
+
+#: classes/settings/page-permalinks.php:7
+msgid ""
+"This option is dangerous and can create unexpected problems. Once you run "
+"this script, all permalinks in your database will be modified and this can "
+"affect on the SEO causing a 404 error."
+msgstr "Бул параметр кооптуу жана күтүлбөгөн көйгөйлөрдү жаратышы мүмкүн. Бул скриптти иштеткенден кийин, маалымат базаңыздагы бардык туруктуу шилтемелер өзгөртүлөт жана бул SEO таасирин тийгизип, 404 катасын жаратышы мүмкүн."
+
+#: classes/settings/page-permalinks.php:10
+msgid ""
+"Before proceeding, consult with your SEO specialist, as you will likely need "
+"to resubmit your sitemap and adjust other settings to update the permalinks "
+"in search engines."
+msgstr "Улантуудан мурун, SEO адисиңиз менен кеңешиңиз, анткени издөө системаларындагы туруктуу шилтемелерди жаңыртуу үчүн сайтыңыздын картасын кайра тапшырып, башка жөндөөлөрдү тууралашыңыз керек болот."
+
+#: classes/settings/page-permalinks.php:12
+msgid ""
+"For advanced users, this function can also be executed via WP-CLI using the "
+"command"
+msgstr "Өркүндөтүлгөн колдонуучулар үчүн бул функцияны WP-CLI буйругу аркылуу да аткарса болот"
+
+#: classes/settings/page-permalinks.php:14
+#, php-format
+msgid "Important: Make sure to %s before running this script."
+msgstr "Маанилүү иш: Бул скриптти иштетүүдөн мурун %s текшериңиз."
+
+#: classes/settings/page-permalinks.php:14
+msgid "back up your database"
+msgstr "базаңыздын камдык көчүрмөсүн сактаңыз"
+
+#: classes/settings/page-permalinks.php:26
+#, php-format
+msgid "This tool will affect on the following post types: %s"
+msgstr "Бул курал төмөнкү посттордун түрлөрүнө таасир этет: %s"
+
+#: classes/settings/page-permalinks.php:40
+msgid "Let's do magic"
+msgstr "Кел, сыйкыр кылалы"
+
+#: classes/settings/page-permalinks.php:43
+msgid "Are you sure you want this?"
+msgstr "Чын эле муну каалайсызбы?"
+
+#: classes/settings/page-permalinks.php:47
+msgid "Disclaimer"
+msgstr "Жоопкерчиликтен баш тартуу"
+
+#: classes/settings/page-permalinks.php:48
+msgid ""
+"While this tool is designed to operate safely, there is always a small risk "
+"of unpredictable issues."
+msgstr "Бул курал коопсуз иштөө үчүн иштелип чыкканы менен, ар дайым күтүлбөгөн көйгөйлөрдүн азыраак коркунучу бар."
+
+#: classes/settings/page-permalinks.php:49
+msgid ""
+"Note: We do not guarantee that this tool will function correctly on your "
+"server. By using it, you assume all risks and responsibilities for any "
+"potential issues."
+msgstr "Эскертүү: Бул курал сервериңизде туура иштешине кепилдик бербейбиз. Аны колдонуу менен сиз бардык мүмкүн болуучу маселелер боюнча бардык тобокелдиктерди жана жоопкерчиликтерди өзүңүзгө аласыз."
+
+#: classes/settings/page-permalinks.php:50
+msgid "Backup your database before using this tool."
+msgstr "Бул куралды колдонуудан мурун базаңыздын камдык көчүрмөсүн сактаңыз."
+
+#: classes/settings/page-shortcodes.php:4
+msgid ""
+"These are available shortcodes that you can use in your content, visual "
+"editors, themes and plugins."
+msgstr "Булар мазмунуңузда, визуалдык редакторлоруңузда, темаларыңызда жана плагиндериңизде колдоно турган жеткиликтүү кыска коддор."
+
+#: classes/settings/page-shortcodes.php:6 classes/settings/page-tags.php:6
+#: classes/settings/page-tags.php:9
+msgid "Keep this text exactly as written"
+msgstr "Бул текстти так жазылгандай сактаңыз"
+
+#: classes/settings/page-shortcodes.php:9
+msgid "Display this text in the original site script"
+msgstr "Бул текстти баштапкы сайт жазуу системасында көрсөтүңүз"
+
+#: classes/settings/page-shortcodes.php:14
+#: classes/settings/page-shortcodes.php:21
+msgid "(optional) correct HTML code."
+msgstr "(милдеттүү эмес) туура HTML коду."
+
+#: classes/settings/page-shortcodes.php:19
+#: classes/settings/page-shortcodes.php:36
+#: classes/settings/page-shortcodes.php:52
+msgid "Optional shortcode parameters"
+msgstr "Кошумча кыска код параметрлери"
+
+#: classes/settings/page-shortcodes.php:22
+msgid "(optional) correct diacritics."
+msgstr "(милдеттүү эмес) туура диакритика."
+
+#: classes/settings/page-shortcodes.php:25
+msgid "Add an image depending on the language script"
+msgstr "Жазуу системасына жараша сүрөт кошуңуз"
+
+#: classes/settings/page-shortcodes.php:26
+msgid ""
+"With this shortcode you can manipulate images and display images in Latin or "
+"Cyrillic depending on the setup."
+msgstr "Бул кыска код менен сиз сүрөттөрдү башкара аласыз жана орнотууга жараша латын же кириллицада сүрөттөрдү көрсөтө аласыз."
+
+#: classes/settings/page-shortcodes.php:28
+msgid "Example"
+msgstr "Мисал"
+
+#: classes/settings/page-shortcodes.php:30
+msgid "Main shortcode parameters"
+msgstr "Кыска коддун негизги параметрлери"
+
+#: classes/settings/page-shortcodes.php:32
+msgid "URL (src) as shown in the Latin language"
+msgstr "URL (src) латын жазуу системасында көрсөтүлгөндөй"
+
+#: classes/settings/page-shortcodes.php:33
+msgid "URL (src) as shown in the Cyrillic language"
+msgstr "URL (src) кирилл жазуу системасында көрсөтүлгөндөй"
+
+#: classes/settings/page-shortcodes.php:34
+msgid ""
+"(optional) URL (src) to the default image if Latin and Cyrillic are "
+"unavailable"
+msgstr "(милдеттүү эмес) URL (src) демейки сүрөткө, эгерде латын жана кириллица жеткиликсиз болсо"
+
+#: classes/settings/page-shortcodes.php:38
+msgid "(optional) title (alt) description of the image for Cyrillic"
+msgstr "(милдеттүү эмес) кириллица үчүн сүрөттүн аталышы (alt) сүрөттөлүшү"
+
+#: classes/settings/page-shortcodes.php:39
+msgid "(optional) caption description of the image for Cyrillic"
+msgstr "(милдеттүү эмес) кириллица үчүн сүрөттүн коштомо сүрөттөмөсү"
+
+#: classes/settings/page-shortcodes.php:40
+msgid "(optional) title (alt) description of the image for Latin"
+msgstr "(милдеттүү эмес) аталышы (alt) латынча сүрөттүн сүрөттөмөсү"
+
+#: classes/settings/page-shortcodes.php:41
+msgid "(optional) caption description of the image for Latin"
+msgstr "(милдеттүү эмес) латынча сүрөттүн коштомо сүрөттөмөсү"
+
+#: classes/settings/page-shortcodes.php:42
+msgid ""
+"(optional) title (alt) description of the image if Latin and Cyrillic are "
+"unavailable"
+msgstr "(милдеттүү эмес) латын жана кириллица жок болсо, сүрөттүн аталышы (alt) сүрөттөлүшү"
+
+#: classes/settings/page-shortcodes.php:43
+msgid ""
+"(optional) caption description of the imag if Latin and Cyrillic are "
+"unavailable"
+msgstr "(милдеттүү эмес) латын жана кириллица жеткиликсиз болсо, сүрөттүн коштомо жазуусу"
+
+#: classes/settings/page-shortcodes.php:45
+msgid "Shortcode return"
+msgstr "Кыска код кайтаруу"
+
+#: classes/settings/page-shortcodes.php:46
+msgid "HTML image corresponding to the parameters set in this shortcode."
+msgstr "HTML бул кыска коддо коюлган параметрлерге туура келген сүрөт."
+
+#: classes/settings/page-shortcodes.php:49
+msgid "Language script menu"
+msgstr "жазуу тутумунун менюсу"
+
+#: classes/settings/page-shortcodes.php:50
+msgid "This shortcode displays a selector for the transliteration script."
+msgstr "Бул кыска код транслитерация үчүн жазуу системасы үчүн селекторду көрсөтөт."
+
+#: classes/settings/page-shortcodes.php:54
+#, php-format
+msgid ""
+"(string) The type of selector that will be displayed on the site. It can be: "
+"\"%1$s\", \"%2$s\", \"%3$s\" or \"%4$s\""
+msgstr "(string) Сайтта көрсөтүлө турган селектордун түрү. Бул болушу мүмкүн: \"%1$s\", \"%2$s\", \"%3$s\" же \"%4$s\""
+
+#: classes/settings/page-shortcodes.php:56
+msgid "(string) Text for Cyrillic link. Default: Cyrillic"
+msgstr "(string) Кирилл жазуусуна өтүү шилтемесинин тексти. Демейки маани: Кирилл жазуусу"
+
+#: classes/settings/page-shortcodes.php:57
+msgid "(string) Text for Latin link. Default: Latin"
+msgstr "(string) Латын жазуусуна өтүү шилтемесинин тексти. Демейки маани: Латын жазуусу"
+
+#: classes/settings/page-shortcodes.php:60
+msgid ""
+"This shortcodes work independently of the plugin settings and can be used "
+"anywhere within WordPress pages, posts, taxonomies and widgets (if they "
+"support it)."
+msgstr "Бул кыска коддор плагин жөндөөлөрүнөн көз карандысыз иштейт жана аларды WordPress барактарынын, постторунун, таксономияларынын жана виджеттеринин (эгерде алар колдосо) каалаган жеринде колдонсо болот."
+
+#: classes/settings/page-tags.php:4
+msgid ""
+"These tags have a special purpose and work separately from short codes and "
+"can be used in fields where short codes cannot be used."
+msgstr "Бул тегдердин атайын максаты бар жана кыска коддордон өзүнчө иштейт жана кыска коддорду колдонууга мүмкүн болбогон талааларда колдонсо болот."
+
+#: classes/settings/page-tags.php:4
+msgid ""
+"These tags have no additional settings and can be applied in plugins, "
+"themes, widgets and within other short codes."
+msgstr "Бул тегдердин кошумча жөндөөлөрү жок жана аларды плагиндерде, темаларда, виджеттерде жана башка кыска коддордо колдонсо болот."
+
+#: classes/settings/page-transliteration.php:4
+msgid ""
+"Copy the desired text into one field and press the desired key to convert "
+"the text."
+msgstr "Керектүү текстти бир талаага көчүрүп, текстти которуу үчүн каалаган баскычты басыңыз."
+
+#: classes/settings/page-transliteration.php:8
+msgid "Convert to Latin"
+msgstr "Латын тилине айландыруу"
+
+#: classes/settings/page-transliteration.php:9
+msgid "Convert to Cyrillic"
+msgstr "Кириллицага айландыруу"
+
+#: classes/shortcodes.php:59 classes/shortcodes.php:89
+#: classes/shortcodes.php:121 classes/shortcodes.php:143
+#, php-format
+msgid ""
+"The %1$s shortcode has been deprecated as of version %2$s. Please update "
+"your content and use the new %3$s shortcode."
+msgstr "%1$s кыска коду %2$s версиясында эскирген. Мазмунуңузду жаңыртыңыз жана жаңы %3$s кыска кодун колдонуңуз."
+
+#: classes/shortcodes.php:169
+msgid ""
+"Transliteration shortcode does not have adequate parameters and translation "
+"is not possible. Please check the documentation."
+msgstr "Транслитерациянын кыска коду адекваттуу параметрлерге ээ эмес жана которуу мүмкүн эмес. Сураныч, документтерди текшериңиз."
+
+#: classes/tools.php:27
+msgid ""
+"An error occurred while converting. Please refresh the page and try again."
+msgstr "Конвертациялоодо ката кетти. Баракты жаңыртып, кайра аракет кылыңыз."
+
+#: classes/tools.php:34
+msgid "The field is empty."
+msgstr "Талаа бош."
+
+#: classes/tools.php:67
+msgid ""
+"There was a communication problem. Please refresh the page and try again. If "
+"this does not solve the problem, contact the author of the plugin."
+msgstr "Байланыш көйгөйү бар. Баракты жаңыртып, кайра аракет кылыңыз. Эгер бул көйгөйдү чечпесе, плагиндин авторуна кайрылыңыз."
+
+#: classes/utilities.php:248
+msgid "Phantom Mode (ultra fast DOM-based transliteration)"
+msgstr "Phantom Mode (ультра тез DOM негизинде транслитерация)"
+
+#: classes/utilities.php:249
+msgid "Light mode (basic parts of the site)"
+msgstr "Жарык режими (сайттын негизги бөлүктөрү)"
+
+#: classes/utilities.php:250
+msgid "Standard mode (content, themes, plugins, translations, menu)"
+msgstr "Стандарттык режим (мазмун, темалар, плагиндер, котормолор, меню)"
+
+#: classes/utilities.php:251
+msgid ""
+"Advanced mode (content, widgets, themes, plugins, translations, menu, "
+"permalinks, media)"
+msgstr "Өркүндөтүлгөн режим (мазмун, виджеттер, темалар, плагиндер, котормолор, меню, туруктуу шилтемелер, медиа)"
+
+#: classes/utilities.php:252
+msgid "Forced transliteration (everything)"
+msgstr "Мажбурлап транслитерация (баары)"
+
+#: classes/utilities.php:253
+msgid ""
+"Only WooCommerce (It bypasses all other transliterations and focuses only on "
+"WooCommerce)"
+msgstr "WooCommerce гана (Ал бардык башка транслитерацияларды кыйгап өтүп, WooCommerce гана фокусталат)"
+
+#: classes/utilities.php:254
+msgid "Dev Mode (Only for developers and testers)"
+msgstr "Иштеп чыгуучу режими (иштеп чыгуучулар жана сыноочулар үчүн гана)"
+
+#: classes/utilities.php:1267
+msgid " degrees "
+msgstr " градус "
+
+#: classes/utilities.php:1268
+msgid " divided by "
+msgstr " тарабынан бөлүнгөн "
+
+#: classes/utilities.php:1269
+msgid " times "
+msgstr " жолу "
+
+#: classes/utilities.php:1270
+msgid " plus-minus "
+msgstr " плюс-минус "
+
+#: classes/utilities.php:1271
+msgid " square root "
+msgstr " чарчы тамыры "
+
+#: classes/utilities.php:1272
+msgid " infinity "
+msgstr " чексиздик "
+
+#: classes/utilities.php:1273
+msgid " almost equal to "
+msgstr " дээрлик барабар "
+
+#: classes/utilities.php:1274
+msgid " not equal to "
+msgstr " барабар эмес "
+
+#: classes/utilities.php:1275
+msgid " identical to "
+msgstr " менен окшош "
+
+#: classes/utilities.php:1276
+msgid " less than or equal to "
+msgstr " аз же барабар "
+
+#: classes/utilities.php:1277
+msgid " greater than or equal to "
+msgstr " чоңураак же барабар "
+
+#: classes/utilities.php:1278
+msgid " left "
+msgstr " кетти "
+
+#: classes/utilities.php:1279
+msgid " right "
+msgstr " туура "
+
+#: classes/utilities.php:1280
+msgid " up "
+msgstr " өйдө "
+
+#: classes/utilities.php:1281
+msgid " down "
+msgstr " ылдый "
+
+#: classes/utilities.php:1282
+msgid " left and right "
+msgstr " сол жана оң "
+
+#: classes/utilities.php:1283
+msgid " up and down "
+msgstr " өйдө жана ылдый "
+
+#: classes/utilities.php:1284
+msgid " care of "
+msgstr " кам көрүү "
+
+#: classes/utilities.php:1285
+msgid " estimated "
+msgstr " болжолдуу "
+
+#: classes/utilities.php:1286
+msgid " ohm "
+msgstr " ом "
+
+#: classes/utilities.php:1287
+msgid " female "
+msgstr " аял "
+
+#: classes/utilities.php:1288
+msgid " male "
+msgstr " эркек "
+
+#: classes/utilities.php:1289
+msgid " Copyright "
+msgstr " Автордук укук "
+
+#: classes/utilities.php:1290
+msgid " Registered "
+msgstr " Катталган "
+
+#: classes/utilities.php:1291
+msgid " Trademark "
+msgstr " Соода белгиси "
+
+#: classes/utilities.php:1620
+msgid "Option name"
+msgstr "Опциянын аты"
+
+#: classes/utilities.php:1665
+msgid "Automatic"
+msgstr "Автоматтык"
+
+#: classes/wp-cli.php:60
+msgid ""
+"Please wait! Do not close the terminal or terminate the script until this "
+"operation is completed!"
+msgstr "Күтө туруңуз! Бул операция аяктамайынча терминалды жаппаңыз же скриптти токтотпоңуз!"
+
+#: classes/wp-cli.php:62
+msgid "Progress:"
+msgstr "Прогресс:"
+
+#: classes/wp-cli.php:111
+#, php-format
+msgid "Updated page ID %1$d, (%2$s) at URL: %3$s"
+msgstr "Жаңыртылган бет ID %1$d, (%2$s) URL: %3$s"
+
+#: classes/wp-cli.php:128
+msgid "No changes to the permalink have been made."
+msgstr "Туруктуу шилтемеге эч кандай өзгөртүүлөр киргизилген жок."
+
+#: functions.php:485
+#, php-format
+msgid ""
+"Choose one of the display types: \"%1$s\", \"%2$s\", \"%3$s\", \"%4$s\", "
+"\"%5$s\" or \"%6$s\""
+msgstr "Дисплей түрлөрүнүн бирин тандаңыз: \"%1$s\", \"%2$s\", \"%3$s\", \"%4$s\", \"%5$s\" же \"%6$s\""
+
+#: serbian-transliteration.php:172
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Бул баракка кирүү үчүн жетиштүү уруксаттарыңыз жок."
+
+#: serbian-transliteration.php:195
+msgid "Security check failed. Please try again."
+msgstr "Коопсуздук текшерилбей калды. Сураныч, кайра аракет кылыңыз."
+
+#: serbian-transliteration.php:224
+msgid "Transliterator - Network Settings"
+msgstr "Transliterator - Тармак орнотуулары"
+
+#: serbian-transliteration.php:231
+msgid "Select sites where the plugin should run when it is network-activated."
+msgstr "Тармакта иштетилгенде плагин иштей турган сайттарды тандаңыз."
+
+#: serbian-transliteration.php:238
+msgid "Domain"
+msgstr "Домен"
+
+#: serbian-transliteration.php:239
+msgid "Path"
+msgstr "Жол"
+
+#: serbian-transliteration.php:254
+#, php-format
+msgid "Site #%d"
+msgstr "Сайт №%d"
+
+#: serbian-transliteration.php:261
+#, php-format
+msgid "Enable Transliterator on site ID %d"
+msgstr "Сайттын ID'синде Transliterator иштетүү %d"
+
+#: serbian-transliteration.php:280
+msgid "No sites found."
+msgstr "Сайт табылган жок."
+
+#: serbian-transliteration.php:289
+msgid "Save changes"
+msgstr "Өзгөртүүлөрдү сактоо"
+
+#. Plugin Name of the plugin/theme
+msgid "Transliterator – Multilingual and Multi-script Text Conversion"
+msgstr "Transliterator – Көп тилдүү жана көп скрипттүү текстти конверсиялоо"
+
+#. Description of the plugin/theme
+msgid ""
+"Universal WordPress transliteration for multilingual and non-Latin URLs, "
+"permalinks, media, search and full site content into SEO-friendly readable "
+"text."
+msgstr "Көп тилдүү жана латын эмес URL даректери, туруктуу шилтемелер, медиа, издөө жана толук сайт мазмуну үчүн универсалдуу WordPress транслитерациясы SEO ылайыктуу окула турган текстке."
+
+#: classes/settings-sidebars.php:58
+msgid "Developers"
+msgstr "Иштеп чыгуучулар"
+
+#: classes/settings/page-debug.php:30
+msgid "Current rstr_script cookie"
+msgstr "Учурдагы rstr_script куки"
+
+#: classes/settings/page-debug.php:34
+msgid "Resolved frontend script"
+msgstr "Чечилген алдыңкы скрипт"
+
+#: classes/settings/page-debug.php:38
+msgid "Configured transliteration direction"
+msgstr "Конфигурацияланган транслитерация багыты"
+
+#: classes/settings/page-debug.php:42
+msgid "Transliteration currently disabled"
+msgstr "Транслитерация учурда өчүрүлгөн"
+
+#: classes/settings/page-debug.php:46
+msgid "Current request detected as editor"
+msgstr "Учурдагы сурам редактор катары аныкталды"
+
+#: classes/settings/page-debug.php:50
+msgid "Detected editor type"
+msgstr "Редактордун түрү аныкталган"
+
+#: classes/settings/page-debug.php:54
+msgid "Current REST request"
+msgstr "Учурдагы REST сурамы"
+
+#: classes/settings/page-debug.php:58
+msgid "Current AJAX request"
+msgstr "Учурдагы AJAX өтүнүчү"
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr "Бул функция эскирген жана алынып салынат. Аны `get_script()` функциясы менен алмаштырыңыз"
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr "Сизге пайдалуу болгон бир нече башка бекер WordPress плагиндерин табыңыз."
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr "Transliterator PHP mbstring талап кылат"
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr "Transliterator тандалган режимди баштай албайт"
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr "Transliterator тандалган тил картасын жүктөй албайт"
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr "Талап кылынган көп байт сап функциялары жеткиликсиз. Unicode текстин иштетүүдө транслитерация ишке ашпай калышы мүмкүн."
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr "Хостинг провайдериңизден бул вебсайт үчүн PHP mbstring кеңейтүүсүн иштетүүнү сураныңыз."
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr "Phantom Mode тандалды, бирок PHP DOM кеңейтүүсү жеткиликсиз. Бул режим туура инициализациялоо мүмкүн эмес."
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr "WooCommerce гана режими тандалды, бирок Transliterator WooCommerce активдүү деп аныктабайт. Бул режим жеткиликтүү эмес."
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr "Тандалган транслитерация режими \"%s\" жеткиликтүү эмес. Транслитерация туура эмес башталышы мүмкүн."
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr "Transliterator жөндөөлөрүн карап чыгып, жеткиликтүү режимди тандаңыз"
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr "\"%s\" конфигурацияланган тил картасын жүктөө мүмкүн эмес. Бул тил үчүн транслитерация туура иштебейт."
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr "Жеткиликтүү тил картасын тандаңыз же жок болгон карта файлын калыбына келтириңиз"
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr "Татаал конфигурация же шайкештик көйгөйлөрү үчүн, профессионалдык жардам бул жерден жеткиликтүү"

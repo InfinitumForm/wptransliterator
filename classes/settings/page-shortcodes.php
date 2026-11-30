@@ -58,3 +58,13 @@
 </ul>
 <br><br>
 <?php printf('<p><b>%s</b></p>', __('This shortcodes work independently of the plugin settings and can be used anywhere within WordPress pages, posts, taxonomies and widgets (if they support it).', 'serbian-transliteration')); ?>
+
+<br>
+<h2 style="margin:0;"><?php esc_html_e('Link for the active script', 'serbian-transliteration'); ?></h2>
+<p><?php esc_html_e('The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing.', 'serbian-transliteration'); ?></p>
+<p><?php esc_html_e('Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported.', 'serbian-transliteration'); ?></p>
+<p><?php esc_html_e('Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text.', 'serbian-transliteration'); ?></p>
+<p><code class="lang-txt">[rstr_link cyr="/wp-content/uploads/document-cyr.pdf" lat="/wp-content/uploads/document-lat.pdf"]</code></p>
+<p><?php esc_html_e('For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content.', 'serbian-transliteration'); ?></p>
+<p><code class="lang-txt">[rstr_link cyr="https://example.com/cyr/files.zip?version=2&amp;view=full#files" lat="https://example.com/lat/files.zip?version=2&amp;view=full#files" text="<?php esc_html_e('Download files', 'serbian-transliteration'); ?>"]</code></p>
+<p><?php esc_html_e('Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content.', 'serbian-transliteration'); ?></p>

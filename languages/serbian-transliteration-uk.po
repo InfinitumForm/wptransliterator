@@ -1067,9 +1067,8 @@ msgstr "Шорткоди"
 msgid "PHP Functions"
 msgstr "PHP-функції"
 
-#: classes/settings.php:88
-msgid "5 stars?"
-msgstr "5 зірок?"
+#~ msgid "5 stars?"
+#~ msgstr "5 зірок?"
 
 #: classes/settings.php:97
 msgid "Transliteration Settings"
@@ -1364,7 +1363,7 @@ msgstr "Вимкнено"
 
 #: classes/settings/page-debug.php:45
 msgid "WordPress multisite"
-msgstr "WordPress multisite"
+msgstr "Мережа сайтів WordPress"
 
 #: classes/settings/page-debug.php:50
 msgid "WooCommerce active"
@@ -1416,7 +1415,7 @@ msgstr "Операційна система"
 
 #: classes/settings/page-debug.php:109
 msgid "User agent"
-msgstr "User agent"
+msgstr "Агент користувача"
 
 #: classes/settings/page-debug.php:113
 msgid "Plugin directory path"
@@ -2161,3 +2160,115 @@ msgstr "Поточний REST-запит"
 #: classes/settings/page-debug.php:58
 msgid "Current AJAX request"
 msgstr "Поточний AJAX-запит"
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr "Посилання для активної писемності"
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr "У режимі кирилиці використовується URL з cyr, а в режимі латиниці — з lat. Якщо вибраний URL відсутній або недійсний, шорткод нічого не показує."
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr "Використовуйте відносні шляхи або абсолютні HTTP(S) URL для сторінок і файлів, як-от PDF, DOCX, XLSX і ZIP. Підтримуються рядки запиту та фрагменти URL."
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr "Без text шорткод показує вибраний URL як звичайний текст. Фільтри вмісту сайту можуть транслітерувати цей текст."
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr "Щоб створити клікабельне посилання, задайте його текст у text. Вставте весь шорткод у блок «Шорткод» у редакторі блоків або у вміст класичного редактора."
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr "Завантажити файли"
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr "Поля URL посилань у редакторах на зразок Gutenberg можуть зберігати шорткод як закодований URL. Використовуйте клікабельну форму у вмісті з підтримкою шорткодів."
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr "Ця функція застаріла й буде вилучена. Замініть її функцією `get_script()`"
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr "Підтримати через Ko-fi"
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr "Перегляньте інші безкоштовні плагіни WordPress, які можуть вам знадобитися."
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr "Оцінка"
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr "Активні встановлення"
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr "Переглянути плагін"
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr "Інші корисні плагіни"
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr "Для Transliterator потрібне розширення PHP mbstring"
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr "Transliterator не може запустити вибраний режим"
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr "Transliterator не може завантажити вибрану мовну таблицю"
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr "Потрібні функції для роботи з багатобайтовими рядками недоступні. Транслітерація тексту Unicode може завершитися помилкою."
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr "Попросіть постачальника хостингу ввімкнути розширення PHP mbstring для цього сайту."
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr "Вибрано режим Phantom, але розширення PHP DOM недоступне. Цей режим не може запуститися належним чином."
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr "Вибрано режим лише для WooCommerce, але Transliterator не виявив активного плагіна WooCommerce. Цей режим недоступний."
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr "Вибраний режим транслітерації «%s» недоступний. Транслітерація може не запуститися належним чином."
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr "Перевірте налаштування Transliterator і виберіть доступний режим"
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr "Не вдалося завантажити налаштовану мовну таблицю «%s». Транслітерація цією мовою не працюватиме належним чином."
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr "Виберіть доступну мовну таблицю або відновіть відсутній файл таблиці"
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr "Зі складними проблемами налаштування або сумісності фахову допомогу надає"
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
+msgstr "INFINITUM FORM"

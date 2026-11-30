@@ -11,6 +11,7 @@ class Transliteration_Shortcodes extends Transliteration
         // Default shortcodes
         $this->add_shortcode('rstr_selector', 'script_selector');
         $this->add_shortcode('rstr_img', 'img');
+        $this->add_shortcode('rstr_link', 'link');
         $this->add_shortcode('transliteration', 'transliteration');
 
         // New shortcodes
@@ -184,6 +185,59 @@ class Transliteration_Shortcodes extends Transliteration
             default:
                 return $content;
         }
+    }
+
+    /**
+     * Return a URL or a link for the visitor's active script.
+     *
+     * @param array $attr Shortcode attributes.
+     * @return string Escaped URL, link HTML, or an empty string.
+     */
+    public function link($attr = []): string
+    {
+        $attr = shortcode_atts([
+            'cyr'  => '',
+            'lat'  => '',
+            'text' => '',
+        ], $attr, 'rstr_link');
+
+        $script = Transliteration_Utilities::get_current_script();
+        $url    = trim((string) ($attr[$script] ?? ''));
+        // Accept HTML-escaped ampersands from editor content.
+        $url    = html_entity_decode($url, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+
+        if ($url === '' || preg_match('~[\x00-\x20\x7f<>"\\\\]~', $url)) {
+            return '';
+        }
+
+        $parts = wp_parse_url($url);
+        if ($parts === false || (isset($parts['scheme']) && !in_array(strtolower($parts['scheme']), ['http', 'https'], true))) {
+            return '';
+        }
+
+        $relative = !isset($parts['scheme']) && strpos($url, '//') !== 0;
+        if (!$relative && !isset($parts['host'])) {
+            return '';
+        }
+
+        // A relative path cannot contain a colon in its first segment.
+        if ($relative && strpos(substr($url, 0, strcspn($url, '/?#')), ':') !== false) {
+            return '';
+        }
+
+        // Check relative references with a leading slash so WordPress preserves their syntax.
+        $url_to_check = $relative ? '/' . $url : $url;
+        if (esc_url_raw($url_to_check, ['http', 'https']) !== $url_to_check) {
+            return '';
+        }
+
+        $url = htmlspecialchars($url, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+
+        if ($attr['text'] === '') {
+            return $url;
+        }
+
+        return sprintf('<a href="%s">%s</a>', $url, esc_html($attr['text']));
     }
 
     /*

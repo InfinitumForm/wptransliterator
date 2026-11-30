@@ -1,0 +1,2027 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Transliterator\n"
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-11-30 16:26+0100\n"
+"Last-Translator: Transliterator contributors\n"
+"Language-Team: hy\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr "Հղում ակտիվ գրի համար"
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr "Կիրիլյան գրի համար օգտագործվում է cyr-ում նշված URL-ը, իսկ լատինագրի համար՝ lat-ում նշվածը։ Եթե ընտրված URL-ը բացակայում է կամ անվավեր է, կարճ կոդը ոչինչ չի ցուցադրում։"
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr "Էջերի և PDF, DOCX, XLSX ու ZIP տեսակի ֆայլերի համար օգտագործեք հարաբերական ուղիներ կամ բացարձակ HTTP(S) URL-ներ։ Աջակցվում են հարցման տողերը և URL-ի հատվածները։"
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr "Առանց text-ի կարճ կոդը ցույց է տալիս ընտրված URL-ը որպես սովորական տեքստ։ Կայքի բովանդակության զտիչները կարող են տառադարձել այդ տեքստը։"
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr "Սեղմելի հղում ստեղծելու համար դրա տեքստը նշեք text-ում։ Ամբողջ կարճ կոդը տեղադրեք բլոկների խմբագրիչի «Կարճ կոդ» բլոկում կամ դասական խմբագրիչի բովանդակության մեջ։"
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr "Ներբեռնել ֆայլերը"
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr "Gutenberg-ի նման խմբագրիչներում հղման URL-ի դաշտը կարող է կարճ կոդը պահել որպես կոդավորված URL։ Սեղմելի ձևն օգտագործեք կարճ կոդեր աջակցող բովանդակության մեջ։"
+
+#: classes/blocks.php:19
+msgctxt "Block Editor: Script selector"
+msgid "Latin"
+msgstr "Լատինագիր"
+
+#: classes/blocks.php:22
+msgctxt "Block Editor: Script selector"
+msgid "Cyrillic"
+msgstr "Կիրիլագիր"
+
+#: classes/blocks.php:45
+msgctxt "Block Editor: Script selector"
+msgid "Script Selector"
+msgstr "Գրի ընտրություն"
+
+#: classes/menus.php:34 classes/settings.php:52 classes/settings.php:98
+#: classes/settings.php:362 classes/settings.php:438 classes/settings.php:476
+#: classes/settings.php:514 classes/settings.php:561 classes/settings.php:592
+#: classes/settings.php:630 classes/settings.php:660
+msgid "Transliteration"
+msgstr "Տառադարձում"
+
+#: classes/menus.php:49 classes/menus.php:51 classes/settings-fields.php:506
+#: classes/settings-fields.php:582 classes/settings.php:128
+#: classes/settings.php:203 classes/settings/page-functions.php:164
+#: classes/shortcodes.php:38 classes/utilities.php:1292
+#: classes/utilities.php:1677 functions.php:445
+msgid "Latin"
+msgstr "Լատինագիր"
+
+#: classes/menus.php:50 classes/menus.php:51 classes/settings-fields.php:505
+#: classes/settings-fields.php:583 classes/settings.php:129
+#: classes/settings.php:204 classes/settings/page-functions.php:159
+#: classes/shortcodes.php:37 classes/utilities.php:1293
+#: classes/utilities.php:1681 functions.php:441
+msgid "Cyrillic"
+msgstr "Կիրիլագիր"
+
+#: classes/menus.php:87
+msgid "Help"
+msgstr "Օգնություն"
+
+#: classes/menus.php:97
+msgid "Add to Menu"
+msgstr "Ավելացնել ընտրացանկին"
+
+#: classes/settings-fields.php:77
+msgid "Global Settings"
+msgstr "Ընդհանրական կարգավորումներ"
+
+#: classes/settings-fields.php:92
+msgid "Transliteration Mode"
+msgstr "Տառադարձման ռեժիմ"
+
+#: classes/settings-fields.php:100
+msgid "First visit mode"
+msgstr "Առաջին այցի ռեժիմ"
+
+#: classes/settings-fields.php:108
+msgid "Language scheme"
+msgstr "Լեզվական սխեմա"
+
+#: classes/settings-fields.php:116
+msgid "Plugin Mode"
+msgstr "Հավելման ռեժիմ"
+
+#: classes/settings-fields.php:142
+msgid "Transliteration Filters"
+msgstr "Տառադարձման զտիչներ"
+
+#: classes/settings-fields.php:171
+msgid "Special Settings"
+msgstr "Հատուկ կարգավորումներ"
+
+#: classes/settings-fields.php:178
+msgid "Enable cache support"
+msgstr "Միացնել քեշավորման աջակցությունը"
+
+#: classes/settings-fields.php:231
+msgid "WP Admin"
+msgstr "WP Admin"
+
+#: classes/settings-fields.php:267
+msgid "Media Settings"
+msgstr "Մեդիա կայանքներ"
+
+#: classes/settings-fields.php:320
+msgid "Search Mode"
+msgstr "Որոնման ռեժիմ"
+
+#: classes/settings-fields.php:333
+msgid "SEO Settings"
+msgstr "SEO-ի կարգավորումներ"
+
+#: classes/settings-fields.php:361 classes/utilities.php:1598
+msgid "Exclusion"
+msgstr "Բացառում"
+
+#: classes/settings-fields.php:543
+msgid "Transliteration disabled"
+msgstr "Տառադարձումն անջատված է"
+
+#: classes/settings-fields.php:544 classes/settings.php:736
+#: classes/settings/page-shortcodes.php:11 classes/settings/page-tags.php:11
+#: classes/utilities.php:1669
+msgid "Cyrillic to Latin"
+msgstr "Կիրիլագրից լատինագիր"
+
+#: classes/settings-fields.php:545 classes/settings.php:737
+#: classes/settings/page-shortcodes.php:17 classes/settings/page-tags.php:14
+#: classes/utilities.php:1673
+msgid "Latin to Cyrillic"
+msgstr "Լատինագրից կիրիլագիր"
+
+#: classes/settings-fields.php:729 classes/settings-fields.php:749
+#: classes/settings-fields.php:769 classes/settings-fields.php:789
+#: classes/settings-fields.php:808 classes/settings-fields.php:827
+#: classes/settings-fields.php:849 classes/settings-fields.php:869
+#: classes/settings-fields.php:888 classes/settings-fields.php:910
+#: classes/settings-fields.php:932 classes/settings-fields.php:978
+#: classes/settings-fields.php:997 classes/settings-fields.php:1059
+#: classes/settings-fields.php:1098 classes/settings.php:740
+#: classes/settings.php:744 classes/settings.php:748 classes/settings.php:752
+#: classes/utilities.php:1657
+msgid "Yes"
+msgstr "Այո"
+
+#: classes/settings-fields.php:730 classes/settings-fields.php:750
+#: classes/settings-fields.php:770 classes/settings-fields.php:790
+#: classes/settings-fields.php:809 classes/settings-fields.php:828
+#: classes/settings-fields.php:850 classes/settings-fields.php:870
+#: classes/settings-fields.php:889 classes/settings-fields.php:911
+#: classes/settings-fields.php:933 classes/settings-fields.php:979
+#: classes/settings-fields.php:998 classes/settings-fields.php:1060
+#: classes/settings-fields.php:1099 classes/settings.php:741
+#: classes/settings.php:745 classes/settings.php:749 classes/settings.php:753
+#: classes/utilities.php:1661
+msgid "No"
+msgstr "Ոչ"
+
+#: classes/settings-fields.php:970
+msgid "my-upload-file.jpg"
+msgstr "my-upload-file.jpg"
+
+#: classes/settings-fields.php:1077
+msgid "Transliterate"
+msgstr "Տառադարձել"
+
+#: classes/settings-sidebars.php:18 classes/settings/page-credits.php:56
+msgid "Banca Intesa a.d. Beograd"
+msgstr "Banca Intesa a.d. Beograd"
+
+#: classes/settings.php:64 serbian-transliteration.php:188
+msgid "Settings saved."
+msgstr "Կայանքները պահպանվեցին։"
+
+#: classes/settings.php:77 classes/settings.php:758
+msgid "Settings"
+msgstr "Կայանքներ"
+
+#: classes/settings.php:86 classes/settings.php:237
+msgid "Shortcodes"
+msgstr "Կարճ կոդեր"
+
+#: classes/settings.php:87 classes/settings.php:238
+msgid "PHP Functions"
+msgstr "PHP-ի ֆունկցիաներ"
+
+#: classes/settings.php:97
+msgid "Transliteration Settings"
+msgstr "Տառադարձման կարգավորումներ"
+
+#: classes/settings.php:130 classes/settings.php:205
+msgid "To Latin"
+msgstr "Լատինագրի"
+
+#: classes/settings.php:131 classes/settings.php:206
+msgid "To Cyrillic"
+msgstr "Կիրիլագրի"
+
+#: classes/settings.php:239
+msgid "Tags"
+msgstr "Պիտակներ"
+
+#: classes/settings.php:245
+msgid "Transliteration Tool"
+msgstr "Տառադարձման գործիք"
+
+#: classes/settings.php:246
+msgid "Permalink Tool"
+msgstr "Մշտական հղումների գործիք"
+
+#: classes/settings.php:267
+msgid "General Settings"
+msgstr "Ընդհանուր կայանքներ"
+
+#: classes/settings.php:271 classes/settings.php:759
+msgid "Documentation"
+msgstr "Փաստաթղթեր"
+
+#: classes/settings.php:275 classes/settings.php:760
+msgid "Tools"
+msgstr "Գործիքներ"
+
+#: classes/settings.php:279 classes/settings.php:761
+msgid "Debug"
+msgstr "Վրիպազերծում"
+
+#: classes/settings.php:283 classes/settings.php:660 classes/settings.php:762
+#: classes/settings/page-credits.php:60
+msgid "Credits"
+msgstr "Աջակցողներ"
+
+#: classes/settings.php:300 classes/settings/page-credits.php:52
+msgid "Support"
+msgstr "Աջակցություն"
+
+#: classes/settings.php:383 classes/settings.php:392
+msgid "Save Changes"
+msgstr "Պահպանել փոփոխությունները"
+
+#: classes/settings.php:763
+msgid "Rate us"
+msgstr "Գնահատեք մեզ"
+
+#: classes/settings/page-debug.php:69
+msgid "Tagline"
+msgstr "Կարճ նկարագրությունը"
+
+#: classes/settings/page-debug.php:85
+msgid "Encoding for pages and feeds"
+msgstr "Էջերի և լրահոսերի կոդավորումը"
+
+#: classes/settings/page-debug.php:89
+msgid "Content-Type"
+msgstr "Content-Type"
+
+#: classes/settings/page-permalinks.php:4
+msgid "Warning:"
+msgstr "Զգուշացում՝"
+
+#: classes/settings/page-shortcodes.php:5 classes/settings/page-tags.php:5
+msgid "Keep exact content"
+msgstr "Պահպանել բովանդակությունն անփոփոխ"
+
+#: classes/settings/page-shortcodes.php:8 classes/settings/page-tags.php:8
+msgid "Skip active transliteration"
+msgstr "Բաց թողնել ակտիվ տառադարձումը"
+
+#: classes/utilities.php:1621 classes/utilities.php:1635
+msgid "Value"
+msgstr "Արժեքը"
+
+#: classes/utilities.php:1634
+msgid "Key"
+msgstr "Բանալի"
+
+#: classes/utilities.php:1685
+msgid "Disabled"
+msgstr "Անջատված է"
+
+#: classes/wp-cli.php:126
+#, php-format
+msgid "%d permalink was successfully transliterated."
+msgid_plural "%d permalinks were successfully transliterated."
+msgstr[0] "%d մշտական հղում հաջողությամբ տառադարձվեց։"
+msgstr[1] "%d մշտական հղում հաջողությամբ տառադարձվեց։"
+
+#: serbian-transliteration.php:156 serbian-transliteration.php:157
+msgid "Transliterator"
+msgstr "Transliterator"
+
+#: serbian-transliteration.php:236
+msgid "Enable"
+msgstr "Միացնել"
+
+msgid "https://wordpress.org/plugins/serbian-transliteration/"
+msgstr "https://wordpress.org/plugins/serbian-transliteration/"
+
+msgid "Ivijan-Stefan Stipić"
+msgstr "Ivijan-Stefan Stipić"
+
+msgid "https://profiles.wordpress.org/ivijanstefan/"
+msgstr "https://profiles.wordpress.org/ivijanstefan/"
+
+#: classes/settings-sidebars.php:70
+msgid "Contributors"
+msgstr "Աջակցողներ"
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr "Այս ֆունկցիան հնացած է և կհեռացվի։ Փոխարինեք այն `get_script()` ֆունկցիայով"
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr "Աջակցեք Ko-fi-ի միջոցով"
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr "Դիտեք նաև WordPress-ի այլ անվճար հավելումներ, որոնք կարող են օգտակար լինել ձեզ։"
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr "Գնահատական"
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr "Ակտիվ տեղադրումներ"
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr "Դիտել հավելումը"
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr "Այլ օգտակար հավելումներ"
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr "Transliterator-ին անհրաժեշտ է PHP-ի mbstring ընդլայնումը"
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr "Transliterator-ը չի կարող գործարկել ընտրված ռեժիմը"
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr "Transliterator-ը չի կարող բեռնել ընտրված լեզվի համապատասխանությունների աղյուսակը"
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr "Բազմաբայթ տողերի հետ աշխատելու անհրաժեշտ ֆունկցիաները հասանելի չեն։ Unicode տեքստի տառադարձումը կարող է ձախողվել։"
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr "Խնդրեք հոսթինգի մատակարարին այս կայքի համար միացնել PHP-ի mbstring ընդլայնումը։"
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr "Ընտրված է Phantom ռեժիմը, սակայն PHP-ի DOM ընդլայնումը հասանելի չէ։ Ռեժիմը չի կարող ճիշտ գործարկվել։"
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr "Ընտրված է միայն WooCommerce-ի համար նախատեսված ռեժիմը, սակայն Transliterator-ը չի հայտնաբերել ակտիվ WooCommerce հավելումը։ Ռեժիմը հասանելի չէ։"
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr "Տառադարձման ընտրված «%s» ռեժիմը հասանելի չէ։ Տառադարձումը կարող է ճիշտ չգործարկվել։"
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr "Ստուգեք Transliterator-ի կարգավորումները և ընտրեք հասանելի ռեժիմ"
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr "Կարգավորումներում նշված «%s» լեզվական աղյուսակը չի բեռնվում։ Այս լեզվի տառադարձումը ճիշտ չի աշխատի։"
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr "Ընտրեք հասանելի լեզվական աղյուսակ կամ վերականգնեք պակասող ֆայլը"
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr "Կարգավորման կամ համատեղելիության բարդ խնդիրների դեպքում մասնագիտական օգնություն է տրամադրում"
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
+msgstr "INFINITUM FORM"
+
+#: classes/blocks.php:43
+msgctxt "Block Editor: Script selector"
+msgid "Choose your display type:"
+msgstr "Ընտրեք ձեր ցուցադրման տեսակը."
+
+#: classes/blocks.php:47
+msgctxt "Block Editor: Script selector"
+msgid "Inline"
+msgstr "Նույն տողում"
+
+#: classes/blocks.php:48
+msgctxt "Block Editor: Script selector"
+msgid "Select"
+msgstr "Ընտրեք"
+
+#: classes/blocks.php:49
+msgctxt "Block Editor: Script selector"
+msgid "List"
+msgstr "Ցուցակ"
+
+#: classes/blocks.php:50
+msgctxt "Block Editor: Script selector"
+msgid "List items"
+msgstr "Ցանկի տարրեր"
+
+#: classes/blocks.php:53
+msgctxt "Block Editor: Script selector"
+msgid "Separator:"
+msgstr "Տարանջատիչ:"
+
+#: classes/blocks.php:54
+msgctxt "Block Editor: Script selector"
+msgid "Cyrillic caption:"
+msgstr "Կիրիլիցա վերնագիր."
+
+#: classes/blocks.php:55
+msgctxt "Block Editor: Script selector"
+msgid "Latin Caption:"
+msgstr "Լատինական մակագրություն:"
+
+#: classes/debug.php:341
+msgid "undefined"
+msgstr "չսահմանված"
+
+#: classes/filters.php:129
+msgid "Freelance Jobs - Find or post freelance jobs"
+msgstr "Freelance Jobs - Գտեք կամ տեղադրեք անկախ աշխատատեղեր"
+
+#: classes/filters.php:134
+msgid "Contra Team - A complete hosting solution in one place"
+msgstr "Contra Team - Հոսթինգի ամբողջական լուծում մեկ տեղում"
+
+#: classes/menus.php:90
+msgid ""
+"To insert language script selector just add a relative link after the link's "
+"keyword, example :"
+msgstr "Գրելու համակարգի ընտրիչը տեղադրելու համար պարզապես հղումի հիմնաբառից հետո ավելացրեք հարաբերական հղում, օրինակ՝"
+
+#: classes/menus.php:91
+msgid "You can also use"
+msgstr "Կարող եք նաև օգտագործել"
+
+#: classes/menus.php:91
+msgid "for change to Latin or use"
+msgstr "լատիներեն փոխելու կամ օգտագործման համար"
+
+#: classes/menus.php:91
+msgid "for change to Cyrillic"
+msgstr "կիրիլիցայի փոփոխության համար"
+
+#: classes/menus.php:118
+#, php-format
+msgid ""
+"The name of this navigation is written by always putting the Latin name "
+"first, then the Cyrillic one second, separated by the sign %s"
+msgstr "Այս նավիգացիայի անվանումը գրվում է՝ միշտ առաջինը դնելով լատիներեն անվանումը, այնուհետև կիրիլիցան մեկ վայրկյան՝ բաժանված %s նշանով։"
+
+#: classes/menus.php:119
+msgid "Example: Latinica | Ћирилица"
+msgstr "Օրինակ՝ Latinica | Ћирилица"
+
+#: classes/menus.php:120
+msgid "Note that the white space around them will be cleared."
+msgstr "Նկատի ունեցեք, որ դրանց շուրջ սպիտակ տարածությունը կջնջվի։"
+
+#: classes/notifications.php:158
+#, php-format
+msgid ""
+"You have been using <b> %1$s </b> plugin for a while. We hope you liked it!"
+msgstr "Դուք որոշ ժամանակ օգտագործում եք <b> %1$s</b> հավելվածը: Հուսով ենք, որ այն ձեզ դուր եկավ:"
+
+#: classes/notifications.php:158
+msgid ""
+"Please give us a quick rating, it works as a boost for us to keep working on "
+"the plugin!"
+msgstr "Խնդրում ենք մեզ արագ գնահատական ​​տալ, այն աշխատում է որպես խթան, որպեսզի շարունակենք աշխատել plugin-ի վրա:"
+
+#: classes/notifications.php:158
+msgid "Rate Now!"
+msgstr "Գնահատեք հիմա:"
+
+#: classes/notifications.php:158
+msgid "I've already done that!"
+msgstr "Ես արդեն արել եմ դա:"
+
+#: classes/notifications.php:177
+#, php-format
+msgid ""
+"Hey there! It's been a while since you've been using the <b> %1$s </b> plugin"
+msgstr "Ողջույն: Արդեն երկար ժամանակ է, ինչ օգտագործում եք <b> %1$s</b> փլագինը"
+
+#: classes/notifications.php:182
+#, php-format
+msgid ""
+"I'm glad to hear you're enjoying the plugin. I've put a lot of time and "
+"effort into ensuring that your website runs smoothly. If you're feeling "
+"generous, how about %s for my hard work? 😊"
+msgstr "Ես ուրախ եմ լսել, որ դուք վայելում եք հավելվածը: Ես շատ ժամանակ և ջանք եմ ծախսել՝ ապահովելու համար, որ ձեր կայքը սահուն աշխատի: Եթե ​​դուք ձեզ մեծահոգի եք զգում, ի՞նչ կասեք %s իմ քրտնաջան աշխատանքի համար: 😊"
+
+#: classes/notifications.php:183
+msgid "treating me to a coffee"
+msgstr "ինձ սուրճ է հյուրասիրում"
+
+#: classes/notifications.php:186 classes/notifications.php:213
+#, php-format
+msgid "Or simply %s forever."
+msgstr "Կամ պարզապես %s ընդմիշտ։"
+
+#: classes/notifications.php:187 classes/notifications.php:214
+msgid "hide this message"
+msgstr "թաքցնել այս հաղորդագրությունը"
+
+#: classes/notifications.php:200
+#, php-format
+msgid ""
+"Hey there! It's been a while since you've been using the <b>%1$s</b> plugin"
+msgstr "Ողջույն: Արդեն երկար ժամանակ է, ինչ օգտագործում եք <b>%1$s</b> փլագինը"
+
+#: classes/notifications.php:204
+msgid ""
+"I'm really happy to see this plugin being useful for your website. If you "
+"ever feel like giving back, here's one way to do it."
+msgstr "Ես իսկապես ուրախ եմ տեսնել, որ այս հավելվածը օգտակար է ձեր կայքի համար: Եթե ​​երբևէ ցանկություն ունեք վերադարձնելու, ահա դա անելու մեկ եղանակ։"
+
+#: classes/notifications.php:206
+msgid "Bank account (Banca Intesa a.d. Beograd):"
+msgstr "Բանկային հաշիվ (Banca Intesa a.d. Beograd):"
+
+#: classes/notifications.php:210
+msgid "Every little bit helps, and I truly appreciate it! ❤️"
+msgstr "Ամեն մի քիչ օգնում է, և ես իսկապես գնահատում եմ դա: ❤️"
+
+#: classes/notifications.php:228
+#, php-format
+msgid "Find Work or %1$s in Serbia, Bosnia, Croatia, and Beyond!"
+msgstr "Գտեք աշխատանք կամ %1$s Սերբիայում, Բոսնիայում, Խորվաթիայում և դրանից դուրս:"
+
+#: classes/notifications.php:228
+#, php-format
+msgid ""
+"Visit %2$s to connect with skilled professionals across the region. Whether "
+"you need a project completed or are looking for work, our platform is your "
+"gateway to successful collaboration."
+msgstr "Այցելեք %2$s՝ կապ հաստատելու հմուտ մասնագետների հետ ողջ տարածաշրջանում: Անկախ նրանից, թե դուք ավարտված ծրագրի կարիք ունեք, թե աշխատանք եք փնտրում, մեր հարթակը հաջող համագործակցության ձեր դարպասն է։"
+
+#: classes/notifications.php:229
+msgid "Hire Top Freelancers"
+msgstr "Վարձեք լավագույն ազատ մասնագետներին"
+
+#: classes/notifications.php:230
+msgid "Freelance Jobs"
+msgstr "Ազատ աշխատատեղեր"
+
+#: classes/notifications.php:231
+msgid "Join us today!"
+msgstr "Միացե՛ք մեզ այսօր:"
+
+#: classes/requirements.php:47
+msgid ""
+"This plugin uses cookies and should be listed in your Privacy Policy page to "
+"prevent privacy issues."
+msgstr "Այս փլագինը օգտագործում է թխուկներ և պետք է նշված լինի ձեր Գաղտնիության քաղաքականության էջում՝ գաղտնիության հետ կապված խնդիրներ կանխելու համար։"
+
+#: classes/requirements.php:51
+msgid "Suggested text:"
+msgstr "Առաջարկվող տեքստ."
+
+#: classes/requirements.php:54
+#, php-format
+msgid "This website uses the %1$s plugin to transliterate content."
+msgstr "Այս կայքը օգտագործում է %1$s հավելվածը՝ բովանդակությունը տառադարձելու համար։"
+
+#: classes/requirements.php:59
+msgid ""
+"This is a simple and easy add-on with which this website translates content "
+"from Cyrillic to Latin and vice versa. This transliteration plugin also "
+"supports special shortcodes and functions that use cookies to specify the "
+"language script."
+msgstr "Սա պարզ և հեշտ հավելում է, որով այս կայքը բովանդակությունը թարգմանում է կիրիլիցայից լատիներեն և հակառակը: Այս տառադարձման հավելվածն աջակցում է նաև հատուկ կարճ կոդեր և գործառույթներ, որոնք օգտագործում են թխուկներ՝ գրելու համակարգը նշելու համար։"
+
+#: classes/requirements.php:62
+#, php-format
+msgid ""
+"These cookies do not affect your privacy because they are not intended for "
+"tracking and analytics. These cookies can have only two values: \"%1$s\" or "
+"\"%2$s\"."
+msgstr "Այս թխուկները չեն ազդում ձեր գաղտնիության վրա, քանի որ դրանք նախատեսված չեն հետևելու և վերլուծության համար: Այս թխուկները կարող են ունենալ միայն երկու արժեք՝ «%1$s» կամ «%2$s»։"
+
+#: classes/requirements.php:97
+#, php-format
+msgid "Important upgrade notice for the version %s:"
+msgstr "Կարևոր թարմացման ծանուցում %s տարբերակի համար."
+
+#: classes/requirements.php:112
+msgid ""
+"NOTE: Before doing the update, it would be a good idea to backup your "
+"WordPress installations and settings."
+msgstr "ԾԱՆՈԹՈՒԹՅՈՒՆ. Նախքան թարմացումը կատարելը, լավ գաղափար կլինի կրկնօրինակել ձեր WordPress տեղադրումները և կարգավորումները։"
+
+#: classes/requirements.php:151
+#, php-format
+msgid ""
+"The %1$s cannot run on PHP versions older than PHP %2$s. Please contact your "
+"host and ask them to upgrade."
+msgstr "%1$s-ը չի կարող աշխատել PHP PHP %2$s-ից ավելի հին տարբերակների վրա: Խնդրում ենք կապվել ձեր հյուրընկալողի հետ և խնդրեք նրան թարմացնել։"
+
+#: classes/requirements.php:160
+msgid "Transliteration plugin requires attention:"
+msgstr "Transliteration plugin-ը ուշադրություն է պահանջում."
+
+#: classes/requirements.php:162
+#, php-format
+msgid ""
+"Your plugin works under Only WooCoomerce mode and you need to %s because "
+"WooCommerce is no longer active."
+msgstr "Ձեր փլագինը աշխատում է միայն WooCoomerce ռեժիմում, և դուք պետք է %s, քանի որ WooCommerce-ն այլևս ակտիվ չէ։"
+
+#: classes/requirements.php:163
+msgid "update your settings"
+msgstr "թարմացրեք ձեր կարգավորումները"
+
+#: classes/requirements.php:174
+msgid ""
+"Transliteration plugin requires a Multibyte String PHP extension (mbstring)."
+msgstr "Transliteration plugin-ը պահանջում է Multibyte String PHP ընդլայնում (mbstring)։"
+
+#: classes/requirements.php:176
+#, php-format
+msgid "Without %s you will not be able to use this plugin."
+msgstr "Առանց %s-ի դուք չեք կարողանա օգտագործել այս փլագինը։"
+
+#: classes/requirements.php:177
+msgid "Multibyte String Installation"
+msgstr "Multibyte String տեղադրում"
+
+#: classes/requirements.php:177
+msgid "this PHP extension"
+msgstr "այս PHP ընդլայնումը"
+
+#: classes/requirements.php:200
+#, php-format
+msgid ""
+"The %1$s cannot run on WordPress versions older than %2$s. Please update "
+"your WordPress installation."
+msgstr "%1$s-ը չի կարող աշխատել WordPress %2$s-ից ավելի հին տարբերակների վրա: Խնդրում ենք թարմացնել ձեր WordPress տեղադրումը։"
+
+#: classes/settings-fields.php:84
+msgid "My site is"
+msgstr "Իմ կայքը"
+
+#: classes/settings-fields.php:124
+msgid "Force transliteration permalinks to latin"
+msgstr "Ստիպել տառադարձման մշտական հղումները լատիներեն"
+
+#: classes/settings-fields.php:135
+msgid "Filters"
+msgstr "Զտիչներ"
+
+#: classes/settings-fields.php:150
+msgid ""
+"Exclude Latin words that you do not want to be transliterated to the "
+"Cyrillic."
+msgstr "Բացառեք լատիներեն բառերը, որոնք չեք ցանկանում տառադարձվել կիրիլիցայի։"
+
+#: classes/settings-fields.php:158
+msgid ""
+"Exclude Cyrillic words that you do not want to be transliterated to the "
+"Latin."
+msgstr "Բացառեք կիրիլիցա բառերը, որոնք դուք չեք ցանկանում, որ տառադարձվեն լատիներեն։"
+
+#: classes/settings-fields.php:186
+msgid "Force widget transliteration"
+msgstr "Վիդջեթի ստիպողական տառադարձում"
+
+#: classes/settings-fields.php:194
+msgid "Force e-mail transliteration"
+msgstr "Պարտադիր էլփոստի տառադարձում"
+
+#: classes/settings-fields.php:202
+msgid "Force transliteration for WordPress REST API"
+msgstr "Պարտադիր տառադարձում WordPress REST API-ի համար"
+
+#: classes/settings-fields.php:210
+msgid "Force transliteration for AJAX calls"
+msgstr "Ստիպել տառադարձում AJAX զանգերի համար"
+
+#: classes/settings-fields.php:210 classes/settings-fields.php:218
+msgid "EXPERIMENTAL"
+msgstr "ՓՈՐՁԱՐԱՐ"
+
+#: classes/settings-fields.php:218
+msgid "JavaScript Dynamic Transliteration"
+msgstr "JavaScript Դինամիկ տառադարձում"
+
+#: classes/settings-fields.php:238
+msgid "WP-Admin transliteration"
+msgstr "WP-Admin տառադարձություն"
+
+#: classes/settings-fields.php:246
+msgid "Allow Cyrillic Usernames"
+msgstr "Թույլատրել կիրիլյան օգտանունները"
+
+#: classes/settings-fields.php:254
+msgid "Allow Admin Tools"
+msgstr "Թույլատրել ադմինիստրատորի գործիքները"
+
+#: classes/settings-fields.php:274
+msgid "Transliterate filenames to latin"
+msgstr "Ֆայլերի անունները տառադարձեք լատիներեն"
+
+#: classes/settings-fields.php:282
+msgid "Filename delimiter"
+msgstr "Ֆայլի անվան սահմանազատիչ"
+
+#: classes/settings-fields.php:295
+msgid "WordPress Search"
+msgstr "WordPress Որոնում"
+
+#: classes/settings-fields.php:302
+msgid "Enable search transliteration"
+msgstr "Միացնել որոնման տառադարձումը"
+
+#: classes/settings-fields.php:311
+msgid "Fix Diacritics"
+msgstr "Ուղղել տարբերակիչ նշանները"
+
+#: classes/settings-fields.php:340
+msgid "Parameter URL selector"
+msgstr "Պարամետրի URL ընտրիչ"
+
+#: classes/settings-fields.php:348
+msgid "RSS transliteration"
+msgstr "RSS տառադարձություն"
+
+#: classes/settings-fields.php:371
+#, php-format
+msgid "Language: %s"
+msgstr "Լեզուն՝ %s"
+
+#: classes/settings-fields.php:394
+msgid "Misc."
+msgstr "Տարբեր"
+
+#: classes/settings-fields.php:401
+msgid "Enable body class"
+msgstr "Միացնել մարմնի դասը"
+
+#: classes/settings-fields.php:409
+msgid "Theme Support"
+msgstr "Թեմայի աջակցություն"
+
+#: classes/settings-fields.php:426
+msgid "Support the Project"
+msgstr "Աջակցեք նախագծին"
+
+#: classes/settings-fields.php:437
+msgid "Contributors & Developers"
+msgstr "Ներդրումներ և մշակողներ"
+
+#: classes/settings-fields.php:451
+msgid ""
+"This setting determines the mode of operation for the Transliteration plugin."
+msgstr "Այս պարամետրը որոշում է Transliteration հավելվածի աշխատանքի ռեժիմը։"
+
+#: classes/settings-fields.php:452
+msgid ""
+"Carefully choose the option that is best for your site and the plugin will "
+"automatically set everything you need for optimal performance."
+msgstr "Զգուշորեն ընտրեք այն տարբերակը, որը լավագույնն է ձեր կայքի համար, և փլագինը ավտոմատ կերպով կսահմանի այն ամենը, ինչ ձեզ անհրաժեշտ է օպտիմալ կատարման համար։"
+
+#: classes/settings-fields.php:457
+msgid ""
+"This section contains filters for exclusions, allowing you to specify "
+"content that should be excluded from transliteration, and also includes a "
+"filter to disable certain WordPress filters related to transliteration."
+msgstr "Այս բաժինը պարունակում է բացառումների զտիչներ, որոնք թույլ են տալիս նշել բովանդակություն, որը պետք է բացառվի տառադարձումից, ինչպես նաև ներառում է զտիչ՝ տառադարձման հետ կապված որոշ WordPress զտիչներ անջատելու համար։"
+
+#: classes/settings-fields.php:462
+msgid ""
+"These are special settings that can enhance transliteration and are used "
+"only if you need them."
+msgstr "Սրանք հատուկ կարգավորումներ են, որոնք կարող են բարելավել տառադարձությունը և օգտագործվում են միայն այն դեպքում, եթե դրանք ձեզ անհրաժեշտ են։"
+
+#: classes/settings-fields.php:467
+msgid "These settings apply to the administrative part."
+msgstr "Այս կարգավորումները վերաբերում են վարչական մասին։"
+
+#: classes/settings-fields.php:472
+msgid "Upload, view and control media and files."
+msgstr "Վերբեռնեք, դիտեք և կառավարեք լրատվամիջոցներն ու ֆայլերը։"
+
+#: classes/settings-fields.php:477
+msgid ""
+"Our plugin also has special SEO options that are very important for your "
+"project."
+msgstr "Մեր փլագինը ունի նաև հատուկ SEO տարբերակներ, որոնք շատ կարևոր են ձեր նախագծի համար։"
+
+#: classes/settings-fields.php:482
+msgid ""
+"Within this configuration section, you have the opportunity to customize "
+"your experience by selecting the particular languages for which you wish to "
+"turn off the transliteration function. This feature is designed to give you "
+"greater control and adaptability over how the system handles "
+"transliteration, allowing you to disable it for specific languages based on "
+"your individual needs or preferences."
+msgstr "Այս կազմաձևման բաժնում դուք հնարավորություն ունեք հարմարեցնել ձեր փորձը՝ ընտրելով այն լեզուներ, որոնց համար ցանկանում եք անջատել տառադարձման գործառույթը: Այս հատկությունը նախատեսված է ձեզ ավելի մեծ վերահսկողություն և հարմարվողականություն տալու համար, թե ինչպես է համակարգը վարում տառադարձումը, ինչը թույլ է տալիս անջատել այն հատուկ լեզուների համար՝ ելնելով ձեր անհատական ​​կարիքներից կամ նախասիրություններից։"
+
+#: classes/settings-fields.php:487
+msgid ""
+"Various interesting settings that can be used in the development of your "
+"project."
+msgstr "Տարբեր հետաքրքիր կարգավորումներ, որոնք կարող են օգտագործվել ձեր նախագծի մշակման համար։"
+
+#: classes/settings-fields.php:495
+msgid ""
+"This setting determines the search mode within the WordPress core depending "
+"on the type of language located in the database."
+msgstr "Այս պարամետրը որոշում է որոնման ռեժիմը WordPress միջուկում՝ կախված տվյալների բազայում տեղակայված լեզվի տեսակից։"
+
+#: classes/settings-fields.php:496
+msgid ""
+"The search type setting is mostly experimental and you need to test each "
+"variant so you can get the best result you need."
+msgstr "Որոնման տիպի կարգավորումը հիմնականում փորձնական է, և դուք պետք է փորձարկեք յուրաքանչյուր տարբերակ, որպեսզի կարողանաք ստանալ ձեզ անհրաժեշտ լավագույն արդյունքը։"
+
+#: classes/settings-fields.php:510
+msgid "Arabic"
+msgstr "արաբերեն"
+
+#: classes/settings-fields.php:512
+msgid "Armenian"
+msgstr "հայկ"
+
+#: classes/settings-fields.php:528
+msgid ""
+"Define whether your primary alphabet on the site is Latin or Cyrillic. If "
+"the primary alphabet is Cyrillic then choose Cyrillic. If it is Latin, then "
+"choose Latin. This option is crucial for the plugin to work properly."
+msgstr "Սահմանեք՝ կայքի ձեր հիմնական այբուբենը լատինական է, թե կիրիլիցա: Եթե ​​հիմնական այբուբենը կիրիլիցան է, ապա ընտրեք կիրիլիցան: Եթե ​​դա լատիներեն է, ապա ընտրեք լատիներեն: Այս տարբերակը չափազանց կարևոր է հավելյալի ճիշտ աշխատանքի համար։"
+
+#: classes/settings-fields.php:530
+msgid "Define whether your primary alphabet on the site."
+msgstr "Ընտրեք կայքի հիմնական գիրը։"
+
+#: classes/settings-fields.php:551
+msgid "Arabic to Latin"
+msgstr "արաբերենից լատիներեն"
+
+#: classes/settings-fields.php:552
+msgid "Latin to Arabic"
+msgstr "լատիներենից արաբերեն"
+
+#: classes/settings-fields.php:554
+msgid "Armenian to Latin"
+msgstr "Հայերենից լատիներեն"
+
+#: classes/settings-fields.php:555
+msgid "Latin to Armenian"
+msgstr "Լատիներենից հայերեն"
+
+#: classes/settings-fields.php:573
+msgid ""
+"This option determines the global transliteration of your web site. If you "
+"do not want to transliterate the entire website and use this plugin for "
+"other purposes, disable this option. This option does not affect to the "
+"functionality of short codes and tags."
+msgstr "Այս տարբերակը որոշում է ձեր վեբ կայքի գլոբալ տառադարձությունը: Եթե ​​դուք չեք ցանկանում տառադարձել ամբողջ կայքը և օգտագործել այս փլագինը այլ նպատակներով, անջատեք այս տարբերակը։ Այս տարբերակը չի ազդում կարճ կոդերի և պիտակների ֆունկցիոնալության վրա։"
+
+#: classes/settings-fields.php:593
+msgid ""
+"This option determines the type of language script that the visitors sees "
+"when they first time come to your site."
+msgstr "Այս տարբերակը որոշում է գրելու համակարգի տեսակը, որը այցելուները տեսնում են, երբ առաջին անգամ գալիս են ձեր կայք։"
+
+#: classes/settings-fields.php:602
+msgid "Automatical"
+msgstr "Ավտոմատ"
+
+#: classes/settings-fields.php:623
+msgid ""
+"This option defines the language script. Automatic script detection is the "
+"best way but if you are using a WordPress installation in a language that "
+"does not match the scripts supported by this plugin, then choose on which "
+"script you want the transliteration to be performed."
+msgstr "Այս տարբերակը սահմանում է գրելու համակարգը: Սցենարների ավտոմատ հայտնաբերումը լավագույն միջոցն է, բայց եթե դուք օգտագործում եք WordPress տեղադրում մի լեզվով, որը չի համապատասխանում այս հավելվածի կողմից աջակցվող սկրիպտներին, ապա ընտրեք, թե որ սցենարի վրա եք ցանկանում, որ կատարվի տառադարձումը։"
+
+#: classes/settings-fields.php:649
+msgid ""
+"This option configures the operating mode of the entire plugin and affects "
+"all aspects of the site related to transliteration. Each mode has its own "
+"set of filters, which are activated based on your specific needs. It's "
+"important to take the time to review and customize these settings according "
+"to your preferences."
+msgstr "Այս տարբերակը կարգավորում է ամբողջ փլագինի գործառնական ռեժիմը և ազդում է կայքի բոլոր ասպեկտների վրա՝ կապված տառադարձության հետ: Յուրաքանչյուր ռեժիմ ունի իր ֆիլտրերի հավաքածուն, որոնք ակտիվանում են ձեր հատուկ կարիքների հիման վրա: Կարևոր է ժամանակ հատկացնել այս կարգավորումները վերանայելու և հարմարեցնելու համար՝ ըստ ձեր նախասիրությունների։"
+
+#: classes/settings-fields.php:651
+msgid ""
+"Forced transliteration can sometimes cause problems if Latin is translated "
+"into Cyrillic in pages and posts. To this combination must be approached "
+"experimentally."
+msgstr "Հարկադիր տառադարձումը երբեմն կարող է խնդիրներ առաջացնել, եթե էջերում և գրառումներում լատիներեն թարգմանվում է կիրիլիցա: Այս համադրությանը պետք է փորձարարական մոտենալ։"
+
+#: classes/settings-fields.php:663
+msgid "Exclude filters you don't need (optional)"
+msgstr "Բացառեք այն զտիչները, որոնք ձեզ պետք չեն (ըստ ցանկության)"
+
+#: classes/settings-fields.php:669
+msgid "Select the transliteration filters you want to exclude."
+msgstr "Ընտրեք տառադարձման զտիչները, որոնք ցանկանում եք բացառել։"
+
+#: classes/settings-fields.php:670
+msgid ""
+"The filters you select here will not be transliterated (these filters do not "
+"work on forced transliteration)."
+msgstr "Այստեղ ձեր ընտրած զտիչները չեն տառադարձվի (այս ֆիլտրերը չեն աշխատում հարկադիր տառադարձման դեպքում)։"
+
+#: classes/settings-fields.php:683
+msgid "TIPS & TRICKS:"
+msgstr "ԽՈՐՀՈՒՐԴՆԵՐ և հնարքներ."
+
+#: classes/settings-fields.php:684
+msgid "You can find details about some of the listed filters in this article:"
+msgstr "Թվարկված ֆիլտրերից մի քանիսի մասին մանրամասներ կարող եք գտնել այս հոդվածում."
+
+#: classes/settings-fields.php:692
+#, php-format
+msgid ""
+"Since you are already a WooCommerce user, you also can see the following "
+"documentation: %s"
+msgstr "Քանի որ դուք արդեն WooCommerce օգտվող եք, կարող եք նաև տեսնել հետևյալ փաստաթղթերը՝ %s"
+
+#: classes/settings-fields.php:711 classes/settings-fields.php:721
+#, php-format
+msgid ""
+"Separate words, phrases, names and expressions with the sign %s or put it in "
+"a new row. HTML is not allowed."
+msgstr "Առանձնացրեք բառերը, արտահայտությունները, անուններն ու արտահայտությունները %s նշանով կամ դրեք նոր շարքում: HTML չի թույլատրվում։"
+
+#: classes/settings-fields.php:741
+msgid ""
+"JavaScript Dynamic Transliteration ensures that all dynamically loaded "
+"content is properly transliterated in real time. It processes AJAX, builder-"
+"generated, and frontend-rendered elements while preserving HTML structure, "
+"URLs, and excluded words. <b>This option is only needed if some content is "
+"not transliterated correctly.</b>"
+msgstr "JavaScript-ով դինամիկ տառադարձումն իրական ժամանակում մշակում է AJAX-ով բեռնված, էջերի խմբագրիչներով ստեղծված և կայքի հանրային մասում ցուցադրվող բովանդակությունը։ HTML կառուցվածքը, URL հասցեներն ու բացառված բառերը պահպանվում են։ <b>Միացրեք այս կարգավորումը միայն այն դեպքում, երբ բովանդակության մի մասը ճիշտ չի տառադարձվում։</b>"
+
+#: classes/settings-fields.php:761
+msgid ""
+"If you have a problem caching your pages, our plugin solves this problem by "
+"clearing the cache when changing the language script."
+msgstr "Եթե ձեր էջերը պահելու խնդիր ունեք, մեր փլագինը լուծում է այս խնդիրը՝ մաքրելով քեշը գրելու համակարգը փոխելիս։"
+
+#: classes/settings-fields.php:781
+msgid ""
+"This option forces the widget to transliterate. There may be some unusual "
+"behaviour in the rare cases."
+msgstr "Այս տարբերակը ստիպում է վիջեթին տառադարձել: Հազվագյուտ դեպքերում կարող է լինել որոշ անսովոր վարքագիծ։"
+
+#: classes/settings-fields.php:800
+msgid ""
+"Enable this feature if you want to force transliteration of email content."
+msgstr "Միացրեք այս գործառույթը, եթե ցանկանում եք ստիպել էլփոստի բովանդակության տառադարձումը։"
+
+#: classes/settings-fields.php:819
+msgid ""
+"Enable this feature if you want to force transliteration of WordPress REST "
+"API calls. The WordPress REST API is also used in many AJAX calls, "
+"WooCommerce, and page builders. It is recommended to be enabled by default."
+msgstr "Միացրեք այս գործառույթը, եթե ցանկանում եք պարտադրել WordPress REST API զանգերի տառադարձումը: WordPress REST API-ն օգտագործվում է նաև շատ AJAX զանգերում, WooCommerce և էջ ստեղծողներում: Խորհուրդ է տրվում լռելյայն միացնել։"
+
+#: classes/settings-fields.php:838
+#, php-format
+msgid ""
+"Enable this feature if you want to force transliteration of AJAX calls. If "
+"you want to avoid transliteration of specific individual AJAX calls, you "
+"must add a new POST or GET parameter to your AJAX call: %s"
+msgstr "Միացրեք այս գործառույթը, եթե ցանկանում եք պարտադրել AJAX զանգերի տառադարձումը: Եթե ցանկանում եք խուսափել կոնկրետ անհատական AJAX զանգերի տառադարձումից, դուք պետք է ավելացնեք նոր POST կամ GET պարամետր ձեր AJAX զանգին՝ %s"
+
+#: classes/settings-fields.php:861
+msgid "Enable if you want the WP-Admin area to be transliterated."
+msgstr "Միացրեք, եթե ցանկանում եք, որ WP-Admin տարածքը տառադարձվի։"
+
+#: classes/settings-fields.php:880
+msgid "Allows to create users with usernames containing Cyrillic characters."
+msgstr "Թույլ է տալիս ստեղծել օգտվողների անուններ, որոնք պարունակում են կիրիլիցա նիշ։"
+
+#: classes/settings-fields.php:899
+msgid ""
+"This feature enables you to easily transliterate titles and content directly "
+"within the WordPress editor. This functionality is available for various "
+"content types, including categories, pages, posts, and custom post types, "
+"ensuring a seamless experience when managing multilingual content on your "
+"site. With just a few clicks, you can switch between scripts, making your "
+"content accessible to a broader audience."
+msgstr "Այս հատկությունը թույլ է տալիս հեշտությամբ տառադարձել վերնագրերը և բովանդակությունը անմիջապես WordPress խմբագրիչում: Այս ֆունկցիոնալությունը հասանելի է բովանդակության տարբեր տեսակների համար, ներառյալ կատեգորիաները, էջերը, գրառումները և հատուկ գրառումների տեսակները՝ ապահովելով ձեր կայքի բազմալեզու բովանդակությունը կառավարելիս անխափան փորձ: Ընդամենը մի քանի կտտոցով դուք կարող եք անցնել սցենարների միջև՝ ձեր բովանդակությունը հասանելի դարձնելով ավելի լայն լսարանի համար։"
+
+#: classes/settings-fields.php:921
+msgid "Enable if you want to force cyrillic permalinks to latin."
+msgstr "Միացրեք, եթե ցանկանում եք ստիպել կիրիլյան մշտական ​​հղումները լատիներենին։"
+
+#: classes/settings-fields.php:943
+msgid "Enable if you want to convert cyrillic filenames to latin."
+msgstr "Միացրեք, եթե ցանկանում եք կիրիլյան ֆայլերի անունները փոխարկել լատիներեն։"
+
+#: classes/settings-fields.php:954
+msgid "hyphen (default)"
+msgstr "գծիկ (կանխադրված)"
+
+#: classes/settings-fields.php:955
+msgid "underscore"
+msgstr "ընդգծում"
+
+#: classes/settings-fields.php:956
+msgid "dot"
+msgstr "կետ"
+
+#: classes/settings-fields.php:957
+msgid "tilde"
+msgstr "ալիքանշան"
+
+#: classes/settings-fields.php:958
+msgid "vartical bar"
+msgstr "ուղղաձիգ բար"
+
+#: classes/settings-fields.php:959
+msgid "asterisk"
+msgstr "աստղանիշ"
+
+#: classes/settings-fields.php:970
+msgid "Filename delimiter, example:"
+msgstr "Ֆայլի անվան սահմանազատիչ, օրինակ."
+
+#: classes/settings-fields.php:989
+msgid "Approve if you want transliteration for the search field."
+msgstr "Հաստատեք, եթե ցանկանում եք տառադարձություն որոնման դաշտի համար։"
+
+#: classes/settings-fields.php:1008
+msgid "Try to fix the diacritics in the search field."
+msgstr "Փորձեք շտկել դիակրիտիկները որոնման դաշտում։"
+
+#: classes/settings-fields.php:1016
+msgid "Automatical (recommended)"
+msgstr "Ավտոմատ (խորհուրդ է տրվում)"
+
+#: classes/settings-fields.php:1017
+msgid "Based on the plugin mode"
+msgstr "Հիմնվելով plugin ռեժիմի վրա"
+
+#: classes/settings-fields.php:1027
+msgid ""
+"The search has two working modes. Choose the one that works best with your "
+"search."
+msgstr "Որոնումն ունի երկու աշխատանքային ռեժիմ: Ընտրեք մեկը, որն ավելի լավ է աշխատում ձեր որոնման հետ։"
+
+#: classes/settings-fields.php:1035
+msgid "(safe)"
+msgstr "(անվտանգ)"
+
+#: classes/settings-fields.php:1036
+msgid "(standard)"
+msgstr "(ստանդարտ)"
+
+#: classes/settings-fields.php:1037 classes/settings-fields.php:1038
+#: classes/settings-fields.php:1039 classes/settings-fields.php:1040
+#: classes/settings-fields.php:1041
+msgid "(optional)"
+msgstr "(ըստ ցանկության)"
+
+#: classes/settings-fields.php:1051
+msgid ""
+"This option dictates which URL parameter will be used to change the language."
+msgstr "Այս տարբերակը թելադրում է, թե որ URL պարամետրը կօգտագործվի լեզուն փոխելու համար։"
+
+#: classes/settings-fields.php:1071
+msgid "This option transliterate the RSS feed."
+msgstr "Այս տարբերակը տառադարձում է RSS հոսքը։"
+
+#: classes/settings-fields.php:1078
+msgid "Omit the transliteration"
+msgstr "Բաց թողեք տառադարձությունը"
+
+#: classes/settings-fields.php:1109
+msgid ""
+"This option adds CSS classes to your body HTML tag. These CSS classes vary "
+"depending on the language script."
+msgstr "Այս տարբերակը ավելացնում է CSS դասեր ձեր մարմնի HTML պիտակին: Այս CSS դասերը տարբերվում են՝ կախված գրելու համակարգից։"
+
+#: classes/settings-fields.php:1117
+msgid "Enable Theme Support"
+msgstr "Միացնել թեմայի աջակցությունը"
+
+#: classes/settings-fields.php:1118
+msgid "Disable Theme Support"
+msgstr "Անջատել թեմայի աջակցությունը"
+
+#: classes/settings-fields.php:1128
+msgid ""
+"If you don't require transliteration support for your theme, you can disable "
+"it for your current theme here."
+msgstr "Եթե դուք չեք պահանջում տառադարձման աջակցություն ձեր թեմայի համար, կարող եք անջատել այն ձեր ընթացիկ թեմայի համար այստեղ։"
+
+#: classes/settings-fields.php:1179
+msgid "This mode has no filters."
+msgstr "Այս ռեժիմը զտիչներ չունի։"
+
+#: classes/settings-sidebars.php:10
+msgid ""
+"Transliterator is free to use and actively maintained. Ongoing updates, "
+"performance improvements, and new features require continuous time and "
+"resources."
+msgstr "Transliterator-ն անվճար է օգտագործման համար և ակտիվորեն պահպանվում է: Ընթացիկ թարմացումները, կատարողականի բարելավումները և նոր հնարավորությունները պահանջում են շարունակական ժամանակ և ռեսուրսներ։"
+
+#: classes/settings-sidebars.php:11
+msgid ""
+"If the plugin adds value to your work, you are welcome to support its "
+"further development with a voluntary contribution."
+msgstr "Եթե հավելումը արժեք է ավելացնում ձեր աշխատանքին, կարող եք աջակցել դրա հետագա զարգացմանը կամավոր ներդրումով։"
+
+#: classes/settings-sidebars.php:26
+msgid "Thank you for your support."
+msgstr "Շնորհակալություն ձեր աջակցության համար։"
+
+#: classes/settings-sidebars.php:43
+#, php-format
+msgid ""
+"If you want to support our work and effort, if you have new ideas or want to "
+"improve the existing code, %s."
+msgstr "Եթե ցանկանում եք աջակցել մեր աշխատանքին և ջանքերին, եթե ունեք նոր գաղափարներ կամ ցանկանում եք բարելավել գոյություն ունեցող կոդը, %s։"
+
+#: classes/settings-sidebars.php:43
+msgid "join our team"
+msgstr "միացեք մեր թիմին"
+
+#: classes/settings.php:132 classes/settings.php:207
+msgid "Transliterate:"
+msgstr "Տառադարձում."
+
+#: classes/settings.php:133 classes/settings.php:175 classes/settings.php:208
+msgid "Loading..."
+msgstr "Բեռնվում է..."
+
+#: classes/settings.php:173 classes/settings/page-permalinks.php:37
+msgid ""
+"Please wait! Do not close the window or leave the page until this operation "
+"is completed!"
+msgstr "Խնդրում ենք սպասել: Մի փակեք պատուհանը կամ մի թողեք էջը, քանի դեռ այս գործողությունն ավարտված չէ:"
+
+#: classes/settings.php:174
+msgid "DONE!!!"
+msgstr "ԿԱՏԱՐՎԱԾ!!!"
+
+#: classes/settings.php:220
+msgid "PLEASE UPDATE PLUGIN SETTINGS"
+msgstr "ԽՆԴՐՈՒՄ ԵՆՔ ԹԱՐՄԱՑՆԵԼ PLUGIN-ի ԿԱՐԳԱՎՈՐՈՒՄՆԵՐԸ"
+
+#: classes/settings.php:221
+msgid ""
+"Carefully review the transliteration plugin settings and adjust how it fits "
+"your WordPress installation. It is important that every time you change the "
+"settings, you test the parts of the site that are affected by this plugin."
+msgstr "Զգուշորեն վերանայեք տառադարձման հավելվածի կարգավորումները և կարգավորեք, թե ինչպես է այն համապատասխանում ձեր WordPress տեղադրմանը: Կարևոր է, որ ամեն անգամ, երբ դուք փոխում եք կարգավորումները, փորձարկեք կայքի այն մասերը, որոնց վրա ազդում է այս plugin-ը։"
+
+#: classes/settings.php:438
+msgid "Available shortcodes"
+msgstr "Հասանելի կարճ կոդեր"
+
+#: classes/settings.php:476
+msgid "Available PHP Functions"
+msgstr "Հասանելի PHP գործառույթները"
+
+#: classes/settings.php:514
+msgid "Available Tags"
+msgstr "Հասանելի պիտակներ"
+
+#: classes/settings.php:561
+msgid "Converter for transliterating Cyrillic into Latin and vice versa"
+msgstr "Կիրիլիցը լատիներեն տառադարձելու փոխարկիչ և հակառակը"
+
+#: classes/settings.php:592
+msgid "Permalink Transliteration Tool"
+msgstr "Մշտական հղումների տառադարձման գործիք"
+
+#: classes/settings.php:630
+msgid "Debug information"
+msgstr "Վրիպազերծման տեղեկատվություն"
+
+#: classes/settings.php:715
+msgid "WordPress Transliterator"
+msgstr "Transliterator՝ WordPress-ի համար"
+
+#: classes/settings.php:756
+msgid "Quick Access:"
+msgstr "Արագ մուտք."
+
+#: classes/settings.php:767
+msgid "Current Settings:"
+msgstr "Ընթացիկ կարգավորումներ."
+
+#: classes/settings.php:769
+msgid "Transliteration Mode:"
+msgstr "Տառադարձման ռեժիմ."
+
+#: classes/settings.php:770
+msgid "Cache Support:"
+msgstr "Քեշի աջակցություն."
+
+#: classes/settings.php:771
+msgid "Media Transliteration:"
+msgstr "Մեդիա տառադարձություն."
+
+#: classes/settings.php:772
+msgid "Permalink Transliteration:"
+msgstr "Մշտական հղման տառադարձում."
+
+#: classes/settings.php:775
+msgid ""
+"Transliterator plugin options are not yet available. Please update plugin "
+"settings!"
+msgstr "Transliterator հավելվածի տարբերակները դեռ հասանելի չեն: Խնդրում ենք թարմացնել plugin-ի կարգավորումները:"
+
+#: classes/settings/page-credits.php:53
+msgid ""
+"This plugin is 100% free. If you want to buy us one coffee, beer or in "
+"general help the development of this plugin through a monetary donation, you "
+"can do it in the following ways:"
+msgstr "Այս հավելումը 100% անվճար է։ Եթե ցանկանում եք մեզ սուրճ կամ գարեջուր հյուրասիրել կամ նվիրատվությամբ աջակցել հավելման մշակմանը, կարող եք օգտվել հետևյալ տարբերակներից՝"
+
+#: classes/settings/page-credits.php:56
+msgid "From Serbia"
+msgstr "Սերբիայից"
+
+#: classes/settings/page-credits.php:61
+msgid ""
+"This is a light weight, simple and easy plugin with which you can "
+"transliterate your WordPress installation from Cyrillic to Latin and vice "
+"versa in a few clicks. This transliteration plugin also supports special "
+"shortcodes that you can use to partially transliterate parts of the content."
+msgstr "Սա թեթև, պարզ և հեշտ փլագին է, որով կարող եք մի քանի կտտոցով տառադարձել ձեր WordPress տեղադրումը կիրիլից լատիներեն և հակառակը: Տառադարձման այս հավելվածը նաև աջակցում է հատուկ կարճ կոդեր, որոնք կարող եք օգտագործել բովանդակության մասերը մասամբ տառադարձելու համար։"
+
+#: classes/settings/page-credits.php:81
+msgid "Sponsors of this plugin:"
+msgstr "Այս հավելվածի հովանավորները."
+
+#: classes/settings/page-credits.php:85
+#, php-format
+msgid ""
+"If you want to help develop this plugin and be one of the sponsors, please "
+"contact us at: %s"
+msgstr "Եթե ցանկանում եք օգնել զարգացնել այս plugin-ը և լինել հովանավորներից մեկը, խնդրում ենք կապվել մեզ հետ՝ %s"
+
+#: classes/settings/page-credits.php:111
+msgid "Special thanks to the contributors in the development of this plugin:"
+msgstr "Հատուկ շնորհակալություն այս հավելվածի մշակման մեջ ներդրողներին."
+
+#: classes/settings/page-credits.php:117
+msgid "Copyright"
+msgstr "Հեղինակային իրավունք"
+
+#: classes/settings/page-credits.php:121
+#, php-format
+msgid "Copyright &copy; 2020 - %1$d %2$s by %3$s. All Right Reserved."
+msgstr "Հեղինակային իրավունք &copy; 2020 - %1$d %2$s կողմից %3$s: Բոլոր իրավունքները պաշտպանված են։"
+
+#: classes/settings/page-credits.php:123
+msgid "Transliterator – WordPress Transliteration"
+msgstr "Transliterator – WordPress Տառադարձում"
+
+#: classes/settings/page-credits.php:128
+msgid ""
+"This program is free software; you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation; either version 2 of the License, or (at your option) "
+"any later version."
+msgstr "Այս ծրագիրը անվճար ծրագիր է. Դուք կարող եք վերաբաշխել այն և/կամ փոփոխել այն GNU Ընդհանուր հանրային լիցենզիայի պայմաններով, ինչպես հրապարակվել է Ազատ Ծրագրային ապահովման հիմնադրամի կողմից. Լիցենզիայի կամ 2-րդ տարբերակը, կամ (ձեր ընտրությամբ) ցանկացած ավելի ուշ տարբերակ։"
+
+#: classes/settings/page-credits.php:129
+msgid ""
+"This program is distributed in the hope that it will be useful, but WITHOUT "
+"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
+"FITNESS FOR A PARTICULAR PURPOSE."
+msgstr "Այս ծրագիրը տարածվում է այն հույսով, որ այն օգտակար կլինի, բայց ԱՌԱՆՑ ԵՐԱՇԽԻՔԻ; առանց նույնիսկ ենթադրյալ վաճառականության կամ ՀԱՏՈՒԿ ՆՊԱՏԱԿԻ ՀԱՄԱՐ ՊԱՏԱՍԽԱՆՈՒԹՅԱՆ երաշխիքի։"
+
+#: classes/settings/page-credits.php:130
+msgid "See the GNU General Public License for more details."
+msgstr "Լրացուցիչ մանրամասների համար տե՛ս GNU Ընդհանուր հանրային լիցենզիան։"
+
+#: classes/settings/page-credits.php:131
+msgid ""
+"You should have received a copy of the GNU General Public License along with "
+"this program; if not, write to the Free Software Foundation, Inc., 51 "
+"Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA."
+msgstr "Այս ծրագրի հետ միասին դուք պետք է ստանայիք GNU Ընդհանուր հանրային լիցենզիայի պատճենը. եթե ոչ, գրեք Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA։"
+
+#: classes/settings/page-debug.php:13
+msgid "Plugin ID"
+msgstr "Հավելման նույնացուցիչը"
+
+#: classes/settings/page-debug.php:17
+msgid "Plugin version"
+msgstr "Plugin տարբերակը"
+
+#: classes/settings/page-debug.php:21
+msgid "WordPress version"
+msgstr "WordPress տարբերակ"
+
+#: classes/settings/page-debug.php:25
+msgid "Last plugin update"
+msgstr "plugin-ի վերջին թարմացումը"
+
+#: classes/settings/page-debug.php:29
+msgid "PHP version"
+msgstr "PHP տարբերակ"
+
+#: classes/settings/page-debug.php:33
+msgid "PHP version ID"
+msgstr "PHP տարբերակի ID"
+
+#: classes/settings/page-debug.php:37
+msgid "PHP architecture"
+msgstr "PHP ճարտարապետություն"
+
+#: classes/settings/page-debug.php:38 classes/settings/page-debug.php:106
+#, php-format
+msgid "%d bit"
+msgstr "%d բիթ"
+
+#: classes/settings/page-debug.php:41
+msgid "WordPress debug"
+msgstr "WordPress վրիպազերծում"
+
+#: classes/settings/page-debug.php:42 classes/settings/page-debug.php:46
+#: classes/settings/page-debug.php:51
+msgid "On"
+msgstr "Միացված է"
+
+#: classes/settings/page-debug.php:42 classes/settings/page-debug.php:46
+#: classes/settings/page-debug.php:51
+msgid "Off"
+msgstr "Անջատված"
+
+#: classes/settings/page-debug.php:45
+msgid "WordPress multisite"
+msgstr "WordPress բազմաբնակարան"
+
+#: classes/settings/page-debug.php:50
+msgid "WooCommerce active"
+msgstr "WooCommerce ակտիվ"
+
+#: classes/settings/page-debug.php:55
+msgid "WooCommerce version"
+msgstr "WooCommerce տարբերակ"
+
+#: classes/settings/page-debug.php:61
+msgid "Site title"
+msgstr "Կայքի անվանումը"
+
+#: classes/settings/page-debug.php:77
+msgid "WordPress address (URL)"
+msgstr "WordPress հասցե (URL)"
+
+#: classes/settings/page-debug.php:81
+msgid "Admin email"
+msgstr "Ադմինիստրատորի էլ"
+
+#: classes/settings/page-debug.php:93
+msgid "Site Language"
+msgstr "Կայքի լեզու"
+
+#: classes/settings/page-debug.php:97
+msgid "Server time"
+msgstr "Սերվերի ժամանակ"
+
+#: classes/settings/page-debug.php:101
+msgid "WordPress directory path"
+msgstr "WordPress գրացուցակի ուղին"
+
+#: classes/settings/page-debug.php:105
+msgid "Operting system"
+msgstr "Օպերացիոն համակարգ"
+
+#: classes/settings/page-debug.php:109
+msgid "User agent"
+msgstr "Օգտագործողի գործակալ"
+
+#: classes/settings/page-debug.php:113
+msgid "Plugin directory path"
+msgstr "Plugin գրացուցակի ուղին"
+
+#: classes/settings/page-debug.php:129
+msgid "Plugin settings"
+msgstr "Plugin-ի կարգավորումներ"
+
+#: classes/settings/page-functions.php:4
+msgid ""
+"These are available PHP functions that you can use in your themes and "
+"plugins."
+msgstr "Սրանք հասանելի PHP գործառույթներ են, որոնք կարող եք օգտագործել ձեր թեմաներում և պլագիններում։"
+
+#: classes/settings/page-functions.php:21
+msgid "Determines whether the site is already in Cyrillic."
+msgstr "Որոշում է, թե արդյոք կայքը արդեն կիրիլիցա է։"
+
+#: classes/settings/page-functions.php:103
+msgid ""
+"This function provides information on whether the currently active language "
+"is excluded from transliteration."
+msgstr "Այս գործառույթը տեղեկատվություն է տրամադրում այն ​​մասին, թե արդյոք ներկայումս ակտիվ լեզուն բացառված է տառադարձումից։"
+
+#: classes/settings/page-functions.php:107
+msgid "Transliteration of some text or content into the desired script."
+msgstr "Որոշ տեքստի կամ բովանդակության տառադարձում ցանկալի սցենարի մեջ։"
+
+#: classes/settings/page-functions.php:109
+msgid ""
+"The <b><i>$type</i></b> parameter has two values: <code>cyr_to_lat</code> "
+"(Cyrillic to Latin) and <code>lat_to_cyr</code> (Latin to Cyrillic)"
+msgstr "<b><i>$type</i></b> պարամետրն ունի երկու արժեք՝ <code>cyr_to_lat</code> (կիրիլից լատիներեն) և <code>lat_to_cyr</code> (լատիներեն)"
+
+#: classes/settings/page-functions.php:112
+msgid "Transliteration from Cyrillic to Latin."
+msgstr "Տառադարձում կիրիլից լատիներեն։"
+
+#: classes/settings/page-functions.php:116
+msgid "Transliteration from Latin to Cyrillic."
+msgstr "Տառադարձում լատիներենից կիրիլիցա։"
+
+#: classes/settings/page-functions.php:120
+msgid ""
+"Transliterates Cyrillic characters to Latin, converting them to their basic "
+"ASCII equivalents by removing diacritics."
+msgstr "Տառադարձում է կիրիլիցա նիշերը լատիներեն՝ դրանք փոխակերպելով իրենց հիմնական ASCII համարժեքներին՝ հեռացնելով դիակրիտիկները։"
+
+#: classes/settings/page-functions.php:124
+msgid "Get active script."
+msgstr "Ստացեք ակտիվ գրելու համակարգ։"
+
+#: classes/settings/page-functions.php:128
+msgid "This function displays a selector for the transliteration script."
+msgstr "Այս ֆունկցիան ցուցադրում է տառադարձման գրավոր համակարգի ընտրիչ։"
+
+#: classes/settings/page-functions.php:130
+msgid "Parameters"
+msgstr "Պարամետրեր"
+
+#: classes/settings/page-functions.php:131
+msgid ""
+"This attribute contains an associative set of parameters for this function:"
+msgstr "Այս հատկանիշը պարունակում է այս ֆունկցիայի պարամետրերի ասոցիատիվ հավաքածու."
+
+#: classes/settings/page-functions.php:137
+#, php-format
+msgid ""
+"(string) The type of selector that will be displayed on the site. It can be: "
+"%1$s, %2$s, %3$s, %4$s, %5$s or %6$s. Default: %1$s"
+msgstr "(string) Ընտրիչի տեսակը, որը կցուցադրվի կայքում: Այն կարող է լինել՝ %1$s, %2$s, %3$s, %4$s, %5$s կամ %6$s: Կանխադրված՝ %1$s"
+
+#: classes/settings/page-functions.php:149
+#, php-format
+msgid ""
+"(bool) determines whether it will be displayed through an echo or as a "
+"string. Default: %s"
+msgstr "(bool) Որոշում է՝ արդյունքն արտածել echo-ի միջոցով, թե վերադարձնել որպես տող։ Լռելյայն արժեքը՝ %s"
+
+#: classes/settings/page-functions.php:154
+#: classes/settings/page-shortcodes.php:55
+#, php-format
+msgid "(string) Separator to be used when the selector type is %s. Default: %s"
+msgstr "(string) Տարանջատիչ, որն օգտագործվում է, երբ ընտրիչի տեսակը %s է: Կանխադրված՝ %s"
+
+#: classes/settings/page-functions.php:159
+#, php-format
+msgid "(string) Text for Cyrillic link. Default: %s"
+msgstr "(string) Կիրիլյան հղման տեքստ: Կանխադրված՝ %s"
+
+#: classes/settings/page-functions.php:164
+#, php-format
+msgid "(string) Text for Latin link. Default: %s"
+msgstr "(string) Տեքստ լատիներեն հղման համար։ Կանխադրված՝ %s"
+
+#: classes/settings/page-permalinks.php:2
+msgid ""
+"This tool enables you to convert all existing Cyrillic permalinks in your "
+"database to Latin characters."
+msgstr "Այս գործիքը հնարավորություն է տալիս ձեր տվյալների բազայում առկա բոլոր կիրիլիցային մշտական հղումները փոխակերպել լատինական նիշերի։"
+
+#: classes/settings/page-permalinks.php:7
+msgid ""
+"This option is dangerous and can create unexpected problems. Once you run "
+"this script, all permalinks in your database will be modified and this can "
+"affect on the SEO causing a 404 error."
+msgstr "Այս տարբերակը վտանգավոր է և կարող է անսպասելի խնդիրներ առաջացնել: Այս սկրիպտը գործարկելուց հետո ձեր տվյալների բազայի բոլոր մշտական ​​հղումները կփոփոխվեն, և դա կարող է ազդել SEO-ի վրա՝ առաջացնելով 404 սխալ։"
+
+#: classes/settings/page-permalinks.php:10
+msgid ""
+"Before proceeding, consult with your SEO specialist, as you will likely need "
+"to resubmit your sitemap and adjust other settings to update the permalinks "
+"in search engines."
+msgstr "Նախքան շարունակելը, խորհրդակցեք ձեր SEO մասնագետի հետ, քանի որ հավանաբար ձեզ հարկավոր կլինի նորից ներկայացնել ձեր կայքի քարտեզը և կարգավորել այլ կարգավորումները՝ որոնման համակարգերում մշտական ​​հղումները թարմացնելու համար։"
+
+#: classes/settings/page-permalinks.php:12
+msgid ""
+"For advanced users, this function can also be executed via WP-CLI using the "
+"command"
+msgstr "Առաջադեմ օգտվողների համար այս գործառույթը կարող է իրականացվել նաև WP-CLI-ի միջոցով՝ օգտագործելով հրամանը"
+
+#: classes/settings/page-permalinks.php:14
+#, php-format
+msgid "Important: Make sure to %s before running this script."
+msgstr "Կարևոր է՝ համոզվեք, որ %s նախքան այս սկրիպտը գործարկելը։"
+
+#: classes/settings/page-permalinks.php:14
+msgid "back up your database"
+msgstr "կրկնօրինակեք ձեր տվյալների բազան"
+
+#: classes/settings/page-permalinks.php:26
+#, php-format
+msgid "This tool will affect on the following post types: %s"
+msgstr "Այս գործիքը կազդի գրառումների հետևյալ տեսակների վրա՝ %s"
+
+#: classes/settings/page-permalinks.php:40
+msgid "Let's do magic"
+msgstr "Եկեք կախարդանք անենք"
+
+#: classes/settings/page-permalinks.php:43
+msgid "Are you sure you want this?"
+msgstr "Վստա՞հ եք, որ ուզում եք սա:"
+
+#: classes/settings/page-permalinks.php:47
+msgid "Disclaimer"
+msgstr "Հերքում"
+
+#: classes/settings/page-permalinks.php:48
+msgid ""
+"While this tool is designed to operate safely, there is always a small risk "
+"of unpredictable issues."
+msgstr "Թեև այս գործիքը նախատեսված է անվտանգ աշխատելու համար, միշտ կա անկանխատեսելի խնդիրների փոքր ռիսկ։"
+
+#: classes/settings/page-permalinks.php:49
+msgid ""
+"Note: We do not guarantee that this tool will function correctly on your "
+"server. By using it, you assume all risks and responsibilities for any "
+"potential issues."
+msgstr "Նշում. մենք չենք երաշխավորում, որ այս գործիքը ճիշտ կգործի ձեր սերվերում: Օգտագործելով այն՝ դուք ստանձնում եք բոլոր ռիսկերն ու պատասխանատվությունը ցանկացած հնարավոր խնդիրների համար։"
+
+#: classes/settings/page-permalinks.php:50
+msgid "Backup your database before using this tool."
+msgstr "Կրկնօրինակեք ձեր տվյալների բազան այս գործիքն օգտագործելուց առաջ։"
+
+#: classes/settings/page-shortcodes.php:4
+msgid ""
+"These are available shortcodes that you can use in your content, visual "
+"editors, themes and plugins."
+msgstr "Սրանք հասանելի կարճ կոդեր են, որոնք կարող եք օգտագործել ձեր բովանդակության, տեսողական խմբագրիչների, թեմաների և պլագինների մեջ։"
+
+#: classes/settings/page-shortcodes.php:6 classes/settings/page-tags.php:6
+#: classes/settings/page-tags.php:9
+msgid "Keep this text exactly as written"
+msgstr "Պահպանեք այս տեքստը ճիշտ այնպես, ինչպես գրված է"
+
+#: classes/settings/page-shortcodes.php:9
+msgid "Display this text in the original site script"
+msgstr "Ցուցադրել այս տեքստը կայքի գրման սկզբնական համակարգում"
+
+#: classes/settings/page-shortcodes.php:14
+#: classes/settings/page-shortcodes.php:21
+msgid "(optional) correct HTML code."
+msgstr "(ըստ ցանկության) ճիշտ HTML կոդը։"
+
+#: classes/settings/page-shortcodes.php:19
+#: classes/settings/page-shortcodes.php:36
+#: classes/settings/page-shortcodes.php:52
+msgid "Optional shortcode parameters"
+msgstr "Ընտրովի կարճ կոդի պարամետրեր"
+
+#: classes/settings/page-shortcodes.php:22
+msgid "(optional) correct diacritics."
+msgstr "(ըստ ցանկության) ճիշտ դիկրիտիկա։"
+
+#: classes/settings/page-shortcodes.php:25
+msgid "Add an image depending on the language script"
+msgstr "Ավելացրեք պատկեր՝ կախված գրելու համակարգից"
+
+#: classes/settings/page-shortcodes.php:26
+msgid ""
+"With this shortcode you can manipulate images and display images in Latin or "
+"Cyrillic depending on the setup."
+msgstr "Այս կարճ կոդով դուք կարող եք շահարկել պատկերները և ցուցադրել պատկերները լատիներեն կամ կիրիլիցա՝ կախված կարգավորումից։"
+
+#: classes/settings/page-shortcodes.php:28
+msgid "Example"
+msgstr "Օրինակ"
+
+#: classes/settings/page-shortcodes.php:30
+msgid "Main shortcode parameters"
+msgstr "Հիմնական կարճ կոդի պարամետրեր"
+
+#: classes/settings/page-shortcodes.php:32
+msgid "URL (src) as shown in the Latin language"
+msgstr "URL (src), ինչպես ցույց է տրված լատինական գրային համակարգում"
+
+#: classes/settings/page-shortcodes.php:33
+msgid "URL (src) as shown in the Cyrillic language"
+msgstr "URL (src), ինչպես ցույց է տրված կիրիլյան գրելու համակարգում"
+
+#: classes/settings/page-shortcodes.php:34
+msgid ""
+"(optional) URL (src) to the default image if Latin and Cyrillic are "
+"unavailable"
+msgstr "(ըստ ցանկության) URL (src) լռելյայն պատկերին, եթե լատիներեն և կիրիլիցան անհասանելի են"
+
+#: classes/settings/page-shortcodes.php:38
+msgid "(optional) title (alt) description of the image for Cyrillic"
+msgstr "(ըստ ցանկության) վերնագիր (alt) պատկերի նկարագրությունը կիրիլիցայի համար"
+
+#: classes/settings/page-shortcodes.php:39
+msgid "(optional) caption description of the image for Cyrillic"
+msgstr "(ըստ ցանկության) պատկերի վերնագրի նկարագրությունը կիրիլիցայի համար"
+
+#: classes/settings/page-shortcodes.php:40
+msgid "(optional) title (alt) description of the image for Latin"
+msgstr "(ըստ ցանկության) վերնագիր (alt) պատկերի նկարագրությունը լատիներեն"
+
+#: classes/settings/page-shortcodes.php:41
+msgid "(optional) caption description of the image for Latin"
+msgstr "(ըստ ցանկության) պատկերի մակագրության նկարագրությունը լատիներենով"
+
+#: classes/settings/page-shortcodes.php:42
+msgid ""
+"(optional) title (alt) description of the image if Latin and Cyrillic are "
+"unavailable"
+msgstr "(ըստ ցանկության) վերնագիր (alt) պատկերի նկարագրությունը, եթե լատիներեն և կիրիլիցան անհասանելի են"
+
+#: classes/settings/page-shortcodes.php:43
+msgid ""
+"(optional) caption description of the imag if Latin and Cyrillic are "
+"unavailable"
+msgstr "(ըստ ցանկության) պատկերի ենթագրերի նկարագրությունը, եթե լատիներեն և կիրիլիցան անհասանելի են"
+
+#: classes/settings/page-shortcodes.php:45
+msgid "Shortcode return"
+msgstr "Կարճ կոդի վերադարձ"
+
+#: classes/settings/page-shortcodes.php:46
+msgid "HTML image corresponding to the parameters set in this shortcode."
+msgstr "HTML պատկեր, որը համապատասխանում է այս կարճ կոդով սահմանված պարամետրերին։"
+
+#: classes/settings/page-shortcodes.php:49
+msgid "Language script menu"
+msgstr "գրելու համակարգի ընտրացանկ"
+
+#: classes/settings/page-shortcodes.php:50
+msgid "This shortcode displays a selector for the transliteration script."
+msgstr "Այս կարճ կոդը ցուցադրում է տառադարձման գրավոր համակարգի ընտրիչ։"
+
+#: classes/settings/page-shortcodes.php:54
+#, php-format
+msgid ""
+"(string) The type of selector that will be displayed on the site. It can be: "
+"\"%1$s\", \"%2$s\", \"%3$s\" or \"%4$s\""
+msgstr "(string) Ընտրիչի տեսակը, որը կցուցադրվի կայքում: Այն կարող է լինել՝ «%1$s», «%2$s», «%3$s» կամ «%4$s»"
+
+#: classes/settings/page-shortcodes.php:56
+msgid "(string) Text for Cyrillic link. Default: Cyrillic"
+msgstr "(string) Կիրիլագրին անցնելու հղման տեքստը։ Լռելյայն արժեքը՝ Կիրիլագիր"
+
+#: classes/settings/page-shortcodes.php:57
+msgid "(string) Text for Latin link. Default: Latin"
+msgstr "(string) Լատինագրին անցնելու հղման տեքստը։ Լռելյայն արժեքը՝ Լատինագիր"
+
+#: classes/settings/page-shortcodes.php:60
+msgid ""
+"This shortcodes work independently of the plugin settings and can be used "
+"anywhere within WordPress pages, posts, taxonomies and widgets (if they "
+"support it)."
+msgstr "Այս կարճ կոդերն աշխատում են անկախ plugin-ի կարգավորումներից և կարող են օգտագործվել ցանկացած վայրում WordPress էջերի, գրառումների, դասակարգումների և վիդջեթների ներսում (եթե դրանք աջակցում են դրան)։"
+
+#: classes/settings/page-tags.php:4
+msgid ""
+"These tags have a special purpose and work separately from short codes and "
+"can be used in fields where short codes cannot be used."
+msgstr "Այս թեգերն ունեն հատուկ նպատակ և աշխատում են կարճ կոդերից առանձին և կարող են օգտագործվել այն դաշտերում, որտեղ կարճ կոդերը չեն կարող օգտագործվել։"
+
+#: classes/settings/page-tags.php:4
+msgid ""
+"These tags have no additional settings and can be applied in plugins, "
+"themes, widgets and within other short codes."
+msgstr "Այս պիտակները չունեն լրացուցիչ կարգավորումներ և կարող են կիրառվել փլագիններում, թեմաներում, վիջեթներում և այլ կարճ կոդերում։"
+
+#: classes/settings/page-transliteration.php:4
+msgid ""
+"Copy the desired text into one field and press the desired key to convert "
+"the text."
+msgstr "Պատճենեք ցանկալի տեքստը մեկ դաշտում և սեղմեք ցանկալի ստեղնը՝ տեքստը փոխարկելու համար։"
+
+#: classes/settings/page-transliteration.php:8
+msgid "Convert to Latin"
+msgstr "Փոխարկել լատիներեն"
+
+#: classes/settings/page-transliteration.php:9
+msgid "Convert to Cyrillic"
+msgstr "Փոխարկել կիրիլիցայի"
+
+#: classes/settings/page-transliteration.php:13
+msgid "Reset"
+msgstr "Վերականգնել"
+
+#: classes/shortcodes.php:59 classes/shortcodes.php:89
+#: classes/shortcodes.php:121 classes/shortcodes.php:143
+#, php-format
+msgid ""
+"The %1$s shortcode has been deprecated as of version %2$s. Please update "
+"your content and use the new %3$s shortcode."
+msgstr "%1$s կարճ կոդը հնացել է %2$s տարբերակի դրությամբ: Խնդրում ենք թարմացնել ձեր բովանդակությունը և օգտագործել նոր %3$s կարճ կոդը։"
+
+#: classes/shortcodes.php:169
+msgid ""
+"Transliteration shortcode does not have adequate parameters and translation "
+"is not possible. Please check the documentation."
+msgstr "Տառադարձման կարճ կոդը չունի համապատասխան պարամետրեր, և թարգմանությունը հնարավոր չէ: Խնդրում ենք ստուգել փաստաթղթերը։"
+
+#: classes/tools.php:27
+msgid ""
+"An error occurred while converting. Please refresh the page and try again."
+msgstr "Փոխակերպման ժամանակ սխալ է տեղի ունեցել: Խնդրում ենք թարմացնել էջը և նորից փորձել։"
+
+#: classes/tools.php:34
+msgid "The field is empty."
+msgstr "Դաշտը դատարկ է։"
+
+#: classes/tools.php:67
+msgid ""
+"There was a communication problem. Please refresh the page and try again. If "
+"this does not solve the problem, contact the author of the plugin."
+msgstr "Կապի խնդիր կար: Խնդրում ենք թարմացնել էջը և նորից փորձել: Եթե ​​դա չլուծի խնդիրը, դիմեք հավելվածի հեղինակին։"
+
+#: classes/utilities.php:248
+msgid "Phantom Mode (ultra fast DOM-based transliteration)"
+msgstr "Phantom Mode (գերարագ DOM-ի վրա հիմնված տառադարձում)"
+
+#: classes/utilities.php:249
+msgid "Light mode (basic parts of the site)"
+msgstr "Լույսի ռեժիմ (կայքի հիմնական մասեր)"
+
+#: classes/utilities.php:250
+msgid "Standard mode (content, themes, plugins, translations, menu)"
+msgstr "Ստանդարտ ռեժիմ (բովանդակություն, թեմաներ, հավելումներ, թարգմանություններ, մենյու)"
+
+#: classes/utilities.php:251
+msgid ""
+"Advanced mode (content, widgets, themes, plugins, translations, menu, "
+"permalinks, media)"
+msgstr "Ընդլայնված ռեժիմ (բովանդակություն, վիդջեթներ, թեմաներ, հավելվածներ, թարգմանություններ, մենյու, մշտական հղումներ, մեդիա)"
+
+#: classes/utilities.php:252
+msgid "Forced transliteration (everything)"
+msgstr "Հարկադիր տառադարձում (ամեն ինչ)"
+
+#: classes/utilities.php:253
+msgid ""
+"Only WooCommerce (It bypasses all other transliterations and focuses only on "
+"WooCommerce)"
+msgstr "Միայն WooCommerce (Այն շրջանցում է բոլոր մյուս տառադարձումները և կենտրոնանում է միայն WooCommerce-ի վրա)"
+
+#: classes/utilities.php:254
+msgid "Dev Mode (Only for developers and testers)"
+msgstr "Dev Mode (Միայն մշակողների և փորձարկողների համար)"
+
+#: classes/utilities.php:1267
+msgid " degrees "
+msgstr " աստիճան "
+
+#: classes/utilities.php:1268
+msgid " divided by "
+msgstr " բաժանված է "
+
+#: classes/utilities.php:1269
+msgid " times "
+msgstr " անգամ "
+
+#: classes/utilities.php:1270
+msgid " plus-minus "
+msgstr " գումարած-մինուս "
+
+#: classes/utilities.php:1271
+msgid " square root "
+msgstr " քառակուսի արմատ "
+
+#: classes/utilities.php:1272
+msgid " infinity "
+msgstr " անսահմանություն "
+
+#: classes/utilities.php:1273
+msgid " almost equal to "
+msgstr " գրեթե հավասար է "
+
+#: classes/utilities.php:1274
+msgid " not equal to "
+msgstr " հավասար չէ "
+
+#: classes/utilities.php:1275
+msgid " identical to "
+msgstr " նույնական "
+
+#: classes/utilities.php:1276
+msgid " less than or equal to "
+msgstr " պակաս կամ հավասար "
+
+#: classes/utilities.php:1277
+msgid " greater than or equal to "
+msgstr " ավելի մեծ կամ հավասար "
+
+#: classes/utilities.php:1278
+msgid " left "
+msgstr " մնացել է "
+
+#: classes/utilities.php:1279
+msgid " right "
+msgstr " ճիշտ է "
+
+#: classes/utilities.php:1280
+msgid " up "
+msgstr " վերև "
+
+#: classes/utilities.php:1281
+msgid " down "
+msgstr " ներքեւ "
+
+#: classes/utilities.php:1282
+msgid " left and right "
+msgstr " ձախ և աջ "
+
+#: classes/utilities.php:1283
+msgid " up and down "
+msgstr " վեր ու վար "
+
+#: classes/utilities.php:1284
+msgid " care of "
+msgstr " խնամք "
+
+#: classes/utilities.php:1285
+msgid " estimated "
+msgstr " գնահատված "
+
+#: classes/utilities.php:1286
+msgid " ohm "
+msgstr " օհմ "
+
+#: classes/utilities.php:1287
+msgid " female "
+msgstr " իգական "
+
+#: classes/utilities.php:1288
+msgid " male "
+msgstr " արական "
+
+#: classes/utilities.php:1289
+msgid " Copyright "
+msgstr " Հեղինակային իրավունք "
+
+#: classes/utilities.php:1290
+msgid " Registered "
+msgstr " Գրանցված է "
+
+#: classes/utilities.php:1291
+msgid " Trademark "
+msgstr " Ապրանքային նշան "
+
+#: classes/utilities.php:1620
+msgid "Option name"
+msgstr "Տարբերակի անվանումը"
+
+#: classes/utilities.php:1665
+msgid "Automatic"
+msgstr "Ավտոմատ"
+
+#: classes/wp-cli.php:60
+msgid ""
+"Please wait! Do not close the terminal or terminate the script until this "
+"operation is completed!"
+msgstr "Խնդրում ենք սպասել: Մի փակեք տերմինալը կամ դադարեցրեք սկրիպտը, քանի դեռ այս գործողությունն ավարտված չէ:"
+
+#: classes/wp-cli.php:62
+msgid "Progress:"
+msgstr "Առաջընթաց."
+
+#: classes/wp-cli.php:111
+#, php-format
+msgid "Updated page ID %1$d, (%2$s) at URL: %3$s"
+msgstr "Թարմացված էջի ID %1$d, (%2$s) URL-ում՝ %3$s"
+
+#: classes/wp-cli.php:128
+msgid "No changes to the permalink have been made."
+msgstr "Մշտական հղման մեջ փոփոխություններ չեն կատարվել։"
+
+#: functions.php:485
+#, php-format
+msgid ""
+"Choose one of the display types: \"%1$s\", \"%2$s\", \"%3$s\", \"%4$s\", "
+"\"%5$s\" or \"%6$s\""
+msgstr "Ընտրեք ցուցադրման տեսակներից մեկը՝ «%1$s», «%2$s», «%3$s», «%4$s», «%5$s» կամ «%6$s»:"
+
+#: serbian-transliteration.php:172
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Դուք չունեք բավարար թույլտվություններ այս էջ մուտք գործելու համար։"
+
+#: serbian-transliteration.php:195
+msgid "Security check failed. Please try again."
+msgstr "Անվտանգության ստուգումը ձախողվեց: Խնդրում ենք կրկին փորձել։"
+
+#: serbian-transliteration.php:224
+msgid "Transliterator - Network Settings"
+msgstr "Transliterator - Ցանցի կարգավորումներ"
+
+#: serbian-transliteration.php:231
+msgid "Select sites where the plugin should run when it is network-activated."
+msgstr "Ընտրեք այն կայքերը, որտեղ պետք է գործարկվի հավելվածը, երբ այն միացված է ցանցում։"
+
+#: serbian-transliteration.php:237
+msgid "Site"
+msgstr "Կայք"
+
+#: serbian-transliteration.php:238
+msgid "Domain"
+msgstr "Դոմեն"
+
+#: serbian-transliteration.php:239
+msgid "Path"
+msgstr "Ճանապարհ"
+
+#: serbian-transliteration.php:254
+#, php-format
+msgid "Site #%d"
+msgstr "Կայք #%d"
+
+#: serbian-transliteration.php:261
+#, php-format
+msgid "Enable Transliterator on site ID %d"
+msgstr "Միացնել Transliterator կայքի ID-ում %d"
+
+#: serbian-transliteration.php:280
+msgid "No sites found."
+msgstr "Կայքեր չեն գտնվել։"
+
+#: serbian-transliteration.php:289
+msgid "Save changes"
+msgstr "Պահպանել փոփոխությունները"
+
+#. Plugin Name of the plugin/theme
+msgid "Transliterator – Multilingual and Multi-script Text Conversion"
+msgstr "Transliterator – Բազմալեզու և բազմալեզու տեքստի փոխարկում"
+
+#. Description of the plugin/theme
+msgid ""
+"Universal WordPress transliteration for multilingual and non-Latin URLs, "
+"permalinks, media, search and full site content into SEO-friendly readable "
+"text."
+msgstr "Համընդհանուր WordPress տառադարձում բազմալեզու և ոչ լատիներեն URL-ների, մշտական ​​հղումների, լրատվամիջոցների, որոնման և կայքի ամբողջական բովանդակության համար SEO-ը ընթեռնելի տեքստի համար։"
+
+#: classes/settings-sidebars.php:58
+msgid "Developers"
+msgstr "Մշակողները"
+
+#: classes/settings/page-debug.php:30
+msgid "Current rstr_script cookie"
+msgstr "Ընթացիկ rstr_script թխուկ"
+
+#: classes/settings/page-debug.php:34
+msgid "Resolved frontend script"
+msgstr "Լուծված ճակատային սցենար"
+
+#: classes/settings/page-debug.php:38
+msgid "Configured transliteration direction"
+msgstr "Կազմաձևված տառադարձության ուղղություն"
+
+#: classes/settings/page-debug.php:42
+msgid "Transliteration currently disabled"
+msgstr "Տառադարձումը ներկայումս անջատված է"
+
+#: classes/settings/page-debug.php:46
+msgid "Current request detected as editor"
+msgstr "Ընթացիկ հարցումը հայտնաբերվել է որպես խմբագիր"
+
+#: classes/settings/page-debug.php:50
+msgid "Detected editor type"
+msgstr "Հայտնաբերված խմբագրի տեսակը"
+
+#: classes/settings/page-debug.php:54
+msgid "Current REST request"
+msgstr "Ընթացիկ REST հարցումը"
+
+#: classes/settings/page-debug.php:58
+msgid "Current AJAX request"
+msgstr "Ընթացիկ AJAX հարցումը"

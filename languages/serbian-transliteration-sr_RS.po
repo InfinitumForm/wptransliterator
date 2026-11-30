@@ -1065,9 +1065,8 @@ msgstr "Кратки кодови"
 msgid "PHP Functions"
 msgstr "PHP функције"
 
-#: classes/settings.php:88
-msgid "5 stars?"
-msgstr "5 звезда?"
+#~ msgid "5 stars?"
+#~ msgstr "5 звезда?"
 
 #: classes/settings.php:97
 msgid "Transliteration Settings"
@@ -1501,9 +1500,7 @@ msgstr ""
 msgid ""
 "(bool) determines whether it will be displayed through an echo or as a "
 "string. Default: %s"
-msgstr ""
-"(bool) одређује да ли ће се приказивати кроз ехо или као низ. Подразумевано: "
-"%s"
+msgstr "(bool) одређује да ли ће се резултат исписати помоћу echo или вратити као низ. Подразумевано: %s"
 
 #: classes/settings/page-functions.php:154
 #: classes/settings/page-shortcodes.php:55
@@ -2169,13 +2166,6 @@ msgstr "https://profiles.wordpress.org/ivijanstefan/"
 #~ msgid "Greek"
 #~ msgstr "Грчки"
 
-#~ msgid ""
-#~ "This function is deprecated and will be removed. Replace it with the "
-#~ "`get_script()` function"
-#~ msgstr ""
-#~ "Ова функција је застарела и биће уклоњена. Замените је са get_script() "
-#~ "функцијом"
-
 #~ msgid "Recommendations:"
 #~ msgstr "Препоруке:"
 
@@ -2431,9 +2421,6 @@ msgstr "https://profiles.wordpress.org/ivijanstefan/"
 #~ msgid "http://infinitumform.com/"
 #~ msgstr "https://infinitumform.com/"
 
-#~ msgid "INFINITUM FORM"
-#~ msgstr "INFINITUM FORM"
-
 #~ msgid "https://infinitumform.com/"
 #~ msgstr "https://infinitumform.com/"
 
@@ -2476,3 +2463,115 @@ msgstr "Тренутни REST захтев"
 #: classes/settings/page-debug.php:58
 msgid "Current AJAX request"
 msgstr "Тренутни AJAX захтев"
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr "Веза за активно писмо"
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr "За ћирилицу се користи URL из cyr, а за латиницу URL из lat. Ако изабрани URL недостаје или је неисправан, кратки код не приказује ништа."
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr "Користите релативне путање или апсолутне HTTP(S) URL адресе за странице и датотеке као што су PDF, DOCX, XLSX и ZIP. Подржане су ниске упита и фрагменти URL адреса."
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr "Без атрибута text кратки код приказује изабрани URL као обичан текст. Филтери садржаја сајта могу да транслитеришу тај текст."
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr "За везу на коју може да се кликне унесите текст везе у атрибут text. Налепите цео кратки код у блок „Кратки код” у уређивачу блокова или у садржај класичног уређивача."
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr "Преузми датотеке"
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr "Поља за URL везе у уређивачима као што је Gutenberg могу да сачувају кратки код као кодиран URL. Користите облик за везу у садржају који подржава кратке кодове."
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr "Ова функција је застарела и биће уклоњена. Замените је функцијом `get_script()`"
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr "Подржите нас преко Ko-fi-ја"
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr "Погледајте још неколико бесплатних WordPress додатака који вам могу користити."
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr "Оцена"
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr "Активне инсталације"
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr "Погледајте додатак"
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr "Још корисних додатака"
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr "Додатак Transliterator захтева PHP проширење mbstring"
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr "Додатак Transliterator не може да покрене изабрани режим"
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr "Додатак Transliterator не може да учита изабрану језичку мапу"
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr "Неопходне функције за вишебајтне ниске нису доступне. Транслитерација Unicode текста може бити неуспешна."
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr "Затражите од добављача хостинга да омогући PHP проширење mbstring за овај сајт."
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr "Изабран је режим Phantom, али PHP проширење DOM није доступно. Овај режим не може правилно да се покрене."
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr "Изабран је режим само за WooCommerce, али додатак Transliterator не препознаје WooCommerce као активан. Овај режим није доступан."
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr "Изабрани режим транслитерације „%s” није доступан. Транслитерација можда неће моћи правилно да се покрене."
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr "Прегледајте подешавања додатка Transliterator и изаберите доступан режим"
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr "Подешена језичка мапа „%s” не може да се учита. Транслитерација за овај језик неће радити исправно."
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr "Изаберите доступну језичку мапу или вратите датотеку мапе која недостаје"
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr "За сложеније проблеме са подешавањима или компатибилношћу стручну помоћ пружа"
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
+msgstr "INFINITUM FORM"

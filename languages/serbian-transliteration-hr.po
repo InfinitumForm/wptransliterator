@@ -119,9 +119,7 @@ msgstr "Pomoć"
 msgid ""
 "To insert language script selector just add a relative link after the link's "
 "keyword, example :"
-msgstr ""
-"Da biste umetnuli birač jezične skripte, dodajte relativnu vezu nakon "
-"ključne riječi veze, primjer:"
+msgstr "Da biste umetnuli izbornik pisma, dodajte relativnu poveznicu nakon ključne riječi poveznice, primjerice:"
 
 #: classes/menus.php:91
 msgid "You can also use"
@@ -129,11 +127,11 @@ msgstr "Također možete koristiti"
 
 #: classes/menus.php:91
 msgid "for change to Latin or use"
-msgstr "za promjenu u latinski jezik ili"
+msgstr "za prebacivanje na latinicu ili upotrijebite"
 
 #: classes/menus.php:91
 msgid "for change to Cyrillic"
-msgstr "za promjenu u ćirilicu"
+msgstr "za prebacivanje na ćirilicu"
 
 #: classes/menus.php:97
 msgid "Add to Menu"
@@ -283,11 +281,7 @@ msgid ""
 "from Cyrillic to Latin and vice versa. This transliteration plugin also "
 "supports special shortcodes and functions that use cookies to specify the "
 "language script."
-msgstr ""
-"Ovo je jednostavan i lagan dodatak s kojim ova web stranica prevodi sadržaj "
-"s ćirilice na latinicu i obrnuto. Ovaj dodatak za transliteraciju također "
-"podržava posebne kratke kodove i funkcije koje koriste kolačiće za "
-"određivanje jezične skripte."
+msgstr "Ovo je jednostavan i lagan dodatak s kojim ova web stranica transliterira sadržaj s ćirilice na latinicu i obrnuto. Ovaj dodatak za transliteraciju također podržava posebne kratke kodove i funkcije koje koriste kolačiće za određivanje pisma."
 
 #: classes/requirements.php:62
 #, php-format
@@ -692,9 +686,7 @@ msgstr ""
 msgid ""
 "This option determines the type of language script that the visitors sees "
 "when they first time come to your site."
-msgstr ""
-"Ova opcija određuje vrstu jezične skripte koju posjetitelji vide kada prvi "
-"put dođu na vašu stranicu."
+msgstr "Ova opcija određuje vrstu pisma koju posjetitelji vide kada prvi put dođu na vašu stranicu."
 
 #: classes/settings-fields.php:602
 msgid "Automatical"
@@ -706,11 +698,7 @@ msgid ""
 "best way but if you are using a WordPress installation in a language that "
 "does not match the scripts supported by this plugin, then choose on which "
 "script you want the transliteration to be performed."
-msgstr ""
-"Ova opcija definira jezičnu skriptu. Najbolje je automatsko otkrivanje "
-"skripti, ali ako koristite WordPress instalaciju na jeziku koji se ne "
-"podudara sa skriptama koje podržava ovaj dodatak, odaberite na kojoj skripti "
-"želite da se izvrši transliteracija."
+msgstr "Ova opcija definira pismo. Najbolje je automatsko prepoznavanje pisma, ali ako koristite WordPress instalaciju na jeziku koji se ne podudara sa skriptama koje podržava ovaj dodatak, odaberite na kojoj skripti želite da se izvrši transliteracija."
 
 #: classes/settings-fields.php:649
 msgid ""
@@ -822,9 +810,7 @@ msgstr ""
 msgid ""
 "If you have a problem caching your pages, our plugin solves this problem by "
 "clearing the cache when changing the language script."
-msgstr ""
-"Ako imate problem s predmemoriranjem stranica, naš dodatak rješava taj "
-"problem brisanjem predmemorije prilikom promjene jezične skripte."
+msgstr "Ako imate problem s predmemoriranjem stranica, naš dodatak rješava taj problem brisanjem predmemorije prilikom promjene pisma."
 
 #: classes/settings-fields.php:781
 msgid ""
@@ -988,9 +974,7 @@ msgstr "Izostavi transliteraciju"
 msgid ""
 "This option adds CSS classes to your body HTML tag. These CSS classes vary "
 "depending on the language script."
-msgstr ""
-"Ova opcija dodaje CSS klase u vašu HTML oznaku tijela. Te se CSS klase "
-"razlikuju ovisno o jezičnoj skripti."
+msgstr "Ova opcija dodaje CSS klase u vašu HTML oznaku tijela. Te se CSS klase razlikuju ovisno o odabranom pismu."
 
 #: classes/settings-fields.php:1117
 msgid "Enable Theme Support"
@@ -1067,9 +1051,8 @@ msgstr "Rezervirano mjesto"
 msgid "PHP Functions"
 msgstr "PHP Funkcije"
 
-#: classes/settings.php:88
-msgid "5 stars?"
-msgstr "5 zvjezdica?"
+#~ msgid "5 stars?"
+#~ msgstr "5 zvjezdica?"
 
 #: classes/settings.php:97
 msgid "Transliteration Settings"
@@ -1346,7 +1329,7 @@ msgstr "PHP arhitektura"
 #: classes/settings/page-debug.php:38 classes/settings/page-debug.php:106
 #, php-format
 msgid "%d bit"
-msgstr "%d bit"
+msgstr "%d-bitno"
 
 #: classes/settings/page-debug.php:41
 msgid "WordPress debug"
@@ -1364,7 +1347,7 @@ msgstr "Isključeno"
 
 #: classes/settings/page-debug.php:45
 msgid "WordPress multisite"
-msgstr "WordPress multi sajt"
+msgstr "WordPress mreža web-stranica"
 
 #: classes/settings/page-debug.php:50
 msgid "WooCommerce active"
@@ -1448,7 +1431,7 @@ msgstr ""
 
 #: classes/settings/page-functions.php:107
 msgid "Transliteration of some text or content into the desired script."
-msgstr "Transliteracija nekog teksta ili sadržaja u željenu skriptu."
+msgstr "Transliterira tekst ili sadržaj u željeno pismo."
 
 #: classes/settings/page-functions.php:109
 msgid ""
@@ -1476,11 +1459,11 @@ msgstr ""
 
 #: classes/settings/page-functions.php:124
 msgid "Get active script."
-msgstr "Uzmite aktivnu skriptu."
+msgstr "Dohvaća aktivno pismo."
 
 #: classes/settings/page-functions.php:128
 msgid "This function displays a selector for the transliteration script."
-msgstr "Ova funkcija prikazuje odabirač za skriptu transliteracije."
+msgstr "Ova funkcija prikazuje izbornik pisma za transliteraciju."
 
 #: classes/settings/page-functions.php:130
 msgid "Parameters"
@@ -1656,7 +1639,7 @@ msgstr "(nije obavezno) ispravni dijakritički znakovi."
 
 #: classes/settings/page-shortcodes.php:25
 msgid "Add an image depending on the language script"
-msgstr "Dodavanje slike ovisno o jezičnoj skripti"
+msgstr "Prikaz slike ovisno o odabranom pismu"
 
 #: classes/settings/page-shortcodes.php:26
 msgid ""
@@ -1699,11 +1682,11 @@ msgstr "(neobavezno) opis slike za ćirilicu"
 
 #: classes/settings/page-shortcodes.php:40
 msgid "(optional) title (alt) description of the image for Latin"
-msgstr "(neobavezno) naslov (alt) slike za latinski"
+msgstr "(neobavezno) alternativni tekst slike (alt) za latinicu"
 
 #: classes/settings/page-shortcodes.php:41
 msgid "(optional) caption description of the image for Latin"
-msgstr "(neobavezno) opis slike za latinski"
+msgstr "(neobavezno) opis slike za latinicu"
 
 #: classes/settings/page-shortcodes.php:42
 msgid ""
@@ -1727,11 +1710,11 @@ msgstr "HTML slika koja odgovara parametrima postavljenim u ovom kratkom kodu."
 
 #: classes/settings/page-shortcodes.php:49
 msgid "Language script menu"
-msgstr "Izbornik skripte jezika"
+msgstr "Izbornik pisma"
 
 #: classes/settings/page-shortcodes.php:50
 msgid "This shortcode displays a selector for the transliteration script."
-msgstr "Ovaj kratki kod prikazuje izbornik za skriptu transliteracije."
+msgstr "Ovaj kratki kod prikazuje izbornik pisma za transliteraciju."
 
 #: classes/settings/page-shortcodes.php:54
 #, php-format
@@ -1883,7 +1866,7 @@ msgstr " puta "
 
 #: classes/utilities.php:1270
 msgid " plus-minus "
-msgstr " plus-minus "
+msgstr " plus ili minus "
 
 #: classes/utilities.php:1271
 msgid " square root "
@@ -2170,13 +2153,6 @@ msgstr "https://profiles.wordpress.org/ivijanstefan/"
 #~ msgid "Greek"
 #~ msgstr "Grčki"
 
-#~ msgid ""
-#~ "This function is deprecated and will be removed. Replace it with the "
-#~ "`get_script()` function"
-#~ msgstr ""
-#~ "Ova funkcija je zastarjela i bit će uklonjena. Zamijenite je s "
-#~ "`get_script()` funkcijom"
-
 #~ msgid "Recommendations:"
 #~ msgstr "Preporuke:"
 
@@ -2437,9 +2413,6 @@ msgstr "https://profiles.wordpress.org/ivijanstefan/"
 #~ msgid "http://infinitumform.com/"
 #~ msgstr "http://infinitumform.com/"
 
-#~ msgid "INFINITUM FORM"
-#~ msgstr "INFINITUM FORM"
-
 #~ msgid "https://infinitumform.com/"
 #~ msgstr "https://infinitumform.com/"
 
@@ -2482,3 +2455,115 @@ msgstr "Trenutačni REST zahtjev"
 #: classes/settings/page-debug.php:58
 msgid "Current AJAX request"
 msgstr "Trenutačni AJAX zahtjev"
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr "Poveznica za aktivno pismo"
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr "Za ćirilicu se upotrebljava URL iz cyr, a za latinicu URL iz lat. Ako odabrani URL nedostaje ili nije valjan, kratki kod ne prikazuje ništa."
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr "Upotrijebite relativne putanje ili apsolutne HTTP(S) URL-ove za stranice i datoteke kao što su PDF, DOCX, XLSX i ZIP. Podržani su nizovi upita i fragmenti URL-a."
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr "Bez atributa text kratki kod prikazuje odabrani URL kao običan tekst. Filtri sadržaja web-mjesta mogu transliterirati taj tekst."
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr "Za poveznicu koju je moguće kliknuti u atribut text unesite tekst poveznice. Zalijepite cijeli kratki kod u blok „Kratki kod” u uređivaču blokova ili u sadržaj klasičnog uređivača."
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr "Preuzmi datoteke"
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr "Polja za URL poveznice u uređivačima kao što je Gutenberg mogu spremiti kratki kod kao kodirani URL. Upotrijebite oblik poveznice u sadržaju koji podržava kratke kodove."
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr "Ova je funkcija zastarjela i bit će uklonjena. Zamijenite je funkcijom `get_script()`"
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr "Podržite nas putem servisa Ko-fi"
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr "Pogledajte još nekoliko besplatnih dodataka za WordPress koji vam mogu koristiti."
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr "Ocjena"
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr "Aktivne instalacije"
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr "Pogledajte dodatak"
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr "Još korisnih dodataka"
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr "Dodatak Transliterator zahtijeva PHP proširenje mbstring"
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr "Dodatak Transliterator ne može pokrenuti odabrani način rada"
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr "Dodatak Transliterator ne može učitati odabranu jezičnu mapu"
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr "Potrebne funkcije za višebajtne nizove nisu dostupne. Transliteracija teksta u Unicodeu može biti neuspješna."
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr "Zatražite od pružatelja usluge hostinga da omogući PHP proširenje mbstring za ovu web-stranicu."
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr "Odabran je način rada Phantom, ali PHP proširenje DOM nije dostupno. Taj se način rada ne može ispravno pokrenuti."
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr "Odabran je način rada samo za WooCommerce, ali dodatak Transliterator ne prepoznaje WooCommerce kao aktivan. Taj način rada nije dostupan."
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr "Odabrani način transliteracije „%s” nije dostupan. Transliteracija se možda neće ispravno pokrenuti."
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr "Pregledajte postavke dodatka Transliterator i odaberite dostupan način rada"
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr "Postavljena jezična mapa „%s” ne može se učitati. Transliteracija za taj jezik neće ispravno raditi."
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr "Odaberite dostupnu jezičnu mapu ili vratite datoteku mape koja nedostaje"
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr "Za složene probleme s postavkama ili kompatibilnošću stručnu pomoć pruža"
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
+msgstr "INFINITUM FORM"

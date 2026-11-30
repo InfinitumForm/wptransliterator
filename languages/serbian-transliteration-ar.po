@@ -1,0 +1,2031 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Transliterator\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-11-30 16:26+0100\n"
+"Last-Translator: Transliterator contributors\n"
+"Language-Team: ar\n"
+"Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));\n"
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr "رابط لنظام الكتابة النشط"
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr "يُستخدم عنوان URL في cyr عند اختيار الكتابة السيريلية، وعنوان URL في lat عند اختيار الكتابة اللاتينية. إذا كان العنوان المحدد مفقودًا أو غير صالح، فلن يعرض الكود القصير شيئًا."
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr "استخدم مسارات نسبية أو عناوين URL مطلقة ببروتوكول HTTP(S) للصفحات والملفات مثل PDF وDOCX وXLSX وZIP. يدعم الكود سلاسل الاستعلام ومقاطع عناوين URL."
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr "عند غياب text، يعرض الكود القصير عنوان URL المحدد كنص عادي. قد تنقل عوامل تصفية محتوى الموقع هذا النص إلى نظام كتابة آخر."
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr "لإنشاء رابط قابل للنقر، اكتب نص الرابط في text. الصق الكود القصير كاملًا في مكوّن «الكود القصير» في محرر المكوّنات أو في محتوى المحرر التقليدي."
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr "تنزيل الملفات"
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr "قد تحفظ حقول عناوين الروابط في محررات مثل Gutenberg الكود القصير كعنوان URL مرمّز. استخدم الصيغة القابلة للنقر في المحتوى الذي يدعم الأكواد القصيرة."
+
+#: classes/blocks.php:19
+msgctxt "Block Editor: Script selector"
+msgid "Latin"
+msgstr "الكتابة اللاتينية"
+
+#: classes/blocks.php:22
+msgctxt "Block Editor: Script selector"
+msgid "Cyrillic"
+msgstr "الكتابة السيريلية"
+
+#: classes/blocks.php:45
+msgctxt "Block Editor: Script selector"
+msgid "Script Selector"
+msgstr "اختيار نظام الكتابة"
+
+#: classes/menus.php:34 classes/settings.php:52 classes/settings.php:98
+#: classes/settings.php:362 classes/settings.php:438 classes/settings.php:476
+#: classes/settings.php:514 classes/settings.php:561 classes/settings.php:592
+#: classes/settings.php:630 classes/settings.php:660
+msgid "Transliteration"
+msgstr "النقل الحرفي"
+
+#: classes/menus.php:49 classes/menus.php:51 classes/settings-fields.php:506
+#: classes/settings-fields.php:582 classes/settings.php:128
+#: classes/settings.php:203 classes/settings/page-functions.php:164
+#: classes/shortcodes.php:38 classes/utilities.php:1292
+#: classes/utilities.php:1677 functions.php:445
+msgid "Latin"
+msgstr "الكتابة اللاتينية"
+
+#: classes/menus.php:50 classes/menus.php:51 classes/settings-fields.php:505
+#: classes/settings-fields.php:583 classes/settings.php:129
+#: classes/settings.php:204 classes/settings/page-functions.php:159
+#: classes/shortcodes.php:37 classes/utilities.php:1293
+#: classes/utilities.php:1681 functions.php:441
+msgid "Cyrillic"
+msgstr "الكتابة السيريلية"
+
+#: classes/menus.php:87
+msgid "Help"
+msgstr "مساعدة"
+
+#: classes/menus.php:97
+msgid "Add to Menu"
+msgstr "أضف للقائمة"
+
+#: classes/requirements.php:51
+msgid "Suggested text:"
+msgstr "النص المقترح:"
+
+#: classes/settings-fields.php:77
+msgid "Global Settings"
+msgstr "إعدادات عامة"
+
+#: classes/settings-fields.php:92
+msgid "Transliteration Mode"
+msgstr "وضع النقل الحرفي"
+
+#: classes/settings-fields.php:100
+msgid "First visit mode"
+msgstr "وضع الزيارة الأولى"
+
+#: classes/settings-fields.php:108
+msgid "Language scheme"
+msgstr "مخطط اللغة"
+
+#: classes/settings-fields.php:116
+msgid "Plugin Mode"
+msgstr "وضع الإضافة"
+
+#: classes/settings-fields.php:135
+msgid "Filters"
+msgstr "عوامل تصفية"
+
+#: classes/settings-fields.php:142
+msgid "Transliteration Filters"
+msgstr "مرشحات النقل الحرفي"
+
+#: classes/settings-fields.php:171
+msgid "Special Settings"
+msgstr "إعدادات خاصة"
+
+#: classes/settings-fields.php:178
+msgid "Enable cache support"
+msgstr "تفعيل دعم التخزين المؤقت"
+
+#: classes/settings-fields.php:231
+msgid "WP Admin"
+msgstr "WP Admin"
+
+#: classes/settings-fields.php:267
+msgid "Media Settings"
+msgstr "إعدادات الوسائط"
+
+#: classes/settings-fields.php:320
+msgid "Search Mode"
+msgstr "وضع البحث"
+
+#: classes/settings-fields.php:333
+msgid "SEO Settings"
+msgstr "إعدادات SEO"
+
+#: classes/settings-fields.php:361 classes/utilities.php:1598
+msgid "Exclusion"
+msgstr "الاستثناء"
+
+#: classes/settings-fields.php:510
+msgid "Arabic"
+msgstr "العربية"
+
+#: classes/settings-fields.php:543
+msgid "Transliteration disabled"
+msgstr "النقل الحرفي معطّل"
+
+#: classes/settings-fields.php:544 classes/settings.php:736
+#: classes/settings/page-shortcodes.php:11 classes/settings/page-tags.php:11
+#: classes/utilities.php:1669
+msgid "Cyrillic to Latin"
+msgstr "من السيريلية إلى اللاتينية"
+
+#: classes/settings-fields.php:545 classes/settings.php:737
+#: classes/settings/page-shortcodes.php:17 classes/settings/page-tags.php:14
+#: classes/utilities.php:1673
+msgid "Latin to Cyrillic"
+msgstr "من اللاتينية إلى السيريلية"
+
+#: classes/settings-fields.php:729 classes/settings-fields.php:749
+#: classes/settings-fields.php:769 classes/settings-fields.php:789
+#: classes/settings-fields.php:808 classes/settings-fields.php:827
+#: classes/settings-fields.php:849 classes/settings-fields.php:869
+#: classes/settings-fields.php:888 classes/settings-fields.php:910
+#: classes/settings-fields.php:932 classes/settings-fields.php:978
+#: classes/settings-fields.php:997 classes/settings-fields.php:1059
+#: classes/settings-fields.php:1098 classes/settings.php:740
+#: classes/settings.php:744 classes/settings.php:748 classes/settings.php:752
+#: classes/utilities.php:1657
+msgid "Yes"
+msgstr "نعم"
+
+#: classes/settings-fields.php:730 classes/settings-fields.php:750
+#: classes/settings-fields.php:770 classes/settings-fields.php:790
+#: classes/settings-fields.php:809 classes/settings-fields.php:828
+#: classes/settings-fields.php:850 classes/settings-fields.php:870
+#: classes/settings-fields.php:889 classes/settings-fields.php:911
+#: classes/settings-fields.php:933 classes/settings-fields.php:979
+#: classes/settings-fields.php:998 classes/settings-fields.php:1060
+#: classes/settings-fields.php:1099 classes/settings.php:741
+#: classes/settings.php:745 classes/settings.php:749 classes/settings.php:753
+#: classes/utilities.php:1661
+msgid "No"
+msgstr "لا"
+
+#: classes/settings-fields.php:970
+msgid "my-upload-file.jpg"
+msgstr "my-upload-file.jpg"
+
+#: classes/settings-fields.php:1077
+msgid "Transliterate"
+msgstr "انقل الحروف"
+
+#: classes/settings-sidebars.php:18 classes/settings/page-credits.php:56
+msgid "Banca Intesa a.d. Beograd"
+msgstr "Banca Intesa a.d. Beograd"
+
+#: classes/settings.php:64 serbian-transliteration.php:188
+msgid "Settings saved."
+msgstr "تمّ حفظ الإعدادات."
+
+#: classes/settings.php:77 classes/settings.php:758
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: classes/settings.php:86 classes/settings.php:237
+msgid "Shortcodes"
+msgstr "الأكواد القصيرة"
+
+#: classes/settings.php:87 classes/settings.php:238
+msgid "PHP Functions"
+msgstr "دوال PHP"
+
+#: classes/settings.php:97
+msgid "Transliteration Settings"
+msgstr "إعدادات النقل الحرفي"
+
+#: classes/settings.php:130 classes/settings.php:205
+msgid "To Latin"
+msgstr "إلى الكتابة اللاتينية"
+
+#: classes/settings.php:131 classes/settings.php:206
+msgid "To Cyrillic"
+msgstr "إلى الكتابة السيريلية"
+
+#: classes/settings.php:239
+msgid "Tags"
+msgstr "وسوم"
+
+#: classes/settings.php:245
+msgid "Transliteration Tool"
+msgstr "أداة النقل الحرفي"
+
+#: classes/settings.php:246
+msgid "Permalink Tool"
+msgstr "أداة الروابط الدائمة"
+
+#: classes/settings.php:267
+msgid "General Settings"
+msgstr "إعدادات عامة"
+
+#: classes/settings.php:271 classes/settings.php:759
+msgid "Documentation"
+msgstr "وثائق المساعدة"
+
+#: classes/settings.php:275 classes/settings.php:760
+msgid "Tools"
+msgstr "أدوات"
+
+#: classes/settings.php:279 classes/settings.php:761
+msgid "Debug"
+msgstr "تصحيح الأخطاء"
+
+#: classes/settings.php:283 classes/settings.php:660 classes/settings.php:762
+#: classes/settings/page-credits.php:60
+msgid "Credits"
+msgstr "شكر و تقدير"
+
+#: classes/settings.php:300 classes/settings/page-credits.php:52
+msgid "Support"
+msgstr "الدعم"
+
+#: classes/settings.php:383 classes/settings.php:392
+msgid "Save Changes"
+msgstr "حفظ التغييرات"
+
+#: classes/settings.php:763
+msgid "Rate us"
+msgstr "قيّمنا"
+
+#: classes/settings/page-debug.php:29
+msgid "PHP version"
+msgstr "إصدار PHP"
+
+#: classes/settings/page-debug.php:42 classes/settings/page-debug.php:46
+#: classes/settings/page-debug.php:51
+msgid "On"
+msgstr "في"
+
+#: classes/settings/page-debug.php:69
+msgid "Tagline"
+msgstr "سطر الوصف"
+
+#: classes/settings/page-debug.php:85
+msgid "Encoding for pages and feeds"
+msgstr "ترميز النصوص المستخدم في الصفحات و الخلاصات "
+
+#: classes/settings/page-debug.php:89
+msgid "Content-Type"
+msgstr "Content-Type"
+
+#: classes/settings/page-debug.php:93
+msgid "Site Language"
+msgstr "لغة الموقع"
+
+#: classes/settings/page-permalinks.php:4
+msgid "Warning:"
+msgstr "تحذير:"
+
+#: classes/settings/page-shortcodes.php:5 classes/settings/page-tags.php:5
+msgid "Keep exact content"
+msgstr "الإبقاء على المحتوى كما هو"
+
+#: classes/settings/page-shortcodes.php:8 classes/settings/page-tags.php:8
+msgid "Skip active transliteration"
+msgstr "تجاوز النقل الحرفي النشط"
+
+#: classes/settings/page-transliteration.php:13
+msgid "Reset"
+msgstr "إعادة تعيين"
+
+#: classes/utilities.php:1621 classes/utilities.php:1635
+msgid "Value"
+msgstr "القيمة"
+
+#: classes/utilities.php:1634
+msgid "Key"
+msgstr "الاسم"
+
+#: classes/utilities.php:1685
+msgid "Disabled"
+msgstr "مُعطّل"
+
+#: classes/wp-cli.php:126
+#, php-format
+msgid "%d permalink was successfully transliterated."
+msgid_plural "%d permalinks were successfully transliterated."
+msgstr[0] "عدد الروابط الدائمة التي تم نقل حروفها بنجاح: %d."
+msgstr[1] "تم النقل الحرفي لرابط دائم واحد (%d) بنجاح."
+msgstr[2] "تم النقل الحرفي لرابطين دائمين (%d) بنجاح."
+msgstr[3] "تم النقل الحرفي لـ %d روابط دائمة بنجاح."
+msgstr[4] "تم النقل الحرفي لـ %d رابطًا دائمًا بنجاح."
+msgstr[5] "عدد الروابط الدائمة التي تم نقل حروفها بنجاح: %d."
+
+#: serbian-transliteration.php:156 serbian-transliteration.php:157
+msgid "Transliterator"
+msgstr "Transliterator"
+
+#: serbian-transliteration.php:236
+msgid "Enable"
+msgstr "يُمكَِن"
+
+#: serbian-transliteration.php:237
+msgid "Site"
+msgstr "الموقع"
+
+msgid "https://wordpress.org/plugins/serbian-transliteration/"
+msgstr "https://wordpress.org/plugins/serbian-transliteration/"
+
+msgid "Ivijan-Stefan Stipić"
+msgstr "Ivijan-Stefan Stipić"
+
+msgid "https://profiles.wordpress.org/ivijanstefan/"
+msgstr "https://profiles.wordpress.org/ivijanstefan/"
+
+#: classes/settings-sidebars.php:70
+msgid "Contributors"
+msgstr "المساهمون"
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr "هذه الدالة مهملة وستُزال. استبدلها بالدالة `get_script()`"
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr "ادعمنا عبر Ko-fi"
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr "تعرّف على إضافات مجانية أخرى لووردبريس قد تفيدك."
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr "التقييم"
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr "التنصيبات النشطة"
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr "عرض الإضافة"
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr "إضافات أخرى مفيدة"
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr "يتطلب Transliterator امتداد mbstring في PHP"
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr "يتعذر على Transliterator بدء الوضع المحدد"
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr "يتعذر على Transliterator تحميل جدول تعيين الأحرف للغة المحددة"
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr "الدوال اللازمة للتعامل مع السلاسل متعددة البايتات غير متاحة. قد يفشل النقل الحرفي عند معالجة نص Unicode."
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr "اطلب من مزود الاستضافة تفعيل امتداد mbstring في PHP لهذا الموقع."
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr "تم تحديد وضع Phantom، لكن امتداد DOM في PHP غير متاح. لا يمكن بدء هذا الوضع بصورة صحيحة."
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr "تم تحديد الوضع المخصص لـ WooCommerce فقط، لكن Transliterator لم يجد إضافة WooCommerce مفعّلة. هذا الوضع غير متاح."
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr "وضع النقل الحرفي المحدد «%s» غير متاح. قد يتعذر بدء النقل الحرفي بصورة صحيحة."
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr "راجع إعدادات Transliterator واختر وضعًا متاحًا"
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr "يتعذر تحميل جدول تعيين الأحرف «%s» المحدد في الإعدادات. لن يعمل النقل الحرفي لهذه اللغة بصورة صحيحة."
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr "اختر جدول تعيين أحرف متاحًا أو استعد ملف الجدول المفقود"
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr "للحصول على مساعدة متخصصة في مشكلات الإعداد أو التوافق المعقدة، يمكنك الاستعانة بشركة"
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
+msgstr "INFINITUM FORM"
+
+#: classes/blocks.php:43
+msgctxt "Block Editor: Script selector"
+msgid "Choose your display type:"
+msgstr "اختر نوع العرض الخاص بك:"
+
+#: classes/blocks.php:47
+msgctxt "Block Editor: Script selector"
+msgid "Inline"
+msgstr "مضمّن"
+
+#: classes/blocks.php:48
+msgctxt "Block Editor: Script selector"
+msgid "Select"
+msgstr "اختر"
+
+#: classes/blocks.php:49
+msgctxt "Block Editor: Script selector"
+msgid "List"
+msgstr "القائمة"
+
+#: classes/blocks.php:50
+msgctxt "Block Editor: Script selector"
+msgid "List items"
+msgstr "عناصر القائمة"
+
+#: classes/blocks.php:53
+msgctxt "Block Editor: Script selector"
+msgid "Separator:"
+msgstr "الفاصل:"
+
+#: classes/blocks.php:54
+msgctxt "Block Editor: Script selector"
+msgid "Cyrillic caption:"
+msgstr "التسمية التوضيحية السيريلية:"
+
+#: classes/blocks.php:55
+msgctxt "Block Editor: Script selector"
+msgid "Latin Caption:"
+msgstr "التسمية التوضيحية اللاتينية:"
+
+#: classes/debug.php:341
+msgid "undefined"
+msgstr "غير محدد"
+
+#: classes/filters.php:129
+msgid "Freelance Jobs - Find or post freelance jobs"
+msgstr "الوظائف المستقلة - ابحث عن الوظائف المستقلة أو انشرها"
+
+#: classes/filters.php:134
+msgid "Contra Team - A complete hosting solution in one place"
+msgstr "Contra Team - حل استضافة متكامل في مكان واحد"
+
+#: classes/menus.php:90
+msgid ""
+"To insert language script selector just add a relative link after the link's "
+"keyword, example :"
+msgstr "لإدراج محدد نظام الكتابة، ما عليك سوى إضافة رابط نسبي بعد الكلمة الأساسية للرابط، مثال:"
+
+#: classes/menus.php:91
+msgid "You can also use"
+msgstr "يمكنك أيضًا استخدام"
+
+#: classes/menus.php:91
+msgid "for change to Latin or use"
+msgstr "للتغيير إلى اللغة اللاتينية أو الاستخدام"
+
+#: classes/menus.php:91
+msgid "for change to Cyrillic"
+msgstr "للتغيير إلى السيريلية"
+
+#: classes/menus.php:118
+#, php-format
+msgid ""
+"The name of this navigation is written by always putting the Latin name "
+"first, then the Cyrillic one second, separated by the sign %s"
+msgstr "يتم كتابة اسم هذا التنقل بوضع الاسم اللاتيني أولاً، ثم السيريلية ثانية واحدة، مفصولاً بالعلامة %s"
+
+#: classes/menus.php:119
+msgid "Example: Latinica | Ћирилица"
+msgstr "مثال: لاتينيكا | سيريليتسا"
+
+#: classes/menus.php:120
+msgid "Note that the white space around them will be cleared."
+msgstr "لاحظ أنه سيتم مسح المساحة البيضاء المحيطة بهم."
+
+#: classes/notifications.php:158
+#, php-format
+msgid ""
+"You have been using <b> %1$s </b> plugin for a while. We hope you liked it!"
+msgstr "أنت تستخدم البرنامج الإضافي <b> %1$s</b> منذ فترة. نأمل أن تكون قد أعجبتك!"
+
+#: classes/notifications.php:158
+msgid ""
+"Please give us a quick rating, it works as a boost for us to keep working on "
+"the plugin!"
+msgstr "من فضلك قم بتقييمنا سريعًا، فهو بمثابة دفعة لنا لمواصلة العمل على البرنامج الإضافي!"
+
+#: classes/notifications.php:158
+msgid "Rate Now!"
+msgstr "قيم الآن!"
+
+#: classes/notifications.php:158
+msgid "I've already done that!"
+msgstr "لقد فعلت ذلك بالفعل!"
+
+#: classes/notifications.php:177
+#, php-format
+msgid ""
+"Hey there! It's been a while since you've been using the <b> %1$s </b> plugin"
+msgstr "مرحبًا! لقد مر وقت طويل منذ أن كنت تستخدم البرنامج الإضافي <b> %1$s</b>"
+
+#: classes/notifications.php:182
+#, php-format
+msgid ""
+"I'm glad to hear you're enjoying the plugin. I've put a lot of time and "
+"effort into ensuring that your website runs smoothly. If you're feeling "
+"generous, how about %s for my hard work? 😊"
+msgstr "يسعدني سماع أنك تستمتع بالمكون الإضافي. لقد بذلت الكثير من الوقت والجهد لضمان عمل موقع الويب الخاص بك بسلاسة. إذا كنت تشعر بالكرم، ماذا عن %s لعملي الشاق؟ 😊"
+
+#: classes/notifications.php:183
+msgid "treating me to a coffee"
+msgstr "يدعوني لتناول القهوة"
+
+#: classes/notifications.php:186 classes/notifications.php:213
+#, php-format
+msgid "Or simply %s forever."
+msgstr "أو ببساطة %s إلى الأبد."
+
+#: classes/notifications.php:187 classes/notifications.php:214
+msgid "hide this message"
+msgstr "إخفاء هذه الرسالة"
+
+#: classes/notifications.php:200
+#, php-format
+msgid ""
+"Hey there! It's been a while since you've been using the <b>%1$s</b> plugin"
+msgstr "مرحبًا! لقد مر وقت طويل منذ أن كنت تستخدم البرنامج الإضافي <b> %1$s</b>"
+
+#: classes/notifications.php:204
+msgid ""
+"I'm really happy to see this plugin being useful for your website. If you "
+"ever feel like giving back, here's one way to do it."
+msgstr "يسعدني حقًا أن أرى أن هذا المكون الإضافي مفيد لموقعك على الويب. إذا شعرت يومًا برغبة في رد الجميل، فإليك طريقة واحدة للقيام بذلك."
+
+#: classes/notifications.php:206
+msgid "Bank account (Banca Intesa a.d. Beograd):"
+msgstr "الحساب البنكي (Banca Intesa a.d. Beograd):"
+
+#: classes/notifications.php:210
+msgid "Every little bit helps, and I truly appreciate it! ❤️"
+msgstr "كل القليل يساعدني، وأنا أقدر ذلك حقًا! ❤️"
+
+#: classes/notifications.php:228
+#, php-format
+msgid "Find Work or %1$s in Serbia, Bosnia, Croatia, and Beyond!"
+msgstr "ابحث عن عمل أو %1$s في صربيا والبوسنة وكرواتيا وغيرها!"
+
+#: classes/notifications.php:228
+#, php-format
+msgid ""
+"Visit %2$s to connect with skilled professionals across the region. Whether "
+"you need a project completed or are looking for work, our platform is your "
+"gateway to successful collaboration."
+msgstr "قم بزيارة %2$s للتواصل مع المحترفين المهرة في جميع أنحاء المنطقة. سواء كنت بحاجة إلى إكمال مشروع أو تبحث عن عمل، فإن منصتنا هي بوابتك إلى التعاون الناجح."
+
+#: classes/notifications.php:229
+msgid "Hire Top Freelancers"
+msgstr "قم بتوظيف أفضل المستقلين"
+
+#: classes/notifications.php:230
+msgid "Freelance Jobs"
+msgstr "وظائف مستقلة"
+
+#: classes/notifications.php:231
+msgid "Join us today!"
+msgstr "انضم إلينا اليوم!"
+
+#: classes/requirements.php:47
+msgid ""
+"This plugin uses cookies and should be listed in your Privacy Policy page to "
+"prevent privacy issues."
+msgstr "يستخدم هذا البرنامج الإضافي ملفات تعريف الارتباط ويجب إدراجه في صفحة سياسة الخصوصية لديك لمنع حدوث مشكلات تتعلق بالخصوصية."
+
+#: classes/requirements.php:54
+#, php-format
+msgid "This website uses the %1$s plugin to transliterate content."
+msgstr "يستخدم موقع الويب هذا البرنامج الإضافي %1$s لكتابة المحتوى بحروف صوتية."
+
+#: classes/requirements.php:59
+msgid ""
+"This is a simple and easy add-on with which this website translates content "
+"from Cyrillic to Latin and vice versa. This transliteration plugin also "
+"supports special shortcodes and functions that use cookies to specify the "
+"language script."
+msgstr "هذه إضافة بسيطة وسهلة يستخدمها هذا الموقع لترجمة المحتوى من السيريلية إلى اللاتينية والعكس. يدعم هذا البرنامج الإضافي للترجمة الصوتية أيضًا الرموز القصيرة والوظائف الخاصة التي تستخدم ملفات تعريف الارتباط لتحديد نظام الكتابة."
+
+#: classes/requirements.php:62
+#, php-format
+msgid ""
+"These cookies do not affect your privacy because they are not intended for "
+"tracking and analytics. These cookies can have only two values: \"%1$s\" or "
+"\"%2$s\"."
+msgstr "لا تؤثر ملفات تعريف الارتباط هذه على خصوصيتك لأنها غير مخصصة للتتبع والتحليلات. يمكن أن تحتوي ملفات تعريف الارتباط هذه على قيمتين فقط: \"%1$s\" أو \"%2$s\"."
+
+#: classes/requirements.php:97
+#, php-format
+msgid "Important upgrade notice for the version %s:"
+msgstr "إشعار ترقية مهم للإصدار %s:"
+
+#: classes/requirements.php:112
+msgid ""
+"NOTE: Before doing the update, it would be a good idea to backup your "
+"WordPress installations and settings."
+msgstr "ملاحظة: قبل إجراء التحديث، سيكون من الجيد عمل نسخة احتياطية من عمليات التثبيت والإعدادات الخاصة بـ WordPress."
+
+#: classes/requirements.php:151
+#, php-format
+msgid ""
+"The %1$s cannot run on PHP versions older than PHP %2$s. Please contact your "
+"host and ask them to upgrade."
+msgstr "لا يمكن تشغيل %1$s على إصدارات PHP الأقدم من PHP %2$s. يرجى الاتصال بمضيفك واطلب منهم الترقية."
+
+#: classes/requirements.php:160
+msgid "Transliteration plugin requires attention:"
+msgstr "يتطلب البرنامج المساعد للترجمة الصوتية الانتباه:"
+
+#: classes/requirements.php:162
+#, php-format
+msgid ""
+"Your plugin works under Only WooCoomerce mode and you need to %s because "
+"WooCommerce is no longer active."
+msgstr "يعمل المكون الإضافي الخاص بك ضمن وضع WooCoomerce فقط وتحتاج إلى %s لأن WooCommerce لم يعد نشطًا."
+
+#: classes/requirements.php:163
+msgid "update your settings"
+msgstr "قم بتحديث إعداداتك"
+
+#: classes/requirements.php:174
+msgid ""
+"Transliteration plugin requires a Multibyte String PHP extension (mbstring)."
+msgstr "يتطلب البرنامج المساعد للترجمة الصوتية امتداد Multibyte String PHP (mbstring)."
+
+#: classes/requirements.php:176
+#, php-format
+msgid "Without %s you will not be able to use this plugin."
+msgstr "بدون %s لن تتمكن من استخدام هذا البرنامج الإضافي."
+
+#: classes/requirements.php:177
+msgid "Multibyte String Installation"
+msgstr "تثبيت سلسلة متعددة البايت"
+
+#: classes/requirements.php:177
+msgid "this PHP extension"
+msgstr "هذا الامتداد PHP."
+
+#: classes/requirements.php:200
+#, php-format
+msgid ""
+"The %1$s cannot run on WordPress versions older than %2$s. Please update "
+"your WordPress installation."
+msgstr "لا يمكن تشغيل %1$s على إصدارات WordPress الأقدم من %2$s. يرجى تحديث تثبيت WordPress الخاص بك."
+
+#: classes/settings-fields.php:84
+msgid "My site is"
+msgstr "موقعي هو"
+
+#: classes/settings-fields.php:124
+msgid "Force transliteration permalinks to latin"
+msgstr "فرض الترجمة الصوتية للروابط الدائمة إلى اللغة اللاتينية"
+
+#: classes/settings-fields.php:150
+msgid ""
+"Exclude Latin words that you do not want to be transliterated to the "
+"Cyrillic."
+msgstr "استبعد الكلمات اللاتينية التي لا تريد ترجمتها إلى اللغة السيريلية."
+
+#: classes/settings-fields.php:158
+msgid ""
+"Exclude Cyrillic words that you do not want to be transliterated to the "
+"Latin."
+msgstr "استبعد الكلمات السيريلية التي لا تريد ترجمتها صوتيًا إلى اللغة اللاتينية."
+
+#: classes/settings-fields.php:186
+msgid "Force widget transliteration"
+msgstr "فرض الكتابة الصوتية لعنصر واجهة المستخدم"
+
+#: classes/settings-fields.php:194
+msgid "Force e-mail transliteration"
+msgstr "فرض الكتابة الصوتية للبريد الإلكتروني"
+
+#: classes/settings-fields.php:202
+msgid "Force transliteration for WordPress REST API"
+msgstr "فرض الكتابة الصوتية لـ WordPress REST API"
+
+#: classes/settings-fields.php:210
+msgid "Force transliteration for AJAX calls"
+msgstr "فرض الكتابة الصوتية لمكالمات AJAX."
+
+#: classes/settings-fields.php:210 classes/settings-fields.php:218
+msgid "EXPERIMENTAL"
+msgstr "تجريبي"
+
+#: classes/settings-fields.php:218
+msgid "JavaScript Dynamic Transliteration"
+msgstr "JavaScript الترجمة الصوتية الديناميكية"
+
+#: classes/settings-fields.php:238
+msgid "WP-Admin transliteration"
+msgstr "WP-Admin الترجمة الصوتية"
+
+#: classes/settings-fields.php:246
+msgid "Allow Cyrillic Usernames"
+msgstr "السماح بأسماء المستخدمين السيريلية"
+
+#: classes/settings-fields.php:254
+msgid "Allow Admin Tools"
+msgstr "السماح بأدوات الإدارة"
+
+#: classes/settings-fields.php:274
+msgid "Transliterate filenames to latin"
+msgstr "تحويل أسماء الملفات إلى اللغة اللاتينية"
+
+#: classes/settings-fields.php:282
+msgid "Filename delimiter"
+msgstr "محدد اسم الملف"
+
+#: classes/settings-fields.php:295
+msgid "WordPress Search"
+msgstr "WordPress بحث"
+
+#: classes/settings-fields.php:302
+msgid "Enable search transliteration"
+msgstr "تمكين الكتابة الصوتية للبحث"
+
+#: classes/settings-fields.php:311
+msgid "Fix Diacritics"
+msgstr "إصلاح علامات التشكيل"
+
+#: classes/settings-fields.php:340
+msgid "Parameter URL selector"
+msgstr "محدد المعلمة URL."
+
+#: classes/settings-fields.php:348
+msgid "RSS transliteration"
+msgstr "RSS الترجمة الصوتية"
+
+#: classes/settings-fields.php:371
+#, php-format
+msgid "Language: %s"
+msgstr "اللغة: %s"
+
+#: classes/settings-fields.php:394
+msgid "Misc."
+msgstr "متنوعات."
+
+#: classes/settings-fields.php:401
+msgid "Enable body class"
+msgstr "تمكين فئة الجسم"
+
+#: classes/settings-fields.php:409
+msgid "Theme Support"
+msgstr "دعم الموضوع"
+
+#: classes/settings-fields.php:426
+msgid "Support the Project"
+msgstr "دعم المشروع"
+
+#: classes/settings-fields.php:437
+msgid "Contributors & Developers"
+msgstr "المساهمون والمطورون"
+
+#: classes/settings-fields.php:451
+msgid ""
+"This setting determines the mode of operation for the Transliteration plugin."
+msgstr "يحدد هذا الإعداد وضع التشغيل للمكون الإضافي للترجمة الصوتية."
+
+#: classes/settings-fields.php:452
+msgid ""
+"Carefully choose the option that is best for your site and the plugin will "
+"automatically set everything you need for optimal performance."
+msgstr "اختر الخيار الأفضل لموقعك بعناية وسيقوم المكون الإضافي تلقائيًا بتعيين كل ما تحتاجه لتحقيق الأداء الأمثل."
+
+#: classes/settings-fields.php:457
+msgid ""
+"This section contains filters for exclusions, allowing you to specify "
+"content that should be excluded from transliteration, and also includes a "
+"filter to disable certain WordPress filters related to transliteration."
+msgstr "يحتوي هذا القسم على مرشحات للاستثناءات، مما يسمح لك بتحديد المحتوى الذي يجب استبعاده من الترجمة الصوتية، ويتضمن أيضًا مرشحًا لتعطيل مرشحات WordPress معينة تتعلق بالترجمة الصوتية."
+
+#: classes/settings-fields.php:462
+msgid ""
+"These are special settings that can enhance transliteration and are used "
+"only if you need them."
+msgstr "هذه إعدادات خاصة يمكنها تحسين الكتابة الصوتية ويتم استخدامها فقط إذا كنت في حاجة إليها."
+
+#: classes/settings-fields.php:467
+msgid "These settings apply to the administrative part."
+msgstr "تنطبق هذه الإعدادات على الجزء الإداري."
+
+#: classes/settings-fields.php:472
+msgid "Upload, view and control media and files."
+msgstr "تحميل الوسائط والملفات وعرضها والتحكم فيها."
+
+#: classes/settings-fields.php:477
+msgid ""
+"Our plugin also has special SEO options that are very important for your "
+"project."
+msgstr "يحتوي البرنامج الإضافي الخاص بنا أيضًا على خيارات SEO الخاصة التي تعتبر مهمة جدًا لمشروعك."
+
+#: classes/settings-fields.php:482
+msgid ""
+"Within this configuration section, you have the opportunity to customize "
+"your experience by selecting the particular languages for which you wish to "
+"turn off the transliteration function. This feature is designed to give you "
+"greater control and adaptability over how the system handles "
+"transliteration, allowing you to disable it for specific languages based on "
+"your individual needs or preferences."
+msgstr "ضمن قسم التكوين هذا، لديك الفرصة لتخصيص تجربتك عن طريق تحديد اللغات المحددة التي ترغب في إيقاف تشغيل وظيفة الترجمة الصوتية لها. تم تصميم هذه الميزة لتمنحك قدرًا أكبر من التحكم والقدرة على التكيف فيما يتعلق بكيفية تعامل النظام مع الترجمة الصوتية، مما يسمح لك بتعطيلها للغات معينة بناءً على احتياجاتك أو تفضيلاتك الفردية."
+
+#: classes/settings-fields.php:487
+msgid ""
+"Various interesting settings that can be used in the development of your "
+"project."
+msgstr "العديد من الإعدادات المثيرة للاهتمام التي يمكن استخدامها في تطوير مشروعك."
+
+#: classes/settings-fields.php:495
+msgid ""
+"This setting determines the search mode within the WordPress core depending "
+"on the type of language located in the database."
+msgstr "يحدد هذا الإعداد وضع البحث داخل المركز WordPress اعتمادًا على نوع اللغة الموجودة في قاعدة البيانات."
+
+#: classes/settings-fields.php:496
+msgid ""
+"The search type setting is mostly experimental and you need to test each "
+"variant so you can get the best result you need."
+msgstr "يعد إعداد نوع البحث تجريبيًا في الغالب وتحتاج إلى اختبار كل متغير حتى تتمكن من الحصول على أفضل النتائج التي تحتاجها."
+
+#: classes/settings-fields.php:512
+msgid "Armenian"
+msgstr "الأرمنية"
+
+#: classes/settings-fields.php:528
+msgid ""
+"Define whether your primary alphabet on the site is Latin or Cyrillic. If "
+"the primary alphabet is Cyrillic then choose Cyrillic. If it is Latin, then "
+"choose Latin. This option is crucial for the plugin to work properly."
+msgstr "حدد ما إذا كانت الأبجدية الأساسية الخاصة بك على الموقع هي اللاتينية أو السيريلية. إذا كانت الأبجدية الأساسية هي السيريلية، فاختر السيريلية. إذا كانت لاتينية، فاختر اللاتينية. يعد هذا الخيار ضروريًا لكي يعمل البرنامج الإضافي بشكل صحيح."
+
+#: classes/settings-fields.php:530
+msgid "Define whether your primary alphabet on the site."
+msgstr "اختر نظام الكتابة الأساسي للموقع."
+
+#: classes/settings-fields.php:551
+msgid "Arabic to Latin"
+msgstr "من العربية إلى اللاتينية"
+
+#: classes/settings-fields.php:552
+msgid "Latin to Arabic"
+msgstr "اللاتينية إلى العربية"
+
+#: classes/settings-fields.php:554
+msgid "Armenian to Latin"
+msgstr "الأرمينية إلى اللاتينية"
+
+#: classes/settings-fields.php:555
+msgid "Latin to Armenian"
+msgstr "لاتينية إلى أرمينية"
+
+#: classes/settings-fields.php:573
+msgid ""
+"This option determines the global transliteration of your web site. If you "
+"do not want to transliterate the entire website and use this plugin for "
+"other purposes, disable this option. This option does not affect to the "
+"functionality of short codes and tags."
+msgstr "يحدد هذا الخيار الترجمة الصوتية العالمية لموقع الويب الخاص بك. إذا كنت لا ترغب في ترجمة موقع الويب بأكمله واستخدام هذا المكون الإضافي لأغراض أخرى، فقم بتعطيل هذا الخيار. لا يؤثر هذا الخيار على وظيفة الرموز والعلامات القصيرة."
+
+#: classes/settings-fields.php:593
+msgid ""
+"This option determines the type of language script that the visitors sees "
+"when they first time come to your site."
+msgstr "يحدد هذا الخيار نوع نظام الكتابة الذي يراه الزوار عند زيارتهم لموقعك لأول مرة."
+
+#: classes/settings-fields.php:602
+msgid "Automatical"
+msgstr "تلقائي"
+
+#: classes/settings-fields.php:623
+msgid ""
+"This option defines the language script. Automatic script detection is the "
+"best way but if you are using a WordPress installation in a language that "
+"does not match the scripts supported by this plugin, then choose on which "
+"script you want the transliteration to be performed."
+msgstr "يحدد هذا الخيار نظام الكتابة. يعد الكشف التلقائي عن البرنامج النصي هو أفضل طريقة، ولكن إذا كنت تستخدم تثبيت WordPress بلغة لا تتطابق مع البرامج النصية التي يدعمها هذا البرنامج الإضافي، فاختر البرنامج النصي الذي تريد إجراء الترجمة الصوتية عليه."
+
+#: classes/settings-fields.php:649
+msgid ""
+"This option configures the operating mode of the entire plugin and affects "
+"all aspects of the site related to transliteration. Each mode has its own "
+"set of filters, which are activated based on your specific needs. It's "
+"important to take the time to review and customize these settings according "
+"to your preferences."
+msgstr "يقوم هذا الخيار بتكوين وضع التشغيل للمكون الإضافي بأكمله ويؤثر على جميع جوانب الموقع المتعلقة بالترجمة الصوتية. يحتوي كل وضع على مجموعة المرشحات الخاصة به، والتي يتم تنشيطها بناءً على احتياجاتك المحددة. من المهم أن تأخذ الوقت الكافي لمراجعة هذه الإعدادات وتخصيصها وفقًا لتفضيلاتك."
+
+#: classes/settings-fields.php:651
+msgid ""
+"Forced transliteration can sometimes cause problems if Latin is translated "
+"into Cyrillic in pages and posts. To this combination must be approached "
+"experimentally."
+msgstr "قد تتسبب الكتابة الصوتية الإجبارية في بعض الأحيان في حدوث مشكلات إذا تمت ترجمة اللاتينية إلى السيريلية في الصفحات والمشاركات. يجب التعامل مع هذا المزيج بشكل تجريبي."
+
+#: classes/settings-fields.php:663
+msgid "Exclude filters you don't need (optional)"
+msgstr "استبعاد المرشحات التي لا تحتاج إليها (اختياري)"
+
+#: classes/settings-fields.php:669
+msgid "Select the transliteration filters you want to exclude."
+msgstr "حدد مرشحات الترجمة الصوتية التي تريد استبعادها."
+
+#: classes/settings-fields.php:670
+msgid ""
+"The filters you select here will not be transliterated (these filters do not "
+"work on forced transliteration)."
+msgstr "لن تتم كتابة الحروف الصوتية للمرشحات التي تحددها هنا (لا تعمل هذه المرشحات عند الكتابة الصوتية القسرية)."
+
+#: classes/settings-fields.php:683
+msgid "TIPS & TRICKS:"
+msgstr "النصائح والحيل:"
+
+#: classes/settings-fields.php:684
+msgid "You can find details about some of the listed filters in this article:"
+msgstr "يمكنك العثور على تفاصيل حول بعض المرشحات المدرجة في هذه المقالة:"
+
+#: classes/settings-fields.php:692
+#, php-format
+msgid ""
+"Since you are already a WooCommerce user, you also can see the following "
+"documentation: %s"
+msgstr "نظرًا لأنك بالفعل مستخدم WooCommerce، يمكنك أيضًا الاطلاع على الوثائق التالية: %s"
+
+#: classes/settings-fields.php:711 classes/settings-fields.php:721
+#, php-format
+msgid ""
+"Separate words, phrases, names and expressions with the sign %s or put it in "
+"a new row. HTML is not allowed."
+msgstr "افصل الكلمات والعبارات والأسماء والتعابير بعلامة %s أو وضعها في صف جديد. HTML غير مسموح به."
+
+#: classes/settings-fields.php:741
+msgid ""
+"JavaScript Dynamic Transliteration ensures that all dynamically loaded "
+"content is properly transliterated in real time. It processes AJAX, builder-"
+"generated, and frontend-rendered elements while preserving HTML structure, "
+"URLs, and excluded words. <b>This option is only needed if some content is "
+"not transliterated correctly.</b>"
+msgstr "يعالج النقل الحرفي الديناميكي باستخدام JavaScript المحتوى الذي يُحمّل عبر AJAX أو تنشئه أدوات بناء الصفحات أو يُعرض في الواجهة العامة للموقع، وذلك في الوقت الفعلي. ويحافظ على بنية HTML وعناوين URL والكلمات المستثناة. <b>فعّل هذا الخيار فقط إذا كان بعض المحتوى لا يُنقل حرفيًا بصورة صحيحة.</b>"
+
+#: classes/settings-fields.php:761
+msgid ""
+"If you have a problem caching your pages, our plugin solves this problem by "
+"clearing the cache when changing the language script."
+msgstr "إذا كانت لديك مشكلة في تخزين صفحاتك مؤقتًا، فإن المكون الإضافي الخاص بنا يحل هذه المشكلة عن طريق مسح ذاكرة التخزين المؤقت عند تغيير نظام الكتابة."
+
+#: classes/settings-fields.php:781
+msgid ""
+"This option forces the widget to transliterate. There may be some unusual "
+"behaviour in the rare cases."
+msgstr "يفرض هذا الخيار على الأداة أن تقوم بالترجمة الصوتية. قد يكون هناك بعض السلوكيات غير العادية في الحالات النادرة."
+
+#: classes/settings-fields.php:800
+msgid ""
+"Enable this feature if you want to force transliteration of email content."
+msgstr "قم بتمكين هذه الميزة إذا كنت تريد فرض الكتابة الصوتية لمحتوى البريد الإلكتروني."
+
+#: classes/settings-fields.php:819
+msgid ""
+"Enable this feature if you want to force transliteration of WordPress REST "
+"API calls. The WordPress REST API is also used in many AJAX calls, "
+"WooCommerce, and page builders. It is recommended to be enabled by default."
+msgstr "قم بتمكين هذه الميزة إذا كنت تريد فرض الكتابة الصوتية لمكالمات WordPress REST API. يُستخدم WordPress REST API أيضًا في العديد من مكالمات AJAX وWooCommerce ومنشئي الصفحات. يوصى بتمكينه بشكل افتراضي."
+
+#: classes/settings-fields.php:838
+#, php-format
+msgid ""
+"Enable this feature if you want to force transliteration of AJAX calls. If "
+"you want to avoid transliteration of specific individual AJAX calls, you "
+"must add a new POST or GET parameter to your AJAX call: %s"
+msgstr "قم بتمكين هذه الميزة إذا كنت تريد فرض الكتابة الصوتية لمكالمات AJAX. إذا كنت تريد تجنب الكتابة الصوتية لمكالمات فردية AJAX، فيجب عليك إضافة معلمة POST أو GET جديدة إلى مكالمتك AJAX: %s"
+
+#: classes/settings-fields.php:861
+msgid "Enable if you want the WP-Admin area to be transliterated."
+msgstr "قم بالتمكين إذا كنت تريد كتابة منطقة WP-Admin بحروف صوتية."
+
+#: classes/settings-fields.php:880
+msgid "Allows to create users with usernames containing Cyrillic characters."
+msgstr "يسمح بإنشاء مستخدمين بأسماء مستخدمين تحتوي على أحرف سيريلية."
+
+#: classes/settings-fields.php:899
+msgid ""
+"This feature enables you to easily transliterate titles and content directly "
+"within the WordPress editor. This functionality is available for various "
+"content types, including categories, pages, posts, and custom post types, "
+"ensuring a seamless experience when managing multilingual content on your "
+"site. With just a few clicks, you can switch between scripts, making your "
+"content accessible to a broader audience."
+msgstr "تمكنك هذه الميزة من كتابة العناوين والمحتوى بحروف حرفية بسهولة مباشرة داخل محرر WordPress. تتوفر هذه الوظيفة لأنواع المحتوى المختلفة، بما في ذلك الفئات والصفحات والمنشورات وأنواع المنشورات المخصصة، مما يضمن تجربة سلسة عند إدارة المحتوى متعدد اللغات على موقعك. من خلال بضع نقرات فقط، يمكنك التبديل بين النصوص البرمجية، مما يجعل المحتوى الخاص بك في متناول جمهور أوسع."
+
+#: classes/settings-fields.php:921
+msgid "Enable if you want to force cyrillic permalinks to latin."
+msgstr "قم بالتمكين إذا كنت تريد فرض الروابط الدائمة السيريلية على اللاتينية."
+
+#: classes/settings-fields.php:943
+msgid "Enable if you want to convert cyrillic filenames to latin."
+msgstr "قم بالتمكين إذا كنت تريد تحويل أسماء الملفات السيريلية إلى اللاتينية."
+
+#: classes/settings-fields.php:954
+msgid "hyphen (default)"
+msgstr "واصلة (افتراضية)"
+
+#: classes/settings-fields.php:955
+msgid "underscore"
+msgstr "الشرطة السفلية"
+
+#: classes/settings-fields.php:956
+msgid "dot"
+msgstr "نقطة"
+
+#: classes/settings-fields.php:957
+msgid "tilde"
+msgstr "التلدة"
+
+#: classes/settings-fields.php:958
+msgid "vartical bar"
+msgstr "شريط عمودي"
+
+#: classes/settings-fields.php:959
+msgid "asterisk"
+msgstr "النجمة"
+
+#: classes/settings-fields.php:970
+msgid "Filename delimiter, example:"
+msgstr "محدد اسم الملف، مثال:"
+
+#: classes/settings-fields.php:989
+msgid "Approve if you want transliteration for the search field."
+msgstr "قم بالموافقة إذا كنت تريد الكتابة الصوتية لحقل البحث."
+
+#: classes/settings-fields.php:1008
+msgid "Try to fix the diacritics in the search field."
+msgstr "حاول إصلاح علامات التشكيل في حقل البحث."
+
+#: classes/settings-fields.php:1016
+msgid "Automatical (recommended)"
+msgstr "تلقائي (مستحسن)"
+
+#: classes/settings-fields.php:1017
+msgid "Based on the plugin mode"
+msgstr "بناءً على وضع البرنامج الإضافي"
+
+#: classes/settings-fields.php:1027
+msgid ""
+"The search has two working modes. Choose the one that works best with your "
+"search."
+msgstr "يحتوي البحث على وضعين للعمل. اختر الخيار الذي يعمل بشكل أفضل مع بحثك."
+
+#: classes/settings-fields.php:1035
+msgid "(safe)"
+msgstr "(آمن)"
+
+#: classes/settings-fields.php:1036
+msgid "(standard)"
+msgstr "(قياسي)"
+
+#: classes/settings-fields.php:1037 classes/settings-fields.php:1038
+#: classes/settings-fields.php:1039 classes/settings-fields.php:1040
+#: classes/settings-fields.php:1041
+msgid "(optional)"
+msgstr "(اختياري)"
+
+#: classes/settings-fields.php:1051
+msgid ""
+"This option dictates which URL parameter will be used to change the language."
+msgstr "يحدد هذا الخيار المعلمة URL التي سيتم استخدامها لتغيير اللغة."
+
+#: classes/settings-fields.php:1071
+msgid "This option transliterate the RSS feed."
+msgstr "يقوم هذا الخيار بترجمة موجز RSS بأحرف صوتية."
+
+#: classes/settings-fields.php:1078
+msgid "Omit the transliteration"
+msgstr "احذف الترجمة الصوتية"
+
+#: classes/settings-fields.php:1109
+msgid ""
+"This option adds CSS classes to your body HTML tag. These CSS classes vary "
+"depending on the language script."
+msgstr "يضيف هذا الخيار فئات CSS إلى علامة الجسم HTML. تختلف فئات CSS هذه وفقًا لنظام الكتابة."
+
+#: classes/settings-fields.php:1117
+msgid "Enable Theme Support"
+msgstr "تمكين دعم السمة"
+
+#: classes/settings-fields.php:1118
+msgid "Disable Theme Support"
+msgstr "تعطيل دعم السمة"
+
+#: classes/settings-fields.php:1128
+msgid ""
+"If you don't require transliteration support for your theme, you can disable "
+"it for your current theme here."
+msgstr "إذا لم تكن بحاجة إلى دعم الترجمة الصوتية لموضوعك، فيمكنك تعطيله لموضوعك الحالي هنا."
+
+#: classes/settings-fields.php:1179
+msgid "This mode has no filters."
+msgstr "لا يحتوي هذا الوضع على مرشحات."
+
+#: classes/settings-sidebars.php:10
+msgid ""
+"Transliterator is free to use and actively maintained. Ongoing updates, "
+"performance improvements, and new features require continuous time and "
+"resources."
+msgstr "Transliterator مجاني للاستخدام ويتم صيانته بشكل نشط. تتطلب التحديثات المستمرة وتحسينات الأداء والميزات الجديدة وقتًا وموارد مستمرة."
+
+#: classes/settings-sidebars.php:11
+msgid ""
+"If the plugin adds value to your work, you are welcome to support its "
+"further development with a voluntary contribution."
+msgstr "إذا كان المكون الإضافي يضيف قيمة إلى عملك، فنحن نرحب بدعم تطويره الإضافي من خلال مساهمة تطوعية."
+
+#: classes/settings-sidebars.php:26
+msgid "Thank you for your support."
+msgstr "شكرًا لك على دعمك."
+
+#: classes/settings-sidebars.php:43
+#, php-format
+msgid ""
+"If you want to support our work and effort, if you have new ideas or want to "
+"improve the existing code, %s."
+msgstr "إذا كنت ترغب في دعم عملنا وجهودنا، أو إذا كانت لديك أفكار جديدة أو ترغب في تحسين الكود الحالي، %s."
+
+#: classes/settings-sidebars.php:43
+msgid "join our team"
+msgstr "انضم إلى فريقنا"
+
+#: classes/settings.php:132 classes/settings.php:207
+msgid "Transliterate:"
+msgstr "الترجمة الصوتية:"
+
+#: classes/settings.php:133 classes/settings.php:175 classes/settings.php:208
+msgid "Loading..."
+msgstr "جارٍ التحميل..."
+
+#: classes/settings.php:173 classes/settings/page-permalinks.php:37
+msgid ""
+"Please wait! Do not close the window or leave the page until this operation "
+"is completed!"
+msgstr "الرجاء الانتظار! لا تغلق النافذة أو تترك الصفحة حتى تكتمل هذه العملية!"
+
+#: classes/settings.php:174
+msgid "DONE!!!"
+msgstr "تم !!!"
+
+#: classes/settings.php:220
+msgid "PLEASE UPDATE PLUGIN SETTINGS"
+msgstr "يرجى تحديث إعدادات البرنامج الإضافي"
+
+#: classes/settings.php:221
+msgid ""
+"Carefully review the transliteration plugin settings and adjust how it fits "
+"your WordPress installation. It is important that every time you change the "
+"settings, you test the parts of the site that are affected by this plugin."
+msgstr "قم بمراجعة إعدادات البرنامج الإضافي للترجمة الصوتية بعناية واضبط مدى ملاءمتها لتثبيت WordPress الخاص بك. ومن المهم في كل مرة تقوم فيها بتغيير الإعدادات، أن تقوم باختبار أجزاء الموقع التي تتأثر بهذا البرنامج الإضافي."
+
+#: classes/settings.php:438
+msgid "Available shortcodes"
+msgstr "الرموز القصيرة المتاحة"
+
+#: classes/settings.php:476
+msgid "Available PHP Functions"
+msgstr "وظائف PHP المتوفرة"
+
+#: classes/settings.php:514
+msgid "Available Tags"
+msgstr "العلامات المتاحة"
+
+#: classes/settings.php:561
+msgid "Converter for transliterating Cyrillic into Latin and vice versa"
+msgstr "محول للترجمة الصوتية من السيريلية إلى اللاتينية والعكس"
+
+#: classes/settings.php:592
+msgid "Permalink Transliteration Tool"
+msgstr "أداة ترجمة الحروف للرابط الثابت"
+
+#: classes/settings.php:630
+msgid "Debug information"
+msgstr "معلومات التصحيح"
+
+#: classes/settings.php:715
+msgid "WordPress Transliterator"
+msgstr "Transliterator لـ WordPress"
+
+#: classes/settings.php:756
+msgid "Quick Access:"
+msgstr "الوصول السريع:"
+
+#: classes/settings.php:767
+msgid "Current Settings:"
+msgstr "الإعدادات الحالية:"
+
+#: classes/settings.php:769
+msgid "Transliteration Mode:"
+msgstr "وضع الترجمة الصوتية:"
+
+#: classes/settings.php:770
+msgid "Cache Support:"
+msgstr "دعم ذاكرة التخزين المؤقت:"
+
+#: classes/settings.php:771
+msgid "Media Transliteration:"
+msgstr "الترجمة الصوتية للوسائط:"
+
+#: classes/settings.php:772
+msgid "Permalink Transliteration:"
+msgstr "النقل الحرفي للروابط الدائمة:"
+
+#: classes/settings.php:775
+msgid ""
+"Transliterator plugin options are not yet available. Please update plugin "
+"settings!"
+msgstr "Transliterator ليست متاحة بعد. يرجى تحديث إعدادات البرنامج المساعد!"
+
+#: classes/settings/page-credits.php:53
+msgid ""
+"This plugin is 100% free. If you want to buy us one coffee, beer or in "
+"general help the development of this plugin through a monetary donation, you "
+"can do it in the following ways:"
+msgstr "هذه الإضافة مجانية 100%. إذا رغبت في أن تقدم لنا ثمن قهوة أو جعة، أو أن تدعم تطوير الإضافة بتبرع مالي، يمكنك ذلك بإحدى الطرق التالية:"
+
+#: classes/settings/page-credits.php:56
+msgid "From Serbia"
+msgstr "من صربيا"
+
+#: classes/settings/page-credits.php:61
+msgid ""
+"This is a light weight, simple and easy plugin with which you can "
+"transliterate your WordPress installation from Cyrillic to Latin and vice "
+"versa in a few clicks. This transliteration plugin also supports special "
+"shortcodes that you can use to partially transliterate parts of the content."
+msgstr "هذا مكون إضافي خفيف الوزن وبسيط وسهل يمكنك من خلاله ترجمة تثبيت WordPress من السيريلية إلى اللاتينية والعكس ببضع نقرات. يدعم هذا البرنامج الإضافي للترجمة الصوتية أيضًا الرموز القصيرة الخاصة التي يمكنك استخدامها للترجمة الصوتية جزئيًا لأجزاء من المحتوى."
+
+#: classes/settings/page-credits.php:81
+msgid "Sponsors of this plugin:"
+msgstr "رعاة هذا البرنامج المساعد:"
+
+#: classes/settings/page-credits.php:85
+#, php-format
+msgid ""
+"If you want to help develop this plugin and be one of the sponsors, please "
+"contact us at: %s"
+msgstr "إذا كنت ترغب في المساعدة في تطوير هذا البرنامج الإضافي وتكون أحد الرعاة، يرجى الاتصال بنا على: %s"
+
+#: classes/settings/page-credits.php:111
+msgid "Special thanks to the contributors in the development of this plugin:"
+msgstr "شكر خاص للمساهمين في تطوير هذا البرنامج الإضافي:"
+
+#: classes/settings/page-credits.php:117
+msgid "Copyright"
+msgstr "حقوق الطبع والنشر"
+
+#: classes/settings/page-credits.php:121
+#, php-format
+msgid "Copyright &copy; 2020 - %1$d %2$s by %3$s. All Right Reserved."
+msgstr "حقوق النشر &copy; 2020 - %1$d %2$s بواسطة %3$s. جميع الحقوق محفوظة."
+
+#: classes/settings/page-credits.php:123
+msgid "Transliterator – WordPress Transliteration"
+msgstr "Transliterator – WordPress الترجمة الصوتية"
+
+#: classes/settings/page-credits.php:128
+msgid ""
+"This program is free software; you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation; either version 2 of the License, or (at your option) "
+"any later version."
+msgstr "هذا البرنامج هو برنامج مجاني. يمكنك إعادة توزيعه و/أو تعديله بموجب شروط رخصة جنو العمومية كما نشرتها مؤسسة البرمجيات الحرة؛ إما الإصدار 2 من الترخيص، أو (حسب اختيارك) أي إصدار لاحق."
+
+#: classes/settings/page-credits.php:129
+msgid ""
+"This program is distributed in the hope that it will be useful, but WITHOUT "
+"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
+"FITNESS FOR A PARTICULAR PURPOSE."
+msgstr "يتم توزيع هذا البرنامج على أمل أن يكون مفيدًا، ولكن دون أي ضمان؛ دون حتى الضمان الضمني لقابلية التسويق أو الملاءمة لغرض معين."
+
+#: classes/settings/page-credits.php:130
+msgid "See the GNU General Public License for more details."
+msgstr "راجع رخصة GNU العامة لمزيد من التفاصيل."
+
+#: classes/settings/page-credits.php:131
+msgid ""
+"You should have received a copy of the GNU General Public License along with "
+"this program; if not, write to the Free Software Foundation, Inc., 51 "
+"Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA."
+msgstr "يجب أن تكون قد حصلت على نسخة من رخصة جنو العامة مع هذا البرنامج؛ إذا لم يكن الأمر كذلك، فاكتب إلى Free Software Foundation, Inc.، 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301، الولايات المتحدة الأمريكية."
+
+#: classes/settings/page-debug.php:13
+msgid "Plugin ID"
+msgstr "معرف البرنامج المساعد"
+
+#: classes/settings/page-debug.php:17
+msgid "Plugin version"
+msgstr "إصدار البرنامج المساعد"
+
+#: classes/settings/page-debug.php:21
+msgid "WordPress version"
+msgstr "إصدار WordPress"
+
+#: classes/settings/page-debug.php:25
+msgid "Last plugin update"
+msgstr "آخر تحديث للبرنامج الإضافي"
+
+#: classes/settings/page-debug.php:33
+msgid "PHP version ID"
+msgstr "PHP معرف الإصدار"
+
+#: classes/settings/page-debug.php:37
+msgid "PHP architecture"
+msgstr "معمارية PHP"
+
+#: classes/settings/page-debug.php:38 classes/settings/page-debug.php:106
+#, php-format
+msgid "%d bit"
+msgstr "%d بت"
+
+#: classes/settings/page-debug.php:41
+msgid "WordPress debug"
+msgstr "WordPress تصحيح الأخطاء"
+
+#: classes/settings/page-debug.php:42 classes/settings/page-debug.php:46
+#: classes/settings/page-debug.php:51
+msgid "Off"
+msgstr "متوقف"
+
+#: classes/settings/page-debug.php:45
+msgid "WordPress multisite"
+msgstr "WordPress متعدد المواقع"
+
+#: classes/settings/page-debug.php:50
+msgid "WooCommerce active"
+msgstr "WooCommerce نشط"
+
+#: classes/settings/page-debug.php:55
+msgid "WooCommerce version"
+msgstr "إصدار WooCommerce"
+
+#: classes/settings/page-debug.php:61
+msgid "Site title"
+msgstr "عنوان الموقع"
+
+#: classes/settings/page-debug.php:77
+msgid "WordPress address (URL)"
+msgstr "عنوان WordPress ‏(URL)"
+
+#: classes/settings/page-debug.php:81
+msgid "Admin email"
+msgstr "البريد الإلكتروني للمسؤول"
+
+#: classes/settings/page-debug.php:97
+msgid "Server time"
+msgstr "وقت الخادم"
+
+#: classes/settings/page-debug.php:101
+msgid "WordPress directory path"
+msgstr "WordPress مسار الدليل"
+
+#: classes/settings/page-debug.php:105
+msgid "Operting system"
+msgstr "نظام التشغيل"
+
+#: classes/settings/page-debug.php:109
+msgid "User agent"
+msgstr "وكيل المستخدم"
+
+#: classes/settings/page-debug.php:113
+msgid "Plugin directory path"
+msgstr "مسار دليل البرنامج المساعد"
+
+#: classes/settings/page-debug.php:129
+msgid "Plugin settings"
+msgstr "إعدادات البرنامج المساعد"
+
+#: classes/settings/page-functions.php:4
+msgid ""
+"These are available PHP functions that you can use in your themes and "
+"plugins."
+msgstr "هذه هي وظائف PHP المتاحة التي يمكنك استخدامها في السمات والمكونات الإضافية الخاصة بك."
+
+#: classes/settings/page-functions.php:21
+msgid "Determines whether the site is already in Cyrillic."
+msgstr "يحدد ما إذا كان الموقع مكتوبًا باللغة السيريلية بالفعل."
+
+#: classes/settings/page-functions.php:103
+msgid ""
+"This function provides information on whether the currently active language "
+"is excluded from transliteration."
+msgstr "توفر هذه الوظيفة معلومات حول ما إذا كانت اللغة النشطة حاليًا مستبعدة من الكتابة الصوتية أم لا."
+
+#: classes/settings/page-functions.php:107
+msgid "Transliteration of some text or content into the desired script."
+msgstr "الترجمة الصوتية لبعض النصوص أو المحتوى إلى البرنامج النصي المطلوب."
+
+#: classes/settings/page-functions.php:109
+msgid ""
+"The <b><i>$type</i></b> parameter has two values: <code>cyr_to_lat</code> "
+"(Cyrillic to Latin) and <code>lat_to_cyr</code> (Latin to Cyrillic)"
+msgstr "تحتوي المعلمة <b><i>$type</i></b> على قيمتين: <code>cyr_to_lat</code> (من السيريلية إلى اللاتينية) و<code>lat_to_cyr</code> (من اللاتينية إلى السيريلية)"
+
+#: classes/settings/page-functions.php:112
+msgid "Transliteration from Cyrillic to Latin."
+msgstr "الترجمة الصوتية من السيريلية إلى اللاتينية."
+
+#: classes/settings/page-functions.php:116
+msgid "Transliteration from Latin to Cyrillic."
+msgstr "الترجمة الصوتية من اللاتينية إلى السيريلية."
+
+#: classes/settings/page-functions.php:120
+msgid ""
+"Transliterates Cyrillic characters to Latin, converting them to their basic "
+"ASCII equivalents by removing diacritics."
+msgstr "يترجم الأحرف السيريلية إلى اللغة اللاتينية، ويحولها إلى مرادفاتها الأساسية ASCII عن طريق إزالة علامات التشكيل."
+
+#: classes/settings/page-functions.php:124
+msgid "Get active script."
+msgstr "احصل على نظام كتابة نشط."
+
+#: classes/settings/page-functions.php:128
+msgid "This function displays a selector for the transliteration script."
+msgstr "تعرض هذه الوظيفة محددًا لنظام الكتابة للترجمة الصوتية."
+
+#: classes/settings/page-functions.php:130
+msgid "Parameters"
+msgstr "المعلمات"
+
+#: classes/settings/page-functions.php:131
+msgid ""
+"This attribute contains an associative set of parameters for this function:"
+msgstr "تحتوي هذه السمة على مجموعة من المعلمات المرتبطة بهذه الوظيفة:"
+
+#: classes/settings/page-functions.php:137
+#, php-format
+msgid ""
+"(string) The type of selector that will be displayed on the site. It can be: "
+"%1$s, %2$s, %3$s, %4$s, %5$s or %6$s. Default: %1$s"
+msgstr "(string) نوع المحدد الذي سيتم عرضه على الموقع. يمكن أن تكون: %1$s، %2$s، %3$s، %4$s، %5$s أو %6$s. الافتراضي: %1$s"
+
+#: classes/settings/page-functions.php:149
+#, php-format
+msgid ""
+"(bool) determines whether it will be displayed through an echo or as a "
+"string. Default: %s"
+msgstr "(bool) يحدد ما إذا كانت النتيجة ستُطبع باستخدام echo أم ستُعاد كسلسلة نصية. القيمة الافتراضية: %s"
+
+#: classes/settings/page-functions.php:154
+#: classes/settings/page-shortcodes.php:55
+#, php-format
+msgid "(string) Separator to be used when the selector type is %s. Default: %s"
+msgstr "(string) الفاصل الذي سيتم استخدامه عندما يكون نوع المحدد هو %s. الافتراضي: %s"
+
+#: classes/settings/page-functions.php:159
+#, php-format
+msgid "(string) Text for Cyrillic link. Default: %s"
+msgstr "(string) نص للارتباط السيريلي. الافتراضي: %s"
+
+#: classes/settings/page-functions.php:164
+#, php-format
+msgid "(string) Text for Latin link. Default: %s"
+msgstr "(string) نص للارتباط اللاتيني. الافتراضي: %s"
+
+#: classes/settings/page-permalinks.php:2
+msgid ""
+"This tool enables you to convert all existing Cyrillic permalinks in your "
+"database to Latin characters."
+msgstr "تمكنك هذه الأداة من تحويل جميع الروابط الدائمة السيريلية الموجودة في قاعدة بياناتك إلى أحرف لاتينية."
+
+#: classes/settings/page-permalinks.php:7
+msgid ""
+"This option is dangerous and can create unexpected problems. Once you run "
+"this script, all permalinks in your database will be modified and this can "
+"affect on the SEO causing a 404 error."
+msgstr "يعد هذا الخيار خطيرًا وقد يؤدي إلى حدوث مشكلات غير متوقعة. بمجرد تشغيل هذا البرنامج النصي، سيتم تعديل جميع الروابط الدائمة في قاعدة البيانات الخاصة بك ويمكن أن يؤثر ذلك على SEO مما يسبب خطأ 404."
+
+#: classes/settings/page-permalinks.php:10
+msgid ""
+"Before proceeding, consult with your SEO specialist, as you will likely need "
+"to resubmit your sitemap and adjust other settings to update the permalinks "
+"in search engines."
+msgstr "قبل المتابعة، استشر متخصص SEO، حيث ستحتاج على الأرجح إلى إعادة إرسال خريطة الموقع الخاصة بك وضبط الإعدادات الأخرى لتحديث الروابط الدائمة في محركات البحث."
+
+#: classes/settings/page-permalinks.php:12
+msgid ""
+"For advanced users, this function can also be executed via WP-CLI using the "
+"command"
+msgstr "بالنسبة للمستخدمين المتقدمين، يمكن أيضًا تنفيذ هذه الوظيفة عبر WP-CLI باستخدام الأمر"
+
+#: classes/settings/page-permalinks.php:14
+#, php-format
+msgid "Important: Make sure to %s before running this script."
+msgstr "هام: تأكد من %s قبل تشغيل هذا البرنامج النصي."
+
+#: classes/settings/page-permalinks.php:14
+msgid "back up your database"
+msgstr "قم بعمل نسخة احتياطية لقاعدة البيانات الخاصة بك"
+
+#: classes/settings/page-permalinks.php:26
+#, php-format
+msgid "This tool will affect on the following post types: %s"
+msgstr "ستؤثر هذه الأداة على أنواع المنشورات التالية: %s"
+
+#: classes/settings/page-permalinks.php:40
+msgid "Let's do magic"
+msgstr "فلنمارس السحر"
+
+#: classes/settings/page-permalinks.php:43
+msgid "Are you sure you want this?"
+msgstr "هل أنت متأكد أنك تريد هذا؟"
+
+#: classes/settings/page-permalinks.php:47
+msgid "Disclaimer"
+msgstr "إخلاء المسؤولية"
+
+#: classes/settings/page-permalinks.php:48
+msgid ""
+"While this tool is designed to operate safely, there is always a small risk "
+"of unpredictable issues."
+msgstr "على الرغم من أن هذه الأداة مصممة للعمل بأمان، إلا أن هناك دائمًا خطر بسيط لحدوث مشكلات غير متوقعة."
+
+#: classes/settings/page-permalinks.php:49
+msgid ""
+"Note: We do not guarantee that this tool will function correctly on your "
+"server. By using it, you assume all risks and responsibilities for any "
+"potential issues."
+msgstr "ملاحظة: نحن لا نضمن أن هذه الأداة ستعمل بشكل صحيح على الخادم الخاص بك. وباستخدامه، فإنك تتحمل كافة المخاطر والمسؤوليات تجاه أي مشكلات محتملة."
+
+#: classes/settings/page-permalinks.php:50
+msgid "Backup your database before using this tool."
+msgstr "قم بعمل نسخة احتياطية لقاعدة البيانات الخاصة بك قبل استخدام هذه الأداة."
+
+#: classes/settings/page-shortcodes.php:4
+msgid ""
+"These are available shortcodes that you can use in your content, visual "
+"editors, themes and plugins."
+msgstr "هذه هي الرموز القصيرة المتاحة التي يمكنك استخدامها في المحتوى الخاص بك والمحررات المرئية والموضوعات والمكونات الإضافية."
+
+#: classes/settings/page-shortcodes.php:6 classes/settings/page-tags.php:6
+#: classes/settings/page-tags.php:9
+msgid "Keep this text exactly as written"
+msgstr "احتفظ بهذا النص تمامًا كما هو مكتوب"
+
+#: classes/settings/page-shortcodes.php:9
+msgid "Display this text in the original site script"
+msgstr "عرض هذا النص في نظام كتابة الموقع الأصلي"
+
+#: classes/settings/page-shortcodes.php:14
+#: classes/settings/page-shortcodes.php:21
+msgid "(optional) correct HTML code."
+msgstr "(اختياري) رمز HTML الصحيح."
+
+#: classes/settings/page-shortcodes.php:19
+#: classes/settings/page-shortcodes.php:36
+#: classes/settings/page-shortcodes.php:52
+msgid "Optional shortcode parameters"
+msgstr "معلمات الرمز القصير الاختيارية"
+
+#: classes/settings/page-shortcodes.php:22
+msgid "(optional) correct diacritics."
+msgstr "(اختياري) علامات التشكيل الصحيحة."
+
+#: classes/settings/page-shortcodes.php:25
+msgid "Add an image depending on the language script"
+msgstr "قم بإضافة صورة حسب نظام الكتابة"
+
+#: classes/settings/page-shortcodes.php:26
+msgid ""
+"With this shortcode you can manipulate images and display images in Latin or "
+"Cyrillic depending on the setup."
+msgstr "باستخدام هذا الرمز القصير، يمكنك معالجة الصور وعرض الصور باللغة اللاتينية أو السيريلية اعتمادًا على الإعداد."
+
+#: classes/settings/page-shortcodes.php:28
+msgid "Example"
+msgstr "مثال"
+
+#: classes/settings/page-shortcodes.php:30
+msgid "Main shortcode parameters"
+msgstr "معلمات الرمز القصير الرئيسية"
+
+#: classes/settings/page-shortcodes.php:32
+msgid "URL (src) as shown in the Latin language"
+msgstr "URL (src) كما هو موضح في نظام الكتابة اللاتيني"
+
+#: classes/settings/page-shortcodes.php:33
+msgid "URL (src) as shown in the Cyrillic language"
+msgstr "URL (src) كما هو موضح في نظام الكتابة السيريلية"
+
+#: classes/settings/page-shortcodes.php:34
+msgid ""
+"(optional) URL (src) to the default image if Latin and Cyrillic are "
+"unavailable"
+msgstr "(اختياري) URL (src) إلى الصورة الافتراضية في حالة عدم توفر اللاتينية والسيريلية"
+
+#: classes/settings/page-shortcodes.php:38
+msgid "(optional) title (alt) description of the image for Cyrillic"
+msgstr "(اختياري) عنوان (بديل) وصف للصورة السيريلية"
+
+#: classes/settings/page-shortcodes.php:39
+msgid "(optional) caption description of the image for Cyrillic"
+msgstr "(اختياري) وصف التسمية التوضيحية للصورة السيريلية"
+
+#: classes/settings/page-shortcodes.php:40
+msgid "(optional) title (alt) description of the image for Latin"
+msgstr "(اختياري) عنوان (بديل) وصف للصورة باللغة اللاتينية"
+
+#: classes/settings/page-shortcodes.php:41
+msgid "(optional) caption description of the image for Latin"
+msgstr "(اختياري) وصف التسمية التوضيحية للصورة باللغة اللاتينية"
+
+#: classes/settings/page-shortcodes.php:42
+msgid ""
+"(optional) title (alt) description of the image if Latin and Cyrillic are "
+"unavailable"
+msgstr "(اختياري) عنوان (بديل) وصف للصورة في حالة عدم توفر اللاتينية والسيريلية"
+
+#: classes/settings/page-shortcodes.php:43
+msgid ""
+"(optional) caption description of the imag if Latin and Cyrillic are "
+"unavailable"
+msgstr "(اختياري) وصف التسمية التوضيحية للصورة في حالة عدم توفر اللاتينية والسيريلية"
+
+#: classes/settings/page-shortcodes.php:45
+msgid "Shortcode return"
+msgstr "مخرجات الكود القصير"
+
+#: classes/settings/page-shortcodes.php:46
+msgid "HTML image corresponding to the parameters set in this shortcode."
+msgstr "HTML المطابقة للمعلمات المحددة في هذا الرمز القصير."
+
+#: classes/settings/page-shortcodes.php:49
+msgid "Language script menu"
+msgstr "قائمة نظام الكتابة"
+
+#: classes/settings/page-shortcodes.php:50
+msgid "This shortcode displays a selector for the transliteration script."
+msgstr "يعرض هذا الرمز القصير محددًا لنظام الكتابة للترجمة الصوتية."
+
+#: classes/settings/page-shortcodes.php:54
+#, php-format
+msgid ""
+"(string) The type of selector that will be displayed on the site. It can be: "
+"\"%1$s\", \"%2$s\", \"%3$s\" or \"%4$s\""
+msgstr "(string) نوع المحدد الذي سيتم عرضه على الموقع. يمكن أن تكون: \"%1$s\" أو \"%2$s\" أو \"%3$s\" أو \"%4$s\""
+
+#: classes/settings/page-shortcodes.php:56
+msgid "(string) Text for Cyrillic link. Default: Cyrillic"
+msgstr "(string) نص رابط التبديل إلى الكتابة السيريلية. القيمة الافتراضية: الكتابة السيريلية"
+
+#: classes/settings/page-shortcodes.php:57
+msgid "(string) Text for Latin link. Default: Latin"
+msgstr "(string) نص رابط التبديل إلى الكتابة اللاتينية. القيمة الافتراضية: الكتابة اللاتينية"
+
+#: classes/settings/page-shortcodes.php:60
+msgid ""
+"This shortcodes work independently of the plugin settings and can be used "
+"anywhere within WordPress pages, posts, taxonomies and widgets (if they "
+"support it)."
+msgstr "تعمل هذه الرموز القصيرة بشكل مستقل عن إعدادات البرنامج المساعد ويمكن استخدامها في أي مكان داخل صفحات WordPress والمنشورات والتصنيفات والأدوات (إذا كانت تدعمها)."
+
+#: classes/settings/page-tags.php:4
+msgid ""
+"These tags have a special purpose and work separately from short codes and "
+"can be used in fields where short codes cannot be used."
+msgstr "هذه العلامات لها غرض خاص وتعمل بشكل منفصل عن الرموز القصيرة ويمكن استخدامها في المجالات التي لا يمكن فيها استخدام الرموز القصيرة."
+
+#: classes/settings/page-tags.php:4
+msgid ""
+"These tags have no additional settings and can be applied in plugins, "
+"themes, widgets and within other short codes."
+msgstr "لا تحتوي هذه العلامات على إعدادات إضافية ويمكن تطبيقها في المكونات الإضافية والموضوعات والأدوات وضمن الرموز القصيرة الأخرى."
+
+#: classes/settings/page-transliteration.php:4
+msgid ""
+"Copy the desired text into one field and press the desired key to convert "
+"the text."
+msgstr "انسخ النص المطلوب في حقل واحد واضغط على المفتاح المطلوب لتحويل النص."
+
+#: classes/settings/page-transliteration.php:8
+msgid "Convert to Latin"
+msgstr "تحويل إلى اللاتينية"
+
+#: classes/settings/page-transliteration.php:9
+msgid "Convert to Cyrillic"
+msgstr "تحويل إلى السيريلية"
+
+#: classes/shortcodes.php:59 classes/shortcodes.php:89
+#: classes/shortcodes.php:121 classes/shortcodes.php:143
+#, php-format
+msgid ""
+"The %1$s shortcode has been deprecated as of version %2$s. Please update "
+"your content and use the new %3$s shortcode."
+msgstr "تم إهمال الرمز القصير %1$s اعتبارًا من الإصدار %2$s. يرجى تحديث المحتوى الخاص بك واستخدام الرمز القصير الجديد %3$s."
+
+#: classes/shortcodes.php:169
+msgid ""
+"Transliteration shortcode does not have adequate parameters and translation "
+"is not possible. Please check the documentation."
+msgstr "لا يحتوي الرمز القصير للترجمة الصوتية على معلمات كافية والترجمة غير ممكنة. يرجى التحقق من الوثائق."
+
+#: classes/tools.php:27
+msgid ""
+"An error occurred while converting. Please refresh the page and try again."
+msgstr "حدث خطأ أثناء التحويل. يرجى تحديث الصفحة والمحاولة مرة أخرى."
+
+#: classes/tools.php:34
+msgid "The field is empty."
+msgstr "الحقل فارغ."
+
+#: classes/tools.php:67
+msgid ""
+"There was a communication problem. Please refresh the page and try again. If "
+"this does not solve the problem, contact the author of the plugin."
+msgstr "حدثت مشكلة في الاتصال. يرجى تحديث الصفحة والمحاولة مرة أخرى. إذا لم يحل هذا المشكلة، فاتصل بمؤلف البرنامج الإضافي."
+
+#: classes/utilities.php:248
+msgid "Phantom Mode (ultra fast DOM-based transliteration)"
+msgstr "الوضع الوهمي (تحويل صوتي يعتمد على تقنية DOM فائق السرعة)"
+
+#: classes/utilities.php:249
+msgid "Light mode (basic parts of the site)"
+msgstr "وضع الإضاءة (الأجزاء الأساسية للموقع)"
+
+#: classes/utilities.php:250
+msgid "Standard mode (content, themes, plugins, translations, menu)"
+msgstr "الوضع القياسي (المحتوى، السمات، المكونات الإضافية، الترجمات، القائمة)"
+
+#: classes/utilities.php:251
+msgid ""
+"Advanced mode (content, widgets, themes, plugins, translations, menu, "
+"permalinks, media)"
+msgstr "الوضع المتقدم (المحتوى، الأدوات، السمات، المكونات الإضافية، الترجمات، القائمة، الروابط الدائمة، الوسائط)"
+
+#: classes/utilities.php:252
+msgid "Forced transliteration (everything)"
+msgstr "الترجمة الصوتية القسرية (كل شيء)"
+
+#: classes/utilities.php:253
+msgid ""
+"Only WooCommerce (It bypasses all other transliterations and focuses only on "
+"WooCommerce)"
+msgstr "فقط WooCommerce (يتجاوز جميع الترجمات الصوتية الأخرى ويركز فقط على WooCommerce)"
+
+#: classes/utilities.php:254
+msgid "Dev Mode (Only for developers and testers)"
+msgstr "وضع التطوير (فقط للمطورين والمختبرين)"
+
+#: classes/utilities.php:1267
+msgid " degrees "
+msgstr " درجة "
+
+#: classes/utilities.php:1268
+msgid " divided by "
+msgstr " مقسمة على "
+
+#: classes/utilities.php:1269
+msgid " times "
+msgstr " مرات "
+
+#: classes/utilities.php:1270
+msgid " plus-minus "
+msgstr " زائد ناقص "
+
+#: classes/utilities.php:1271
+msgid " square root "
+msgstr " الجذر التربيعي "
+
+#: classes/utilities.php:1272
+msgid " infinity "
+msgstr " لانهاية "
+
+#: classes/utilities.php:1273
+msgid " almost equal to "
+msgstr " يساوي تقريبًا "
+
+#: classes/utilities.php:1274
+msgid " not equal to "
+msgstr " لا يساوي "
+
+#: classes/utilities.php:1275
+msgid " identical to "
+msgstr " مطابق لـ "
+
+#: classes/utilities.php:1276
+msgid " less than or equal to "
+msgstr " أقل من أو يساوي "
+
+#: classes/utilities.php:1277
+msgid " greater than or equal to "
+msgstr " أكبر من أو يساوي "
+
+#: classes/utilities.php:1278
+msgid " left "
+msgstr " يسار "
+
+#: classes/utilities.php:1279
+msgid " right "
+msgstr " صحيح "
+
+#: classes/utilities.php:1280
+msgid " up "
+msgstr " لأعلى "
+
+#: classes/utilities.php:1281
+msgid " down "
+msgstr " للأسفل "
+
+#: classes/utilities.php:1282
+msgid " left and right "
+msgstr " اليسار واليمين "
+
+#: classes/utilities.php:1283
+msgid " up and down "
+msgstr " لأعلى ولأسفل "
+
+#: classes/utilities.php:1284
+msgid " care of "
+msgstr " رعاية "
+
+#: classes/utilities.php:1285
+msgid " estimated "
+msgstr " تقديري "
+
+#: classes/utilities.php:1286
+msgid " ohm "
+msgstr " أوم "
+
+#: classes/utilities.php:1287
+msgid " female "
+msgstr " أنثى "
+
+#: classes/utilities.php:1288
+msgid " male "
+msgstr " ذكر "
+
+#: classes/utilities.php:1289
+msgid " Copyright "
+msgstr " حقوق الطبع والنشر "
+
+#: classes/utilities.php:1290
+msgid " Registered "
+msgstr " مسجل "
+
+#: classes/utilities.php:1291
+msgid " Trademark "
+msgstr " علامة تجارية "
+
+#: classes/utilities.php:1620
+msgid "Option name"
+msgstr "اسم الخيار"
+
+#: classes/utilities.php:1665
+msgid "Automatic"
+msgstr "تلقائي"
+
+#: classes/wp-cli.php:60
+msgid ""
+"Please wait! Do not close the terminal or terminate the script until this "
+"operation is completed!"
+msgstr "يرجى الانتظار! لا تغلق الجهاز أو تنهي البرنامج النصي حتى تكتمل هذه العملية!"
+
+#: classes/wp-cli.php:62
+msgid "Progress:"
+msgstr "التقدم:"
+
+#: classes/wp-cli.php:111
+#, php-format
+msgid "Updated page ID %1$d, (%2$s) at URL: %3$s"
+msgstr "تم تحديث معرف الصفحة %1$d، (%2$s) في URL: %3$s"
+
+#: classes/wp-cli.php:128
+msgid "No changes to the permalink have been made."
+msgstr "لم يتم إجراء أي تغييرات على الرابط الثابت."
+
+#: functions.php:485
+#, php-format
+msgid ""
+"Choose one of the display types: \"%1$s\", \"%2$s\", \"%3$s\", \"%4$s\", "
+"\"%5$s\" or \"%6$s\""
+msgstr "اختر أحد أنواع العرض: \"%1$s\"، \"%2$s\"، \"%3$s\"، \"%4$s\"، \"%5$s\" أو \"%6$s\""
+
+#: serbian-transliteration.php:172
+msgid "You do not have sufficient permissions to access this page."
+msgstr "ليس لديك الأذونات الكافية للوصول إلى هذه الصفحة."
+
+#: serbian-transliteration.php:195
+msgid "Security check failed. Please try again."
+msgstr "فشل فحص الأمان. يرجى المحاولة مرة أخرى."
+
+#: serbian-transliteration.php:224
+msgid "Transliterator - Network Settings"
+msgstr "Transliterator - إعدادات الشبكة"
+
+#: serbian-transliteration.php:231
+msgid "Select sites where the plugin should run when it is network-activated."
+msgstr "حدد المواقع التي يجب تشغيل المكون الإضافي فيها عند تنشيطه على الشبكة."
+
+#: serbian-transliteration.php:238
+msgid "Domain"
+msgstr "النطاق"
+
+#: serbian-transliteration.php:239
+msgid "Path"
+msgstr "المسار"
+
+#: serbian-transliteration.php:254
+#, php-format
+msgid "Site #%d"
+msgstr "رقم الموقع%d"
+
+#: serbian-transliteration.php:261
+#, php-format
+msgid "Enable Transliterator on site ID %d"
+msgstr "تمكين Transliterator على معرف الموقع %d"
+
+#: serbian-transliteration.php:280
+msgid "No sites found."
+msgstr "لم يتم العثور على مواقع."
+
+#: serbian-transliteration.php:289
+msgid "Save changes"
+msgstr "حفظ التغييرات"
+
+#. Plugin Name of the plugin/theme
+msgid "Transliterator – Multilingual and Multi-script Text Conversion"
+msgstr "Transliterator – تحويل نص متعدد اللغات ومتعدد النصوص"
+
+#. Description of the plugin/theme
+msgid ""
+"Universal WordPress transliteration for multilingual and non-Latin URLs, "
+"permalinks, media, search and full site content into SEO-friendly readable "
+"text."
+msgstr "الترجمة الصوتية العالمية WordPress لعناوين URL متعددة اللغات وغير اللاتينية، والروابط الدائمة، والوسائط، والبحث، ومحتوى الموقع الكامل إلى نص قابل للقراءة سهل الاستخدام SEO."
+
+#: classes/settings-sidebars.php:58
+msgid "Developers"
+msgstr "المطورين"
+
+#: classes/settings/page-debug.php:30
+msgid "Current rstr_script cookie"
+msgstr "ملف تعريف الارتباط الحالي rstr_script."
+
+#: classes/settings/page-debug.php:34
+msgid "Resolved frontend script"
+msgstr "تم حل البرنامج النصي للواجهة الأمامية"
+
+#: classes/settings/page-debug.php:38
+msgid "Configured transliteration direction"
+msgstr "تم تكوين اتجاه الترجمة الصوتية"
+
+#: classes/settings/page-debug.php:42
+msgid "Transliteration currently disabled"
+msgstr "الكتابة الصوتية معطلة حاليًا"
+
+#: classes/settings/page-debug.php:46
+msgid "Current request detected as editor"
+msgstr "تم اكتشاف الطلب الحالي كمحرر"
+
+#: classes/settings/page-debug.php:50
+msgid "Detected editor type"
+msgstr "تم اكتشاف نوع المحرر"
+
+#: classes/settings/page-debug.php:54
+msgid "Current REST request"
+msgstr "طلب REST الحالي"
+
+#: classes/settings/page-debug.php:58
+msgid "Current AJAX request"
+msgstr "الطلب الحالي AJAX."

@@ -1,0 +1,2027 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Transliterator\n"
+"Language: tg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-11-30 16:26+0100\n"
+"Last-Translator: Transliterator contributors\n"
+"Language-Team: tg\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: classes/settings/page-shortcodes.php:63
+msgid "Link for the active script"
+msgstr "Пайванд барои хатти фаъол"
+
+#: classes/settings/page-shortcodes.php:64
+msgid "The cyr URL is used in Cyrillic and the lat URL in Latin. If the selected URL is missing or invalid, the shortcode displays nothing."
+msgstr "Барои хатти кириллӣ URL аз cyr ва барои хатти лотинӣ URL аз lat истифода мешавад. Агар URL-и интихобшуда набошад ё нодуруст бошад, рамзи кӯтоҳ чизе нишон намедиҳад."
+
+#: classes/settings/page-shortcodes.php:65
+msgid "Use relative paths or absolute HTTP(S) URLs for pages and files such as PDF, DOCX, XLSX and ZIP. Query strings and fragments are supported."
+msgstr "Барои саҳифаҳо ва файлҳо, аз ҷумла PDF, DOCX, XLSX ва ZIP, роҳҳои нисбӣ ё URL-ҳои мутлақи HTTP(S)-ро истифода баред. Сатрҳои дархост ва фрагментҳои URL дастгирӣ мешаванд."
+
+#: classes/settings/page-shortcodes.php:66
+msgid "Without text, the shortcode displays the selected URL as plain text. Site content filters may transliterate this text."
+msgstr "Бе text рамзи кӯтоҳ URL-и интихобшударо ҳамчун матни одӣ нишон медиҳад. Полоякҳои муҳтавои сомона метавонанд ин матнро баргардони ҳарфӣ кунанд."
+
+#: classes/settings/page-shortcodes.php:68
+msgid "For a clickable link, set text to the link label. Paste the complete shortcode into a Shortcode block in the block editor or into the Classic Editor content."
+msgstr "Барои сохтани пайванди пахшшаванда матни пайвандро дар text ворид кунед. Рамзи кӯтоҳро пурра дар блоки «Рамзи кӯтоҳ» дар муҳаррири блокҳо ё дар муҳтавои муҳаррири классикӣ гузоред."
+
+#: classes/settings/page-shortcodes.php:69
+msgid "Download files"
+msgstr "Боргирии файлҳо"
+
+#: classes/settings/page-shortcodes.php:70
+msgid "Link URL fields in editors such as Gutenberg can save the shortcode as an encoded URL. Use the clickable form in shortcode-enabled content."
+msgstr "Майдонҳои URL-и пайванд дар муҳаррирҳое ба монанди Gutenberg метавонанд рамзи кӯтоҳро ҳамчун URL-и рамзгузоришуда сабт кунанд. Шакли пайванди пахшшавандаро дар муҳтавое истифода баред, ки рамзҳои кӯтоҳро дастгирӣ мекунад."
+
+#: classes/blocks.php:19
+msgctxt "Block Editor: Script selector"
+msgid "Latin"
+msgstr "Хатти лотинӣ"
+
+#: classes/blocks.php:22
+msgctxt "Block Editor: Script selector"
+msgid "Cyrillic"
+msgstr "Хатти кириллӣ"
+
+#: classes/blocks.php:45
+msgctxt "Block Editor: Script selector"
+msgid "Script Selector"
+msgstr "Интихоби хат"
+
+#: classes/menus.php:34 classes/settings.php:52 classes/settings.php:98
+#: classes/settings.php:362 classes/settings.php:438 classes/settings.php:476
+#: classes/settings.php:514 classes/settings.php:561 classes/settings.php:592
+#: classes/settings.php:630 classes/settings.php:660
+msgid "Transliteration"
+msgstr "Баргардони ҳарфӣ"
+
+#: classes/menus.php:49 classes/menus.php:51 classes/settings-fields.php:506
+#: classes/settings-fields.php:582 classes/settings.php:128
+#: classes/settings.php:203 classes/settings/page-functions.php:164
+#: classes/shortcodes.php:38 classes/utilities.php:1292
+#: classes/utilities.php:1677 functions.php:445
+msgid "Latin"
+msgstr "Хатти лотинӣ"
+
+#: classes/menus.php:50 classes/menus.php:51 classes/settings-fields.php:505
+#: classes/settings-fields.php:583 classes/settings.php:129
+#: classes/settings.php:204 classes/settings/page-functions.php:159
+#: classes/shortcodes.php:37 classes/utilities.php:1293
+#: classes/utilities.php:1681 functions.php:441
+msgid "Cyrillic"
+msgstr "Хатти кириллӣ"
+
+#: classes/menus.php:87
+msgid "Help"
+msgstr "Кӯмак"
+
+#: classes/settings-fields.php:92
+msgid "Transliteration Mode"
+msgstr "Реҷаи баргардони ҳарфӣ"
+
+#: classes/settings-fields.php:100
+msgid "First visit mode"
+msgstr "Реҷаи боздиди аввал"
+
+#: classes/settings-fields.php:108
+msgid "Language scheme"
+msgstr "Нақшаи забон"
+
+#: classes/settings-fields.php:116
+msgid "Plugin Mode"
+msgstr "Реҷаи афзун"
+
+#: classes/settings-fields.php:142
+msgid "Transliteration Filters"
+msgstr "Полоякҳои баргардони ҳарфӣ"
+
+#: classes/settings-fields.php:171
+msgid "Special Settings"
+msgstr "Танзимоти махсус"
+
+#: classes/settings-fields.php:178
+msgid "Enable cache support"
+msgstr "Фаъол кардани дастгирии кеш"
+
+#: classes/settings-fields.php:231
+msgid "WP Admin"
+msgstr "WP Admin"
+
+#: classes/settings-fields.php:320
+msgid "Search Mode"
+msgstr "Реҷаи ҷустуҷӯ"
+
+#: classes/settings-fields.php:333
+msgid "SEO Settings"
+msgstr "Танзимоти SEO"
+
+#: classes/settings-fields.php:361 classes/utilities.php:1598
+msgid "Exclusion"
+msgstr "Истисно"
+
+#: classes/settings-fields.php:543
+msgid "Transliteration disabled"
+msgstr "Баргардони ҳарфӣ ғайрифаъол аст"
+
+#: classes/settings-fields.php:544 classes/settings.php:736
+#: classes/settings/page-shortcodes.php:11 classes/settings/page-tags.php:11
+#: classes/utilities.php:1669
+msgid "Cyrillic to Latin"
+msgstr "Аз хатти кириллӣ ба лотинӣ"
+
+#: classes/settings-fields.php:545 classes/settings.php:737
+#: classes/settings/page-shortcodes.php:17 classes/settings/page-tags.php:14
+#: classes/utilities.php:1673
+msgid "Latin to Cyrillic"
+msgstr "Аз хатти лотинӣ ба кириллӣ"
+
+#: classes/settings-fields.php:729 classes/settings-fields.php:749
+#: classes/settings-fields.php:769 classes/settings-fields.php:789
+#: classes/settings-fields.php:808 classes/settings-fields.php:827
+#: classes/settings-fields.php:849 classes/settings-fields.php:869
+#: classes/settings-fields.php:888 classes/settings-fields.php:910
+#: classes/settings-fields.php:932 classes/settings-fields.php:978
+#: classes/settings-fields.php:997 classes/settings-fields.php:1059
+#: classes/settings-fields.php:1098 classes/settings.php:740
+#: classes/settings.php:744 classes/settings.php:748 classes/settings.php:752
+#: classes/utilities.php:1657
+msgid "Yes"
+msgstr "Бале"
+
+#: classes/settings-fields.php:730 classes/settings-fields.php:750
+#: classes/settings-fields.php:770 classes/settings-fields.php:790
+#: classes/settings-fields.php:809 classes/settings-fields.php:828
+#: classes/settings-fields.php:850 classes/settings-fields.php:870
+#: classes/settings-fields.php:889 classes/settings-fields.php:911
+#: classes/settings-fields.php:933 classes/settings-fields.php:979
+#: classes/settings-fields.php:998 classes/settings-fields.php:1060
+#: classes/settings-fields.php:1099 classes/settings.php:741
+#: classes/settings.php:745 classes/settings.php:749 classes/settings.php:753
+#: classes/utilities.php:1661
+msgid "No"
+msgstr "Не"
+
+#: classes/settings-fields.php:970
+msgid "my-upload-file.jpg"
+msgstr "my-upload-file.jpg"
+
+#: classes/settings-fields.php:1077
+msgid "Transliterate"
+msgstr "Ба хатти дигар гардонед"
+
+#: classes/settings-sidebars.php:18 classes/settings/page-credits.php:56
+msgid "Banca Intesa a.d. Beograd"
+msgstr "Banca Intesa a.d. Beograd"
+
+#: classes/settings.php:77 classes/settings.php:758
+msgid "Settings"
+msgstr "Ҷурсозӣ"
+
+#: classes/settings.php:86 classes/settings.php:237
+msgid "Shortcodes"
+msgstr "Рамзҳои кӯтоҳ"
+
+#: classes/settings.php:87 classes/settings.php:238
+msgid "PHP Functions"
+msgstr "Функсияҳои PHP"
+
+#: classes/settings.php:97
+msgid "Transliteration Settings"
+msgstr "Танзимоти баргардони ҳарфӣ"
+
+#: classes/settings.php:130 classes/settings.php:205
+msgid "To Latin"
+msgstr "Ба хатти лотинӣ"
+
+#: classes/settings.php:131 classes/settings.php:206
+msgid "To Cyrillic"
+msgstr "Ба хатти кириллӣ"
+
+#: classes/settings.php:239
+msgid "Tags"
+msgstr "Аломатҳо"
+
+#: classes/settings.php:245
+msgid "Transliteration Tool"
+msgstr "Абзори баргардони ҳарфӣ"
+
+#: classes/settings.php:246
+msgid "Permalink Tool"
+msgstr "Абзори пайвандҳои доимӣ"
+
+#: classes/settings.php:271 classes/settings.php:759
+msgid "Documentation"
+msgstr "Ҳуҷҷатгузорӣ"
+
+#: classes/settings.php:275 classes/settings.php:760
+msgid "Tools"
+msgstr "Абзорҳо"
+
+#: classes/settings.php:279 classes/settings.php:761
+msgid "Debug"
+msgstr "Ислоҳи хатоҳо"
+
+#: classes/settings.php:300 classes/settings/page-credits.php:52
+msgid "Support"
+msgstr "Дастгирӣ"
+
+#: classes/settings.php:383 classes/settings.php:392
+msgid "Save Changes"
+msgstr "Захира кардани тағйирот"
+
+#: classes/settings.php:763
+msgid "Rate us"
+msgstr "Ба мо баҳо диҳед"
+
+#: classes/settings/page-debug.php:42 classes/settings/page-debug.php:46
+#: classes/settings/page-debug.php:51
+msgid "On"
+msgstr "Фаъол"
+
+#: classes/settings/page-debug.php:89
+msgid "Content-Type"
+msgstr "Content-Type"
+
+#: classes/settings/page-shortcodes.php:5 classes/settings/page-tags.php:5
+msgid "Keep exact content"
+msgstr "Нигоҳ доштани муҳтаво бетағйир"
+
+#: classes/settings/page-shortcodes.php:8 classes/settings/page-tags.php:8
+msgid "Skip active transliteration"
+msgstr "Гузаштан аз баргардони ҳарфии фаъол"
+
+#: classes/utilities.php:1685
+msgid "Disabled"
+msgstr "Ғайрифаъол"
+
+#: classes/wp-cli.php:126
+#, php-format
+msgid "%d permalink was successfully transliterated."
+msgid_plural "%d permalinks were successfully transliterated."
+msgstr[0] "%d пайванди доимӣ бомуваффақият ба хатти дигар гардонда шуд."
+msgstr[1] "%d пайванди доимӣ бомуваффақият ба хатти дигар гардонда шуд."
+
+#: serbian-transliteration.php:156 serbian-transliteration.php:157
+msgid "Transliterator"
+msgstr "Transliterator"
+
+#: serbian-transliteration.php:236
+msgid "Enable"
+msgstr "Фаъол кардан"
+
+#: serbian-transliteration.php:237
+msgid "Site"
+msgstr "сайт"
+
+msgid "https://wordpress.org/plugins/serbian-transliteration/"
+msgstr "https://wordpress.org/plugins/serbian-transliteration/"
+
+msgid "Ivijan-Stefan Stipić"
+msgstr "Ivijan-Stefan Stipić"
+
+msgid "https://profiles.wordpress.org/ivijanstefan/"
+msgstr "https://profiles.wordpress.org/ivijanstefan/"
+
+#: classes/settings-sidebars.php:40
+msgid "Support via Ko-fi"
+msgstr "Дастгирӣ тавассути Ko-fi"
+
+#: classes/settings-sidebars.php:122
+msgid "Rating"
+msgstr "Рейтинг"
+
+#: classes/settings-sidebars.php:128
+msgid "Active installs"
+msgstr "Насбҳои фаъол"
+
+#: classes/settings-sidebars.php:136
+msgid "View plugin"
+msgstr "Дидани афзун"
+
+#: classes/settings-fields.php:448
+msgid "More useful plugins"
+msgstr "Афзунҳои дигари муфид"
+
+#: classes/site-health.php:199
+msgid "INFINITUM FORM"
+msgstr "INFINITUM FORM"
+
+#: classes/blocks.php:43
+msgctxt "Block Editor: Script selector"
+msgid "Choose your display type:"
+msgstr "Навъи намоиши худро интихоб кунед:"
+
+#: classes/blocks.php:47
+msgctxt "Block Editor: Script selector"
+msgid "Inline"
+msgstr "Дар як сатр"
+
+#: classes/blocks.php:48
+msgctxt "Block Editor: Script selector"
+msgid "Select"
+msgstr "Интихоб кунед"
+
+#: classes/blocks.php:49
+msgctxt "Block Editor: Script selector"
+msgid "List"
+msgstr "Рӯйхат"
+
+#: classes/blocks.php:50
+msgctxt "Block Editor: Script selector"
+msgid "List items"
+msgstr "Рӯйхати ҷузъҳо"
+
+#: classes/blocks.php:53
+msgctxt "Block Editor: Script selector"
+msgid "Separator:"
+msgstr "Ҷудокунанда:"
+
+#: classes/blocks.php:54
+msgctxt "Block Editor: Script selector"
+msgid "Cyrillic caption:"
+msgstr "Сарлавҳаи сириллик:"
+
+#: classes/blocks.php:55
+msgctxt "Block Editor: Script selector"
+msgid "Latin Caption:"
+msgstr "Сарлавҳаи лотинӣ:"
+
+#: classes/debug.php:341
+msgid "undefined"
+msgstr "номуайян"
+
+#: classes/filters.php:129
+msgid "Freelance Jobs - Find or post freelance jobs"
+msgstr "Ҷойҳои озод - Ҷойҳои озодро пайдо кунед ё нашр кунед"
+
+#: classes/filters.php:134
+msgid "Contra Team - A complete hosting solution in one place"
+msgstr "Contra Team - Як ҳалли мукаммали хостинг дар як ҷо"
+
+#: classes/menus.php:90
+msgid ""
+"To insert language script selector just add a relative link after the link's "
+"keyword, example :"
+msgstr "Барои ворид кардани селектори системаи хаттӣ танҳо пас аз калимаи калидии истинод истиноди нисбӣ илова кунед, мисол:"
+
+#: classes/menus.php:91
+msgid "You can also use"
+msgstr "Шумо инчунин метавонед истифода баред"
+
+#: classes/menus.php:91
+msgid "for change to Latin or use"
+msgstr "барои тағир додан ба лотинӣ ё истифода"
+
+#: classes/menus.php:91
+msgid "for change to Cyrillic"
+msgstr "барои тағир додан ба сириллик"
+
+#: classes/menus.php:97
+msgid "Add to Menu"
+msgstr "Илова ба меню"
+
+#: classes/menus.php:118
+#, php-format
+msgid ""
+"The name of this navigation is written by always putting the Latin name "
+"first, then the Cyrillic one second, separated by the sign %s"
+msgstr "Номи ин паймоиш бо гузоштани номи лотинӣ ҳамеша аввал номи лотинӣ ва сипас кириллӣ як сония бо аломати %s ҷудо карда мешавад."
+
+#: classes/menus.php:119
+msgid "Example: Latinica | Ћирилица"
+msgstr "Мисол: Латиника | Ћирилица"
+
+#: classes/menus.php:120
+msgid "Note that the white space around them will be cleared."
+msgstr "Дар хотир доред, ки фазои сафед дар атрофи онҳо тоза карда мешавад."
+
+#: classes/notifications.php:158
+#, php-format
+msgid ""
+"You have been using <b> %1$s </b> plugin for a while. We hope you liked it!"
+msgstr "Шумо муддате аз плагини <b> %1$s </b>-ро истифода мебаред. Умедворем, ки ба шумо писанд омад!"
+
+#: classes/notifications.php:158
+msgid ""
+"Please give us a quick rating, it works as a boost for us to keep working on "
+"the plugin!"
+msgstr "Лутфан ба мо зуд баҳо диҳед, он ҳамчун такя барои идомаи кор дар плагин кор мекунад!"
+
+#: classes/notifications.php:158
+msgid "Rate Now!"
+msgstr "Ҳоло баҳо диҳед!"
+
+#: classes/notifications.php:158
+msgid "I've already done that!"
+msgstr "Ман инро аллакай кардаам!"
+
+#: classes/notifications.php:177
+#, php-format
+msgid ""
+"Hey there! It's been a while since you've been using the <b> %1$s </b> plugin"
+msgstr "Салом! Муддате аст, ки шумо плагини <b> %1$s </b>-ро истифода мебаред"
+
+#: classes/notifications.php:182
+#, php-format
+msgid ""
+"I'm glad to hear you're enjoying the plugin. I've put a lot of time and "
+"effort into ensuring that your website runs smoothly. If you're feeling "
+"generous, how about %s for my hard work? 😊"
+msgstr "Ман шодам, ки шумо аз плагин лаззат мебаред. Ман вақт ва кӯшиши зиёд сарф кардам, то вебсайти шумо бемалол кор кунад. Агар шумо саховатманд бошед, дар бораи %s барои меҳнати ман чӣ гуфтан мумкин аст? 😊"
+
+#: classes/notifications.php:183
+msgid "treating me to a coffee"
+msgstr "маро бо қаҳва табобат мекунад"
+
+#: classes/notifications.php:186 classes/notifications.php:213
+#, php-format
+msgid "Or simply %s forever."
+msgstr "Ё танҳо %s то абад."
+
+#: classes/notifications.php:187 classes/notifications.php:214
+msgid "hide this message"
+msgstr "ин паёмро пинҳон кунед"
+
+#: classes/notifications.php:200
+#, php-format
+msgid ""
+"Hey there! It's been a while since you've been using the <b>%1$s</b> plugin"
+msgstr "Салом! Муддате аст, ки шумо плагини <b>%1$s</b>-ро истифода мебаред"
+
+#: classes/notifications.php:204
+msgid ""
+"I'm really happy to see this plugin being useful for your website. If you "
+"ever feel like giving back, here's one way to do it."
+msgstr "Ман воқеан шодам, ки ин плагин барои вебсайти шумо муфид аст. Агар шумо ягон вақт эҳсос кунед, ки баргардонед, ин аст як роҳи ин кор."
+
+#: classes/notifications.php:206
+msgid "Bank account (Banca Intesa a.d. Beograd):"
+msgstr "Ҳисоби бонкӣ (Banca Intesa a.d. Beograd):"
+
+#: classes/notifications.php:210
+msgid "Every little bit helps, and I truly appreciate it! ❤️"
+msgstr "Ҳар як каме кӯмак мекунад ва ман дар ҳақиқат онро қадр мекунам! ❤️"
+
+#: classes/notifications.php:228
+#, php-format
+msgid "Find Work or %1$s in Serbia, Bosnia, Croatia, and Beyond!"
+msgstr "Кор ё %1$s дар Сербия, Босния, Хорватия ва берун аз он!"
+
+#: classes/notifications.php:228
+#, php-format
+msgid ""
+"Visit %2$s to connect with skilled professionals across the region. Whether "
+"you need a project completed or are looking for work, our platform is your "
+"gateway to successful collaboration."
+msgstr "Ба %2$s муроҷиат кунед, то бо мутахассисони бомаҳорат дар саросари минтақа пайваст шавед. Новобаста аз он ки ба шумо лоиҳаи анҷомшуда лозим аст ё дар ҷустуҷӯи кор ҳастед, платформаи мо дарвозаи шумо барои ҳамкории муваффақ аст."
+
+#: classes/notifications.php:229
+msgid "Hire Top Freelancers"
+msgstr "Беҳтарин озодиҳоро киро кунед"
+
+#: classes/notifications.php:230
+msgid "Freelance Jobs"
+msgstr "Ҷойҳои озод"
+
+#: classes/notifications.php:231
+msgid "Join us today!"
+msgstr "Имрӯз ба мо ҳамроҳ шавед!"
+
+#: classes/requirements.php:47
+msgid ""
+"This plugin uses cookies and should be listed in your Privacy Policy page to "
+"prevent privacy issues."
+msgstr "Ин плагин кукиҳоро истифода мебарад ва барои пешгирии мушкилоти махфият бояд дар саҳифаи Сиёсати махфияти шумо номбар карда шавад."
+
+#: classes/requirements.php:51
+msgid "Suggested text:"
+msgstr "Матни пешниҳодшуда:"
+
+#: classes/requirements.php:54
+#, php-format
+msgid "This website uses the %1$s plugin to transliterate content."
+msgstr "Ин вебсайт плагини %1$s-ро барои тарҷумаи мундариҷа истифода мебарад."
+
+#: classes/requirements.php:59
+msgid ""
+"This is a simple and easy add-on with which this website translates content "
+"from Cyrillic to Latin and vice versa. This transliteration plugin also "
+"supports special shortcodes and functions that use cookies to specify the "
+"language script."
+msgstr "Ин як изофаи оддӣ ва осон аст, ки бо он ин вебсайт мундариҷаро аз сириллик ба лотинӣ ва баръакс тарҷума мекунад. Ин плагини транслитератсия инчунин рамзҳои кӯтоҳ ва функсияҳои махсусро дастгирӣ мекунад, ки кукиҳоро барои муайян кардани системаи навиштан истифода мебаранд."
+
+#: classes/requirements.php:62
+#, php-format
+msgid ""
+"These cookies do not affect your privacy because they are not intended for "
+"tracking and analytics. These cookies can have only two values: \"%1$s\" or "
+"\"%2$s\"."
+msgstr "Ин кукиҳо ба махфияти шумо таъсир намерасонанд, зеро онҳо барои пайгирӣ ва таҳлил пешбинӣ нашудаанд. Ин кукиҳо метавонанд танҳо ду арзиш дошта бошанд: \"%1$s\" ё \"%2$s\"."
+
+#: classes/requirements.php:97
+#, php-format
+msgid "Important upgrade notice for the version %s:"
+msgstr "Огоҳии муҳими навсозӣ барои версияи %s:"
+
+#: classes/requirements.php:112
+msgid ""
+"NOTE: Before doing the update, it would be a good idea to backup your "
+"WordPress installations and settings."
+msgstr "ЭЗОҲ: Пеш аз анҷом додани навсозӣ, хуб мебуд, ки насбҳо ва танзимоти худро WordPress нусхабардорӣ кунед."
+
+#: classes/requirements.php:151
+#, php-format
+msgid ""
+"The %1$s cannot run on PHP versions older than PHP %2$s. Please contact your "
+"host and ask them to upgrade."
+msgstr "%1$s наметавонад дар версияҳои PHP калонтар аз PHP %2$s кор кунад. Лутфан мизбонатон дар тамос шавед ва аз онҳо хоҳиш кунед, ки навсозӣ кунанд."
+
+#: classes/requirements.php:160
+msgid "Transliteration plugin requires attention:"
+msgstr "Васлкунаки транслитератсия таваҷҷӯҳро талаб мекунад:"
+
+#: classes/requirements.php:162
+#, php-format
+msgid ""
+"Your plugin works under Only WooCoomerce mode and you need to %s because "
+"WooCommerce is no longer active."
+msgstr "Васлкунаки шумо дар ҳолати Танҳо WooCoomerce кор мекунад ва шумо бояд %s кунед, зеро WooCommerce дигар фаъол нест."
+
+#: classes/requirements.php:163
+msgid "update your settings"
+msgstr "танзимоти худро навсозӣ кунед"
+
+#: classes/requirements.php:174
+msgid ""
+"Transliteration plugin requires a Multibyte String PHP extension (mbstring)."
+msgstr "Васлкунаки транслитератсия васеъшавии сатри бисёрбайтро PHP (mbstring) талаб мекунад."
+
+#: classes/requirements.php:176
+#, php-format
+msgid "Without %s you will not be able to use this plugin."
+msgstr "Бе %s шумо ин плагинро истифода бурда наметавонед."
+
+#: classes/requirements.php:177
+msgid "Multibyte String Installation"
+msgstr "Насби сатри бисёрбайтӣ"
+
+#: classes/requirements.php:177
+msgid "this PHP extension"
+msgstr "ин васеъшавии PHP"
+
+#: classes/requirements.php:200
+#, php-format
+msgid ""
+"The %1$s cannot run on WordPress versions older than %2$s. Please update "
+"your WordPress installation."
+msgstr "%1$s наметавонад дар версияҳои WordPress калонтар аз %2$s кор кунад. Лутфан насби WordPress-и худро навсозӣ кунед."
+
+#: classes/settings-fields.php:77
+msgid "Global Settings"
+msgstr "Танзимоти глобалӣ"
+
+#: classes/settings-fields.php:84
+msgid "My site is"
+msgstr "Сайти ман аст"
+
+#: classes/settings-fields.php:124
+msgid "Force transliteration permalinks to latin"
+msgstr "Маҷбур кардани транслитератсияи доимӣ ба лотинӣ"
+
+#: classes/settings-fields.php:135
+msgid "Filters"
+msgstr "Филтрҳо"
+
+#: classes/settings-fields.php:150
+msgid ""
+"Exclude Latin words that you do not want to be transliterated to the "
+"Cyrillic."
+msgstr "Калимаҳои лотиниро истисно кунед, ки шумо намехоҳед ба сириллик интиқол дода шаванд."
+
+#: classes/settings-fields.php:158
+msgid ""
+"Exclude Cyrillic words that you do not want to be transliterated to the "
+"Latin."
+msgstr "Калимаҳои сирилликро истисно кунед, ки шумо намехоҳед ба лотин транслитератсия карда шаванд."
+
+#: classes/settings-fields.php:186
+msgid "Force widget transliteration"
+msgstr "Маҷбур кардани транслитератсияи виджет"
+
+#: classes/settings-fields.php:194
+msgid "Force e-mail transliteration"
+msgstr "Маҷбур кардани транслитератсияи почтаи электронӣ"
+
+#: classes/settings-fields.php:202
+msgid "Force transliteration for WordPress REST API"
+msgstr "Транслитератсияи маҷбурӣ барои WordPress REST API"
+
+#: classes/settings-fields.php:210
+msgid "Force transliteration for AJAX calls"
+msgstr "Транслитератсияро барои зангҳои AJAX маҷбур кунед"
+
+#: classes/settings-fields.php:210 classes/settings-fields.php:218
+msgid "EXPERIMENTAL"
+msgstr "таҷрибавӣ"
+
+#: classes/settings-fields.php:218
+msgid "JavaScript Dynamic Transliteration"
+msgstr "JavaScript Транслитератсияи динамикӣ"
+
+#: classes/settings-fields.php:238
+msgid "WP-Admin transliteration"
+msgstr "WP-Admin транслитератсия"
+
+#: classes/settings-fields.php:246
+msgid "Allow Cyrillic Usernames"
+msgstr "Ба номи корбарони сириллик иҷозат диҳед"
+
+#: classes/settings-fields.php:254
+msgid "Allow Admin Tools"
+msgstr "Ба абзорҳои маъмур иҷозат диҳед"
+
+#: classes/settings-fields.php:267
+msgid "Media Settings"
+msgstr "Танзимоти медиа"
+
+#: classes/settings-fields.php:274
+msgid "Transliterate filenames to latin"
+msgstr "Номҳои файлҳоро ба лотинӣ тарҷума кунед"
+
+#: classes/settings-fields.php:282
+msgid "Filename delimiter"
+msgstr "Маҳдудкунандаи номи файл"
+
+#: classes/settings-fields.php:295
+msgid "WordPress Search"
+msgstr "WordPress Ҷустуҷӯ"
+
+#: classes/settings-fields.php:302
+msgid "Enable search transliteration"
+msgstr "Транслитератсияи ҷустуҷӯро фаъол созед"
+
+#: classes/settings-fields.php:311
+msgid "Fix Diacritics"
+msgstr "Диакритикҳоро ислоҳ кунед"
+
+#: classes/settings-fields.php:340
+msgid "Parameter URL selector"
+msgstr "Параметр URL интихобкунанда"
+
+#: classes/settings-fields.php:348
+msgid "RSS transliteration"
+msgstr "RSS транслитератсия"
+
+#: classes/settings-fields.php:371
+#, php-format
+msgid "Language: %s"
+msgstr "Забон: %s"
+
+#: classes/settings-fields.php:394
+msgid "Misc."
+msgstr "Дигар."
+
+#: classes/settings-fields.php:401
+msgid "Enable body class"
+msgstr "Синфи баданро фаъол созед"
+
+#: classes/settings-fields.php:409
+msgid "Theme Support"
+msgstr "Дастгирии мавзӯъ"
+
+#: classes/settings-fields.php:426
+msgid "Support the Project"
+msgstr "Лоиҳаро дастгирӣ кунед"
+
+#: classes/settings-fields.php:437
+msgid "Contributors & Developers"
+msgstr "Саҳмгузорон ва таҳиягарон"
+
+#: classes/settings-fields.php:451
+msgid ""
+"This setting determines the mode of operation for the Transliteration plugin."
+msgstr "Ин танзим режими кори плагини Transliteration -ро муайян мекунад."
+
+#: classes/settings-fields.php:452
+msgid ""
+"Carefully choose the option that is best for your site and the plugin will "
+"automatically set everything you need for optimal performance."
+msgstr "Опсияеро, ки барои сайти шумо беҳтар аст, бодиққат интихоб кунед ва плагин ба таври худкор ҳама чизеро, ки ба шумо барои иҷрои беҳтарин лозим аст, муқаррар мекунад."
+
+#: classes/settings-fields.php:457
+msgid ""
+"This section contains filters for exclusions, allowing you to specify "
+"content that should be excluded from transliteration, and also includes a "
+"filter to disable certain WordPress filters related to transliteration."
+msgstr "Ин бахш дорои филтрҳо барои истисноҳо мебошад, ки ба шумо имкон медиҳад мундариҷаеро, ки бояд аз транслитератсия хориҷ карда шаванд, муайян кунед ва инчунин филтрро барои хомӯш кардани филтрҳои муайяни WordPress марбут ба транслитератсия дар бар мегирад."
+
+#: classes/settings-fields.php:462
+msgid ""
+"These are special settings that can enhance transliteration and are used "
+"only if you need them."
+msgstr "Ин танзимоти махсусе мебошанд, ки метавонанд транслитератсияро такмил диҳанд ва танҳо дар сурати лозим будани онҳо истифода мешаванд."
+
+#: classes/settings-fields.php:467
+msgid "These settings apply to the administrative part."
+msgstr "Ин танзимот ба қисми маъмурӣ татбиқ мешаванд."
+
+#: classes/settings-fields.php:472
+msgid "Upload, view and control media and files."
+msgstr "Медиа ва файлҳоро бор кунед, бубинед ва назорат кунед."
+
+#: classes/settings-fields.php:477
+msgid ""
+"Our plugin also has special SEO options that are very important for your "
+"project."
+msgstr "Васлкунаки мо инчунин дорои имконоти махсуси SEO мебошад, ки барои лоиҳаи шумо хеле муҳиманд."
+
+#: classes/settings-fields.php:482
+msgid ""
+"Within this configuration section, you have the opportunity to customize "
+"your experience by selecting the particular languages for which you wish to "
+"turn off the transliteration function. This feature is designed to give you "
+"greater control and adaptability over how the system handles "
+"transliteration, allowing you to disable it for specific languages based on "
+"your individual needs or preferences."
+msgstr "Дар ин бахши конфигуратсия, шумо имкон доред, ки бо интихоби забонҳои мушаххасе, ки мехоҳед функсияи транслитератсияро хомӯш кунед, таҷрибаи худро танзим кунед. Ин хусусият барои он тарҳрезӣ шудааст, ки ба шумо назорат ва мутобиқшавии бештареро дар бораи чӣ гуна идора кардани транслитератсия дар система фароҳам оварад ва ба шумо имкон медиҳад, ки онро барои забонҳои мушаххас дар асоси ниёзҳо ё афзалиятҳои шахсии худ ғайрифаъол кунед."
+
+#: classes/settings-fields.php:487
+msgid ""
+"Various interesting settings that can be used in the development of your "
+"project."
+msgstr "Танзимоти гуногуни ҷолиб, ки метавонанд дар таҳияи лоиҳаи шумо истифода шаванд."
+
+#: classes/settings-fields.php:495
+msgid ""
+"This setting determines the search mode within the WordPress core depending "
+"on the type of language located in the database."
+msgstr "Ин танзим ҳолати ҷустуҷӯро дар дохили WordPress вобаста ба намуди забони воқеъ дар пойгоҳи дода муайян мекунад."
+
+#: classes/settings-fields.php:496
+msgid ""
+"The search type setting is mostly experimental and you need to test each "
+"variant so you can get the best result you need."
+msgstr "Танзими навъи ҷустуҷӯ асосан таҷрибавӣ аст ва шумо бояд ҳар як вариантро санҷед, то шумо натиҷаи беҳтарини лозимаро ба даст оред."
+
+#: classes/settings-fields.php:510
+msgid "Arabic"
+msgstr "Арабӣ"
+
+#: classes/settings-fields.php:512
+msgid "Armenian"
+msgstr "Арманистон"
+
+#: classes/settings-fields.php:528
+msgid ""
+"Define whether your primary alphabet on the site is Latin or Cyrillic. If "
+"the primary alphabet is Cyrillic then choose Cyrillic. If it is Latin, then "
+"choose Latin. This option is crucial for the plugin to work properly."
+msgstr "Муайян кунед, ки оё алифбои асосии шумо дар сайт лотин аст ё кирилл. Агар алифбои ибтидоӣ кириллӣ бошад, кирилиро интихоб кунед. Агар он лотин бошад, пас лотиниро интихоб кунед. Ин хосият барои дуруст кор кардани плагин муҳим аст."
+
+#: classes/settings-fields.php:530
+msgid "Define whether your primary alphabet on the site."
+msgstr "Хатти асосии сомонаро интихоб кунед."
+
+#: classes/settings-fields.php:551
+msgid "Arabic to Latin"
+msgstr "Арабӣ ба Лотинӣ"
+
+#: classes/settings-fields.php:552
+msgid "Latin to Arabic"
+msgstr "Лотинӣ ба арабӣ"
+
+#: classes/settings-fields.php:554
+msgid "Armenian to Latin"
+msgstr "Арманистон ба Лотинӣ"
+
+#: classes/settings-fields.php:555
+msgid "Latin to Armenian"
+msgstr "Лотинӣ ба Арманистон"
+
+#: classes/settings-fields.php:573
+msgid ""
+"This option determines the global transliteration of your web site. If you "
+"do not want to transliterate the entire website and use this plugin for "
+"other purposes, disable this option. This option does not affect to the "
+"functionality of short codes and tags."
+msgstr "Ин хосият транслитератсияи глобалии вебсайти шуморо муайян мекунад. Агар шумо нахоҳед, ки тамоми вебсайтро тарҷума кунед ва ин плагинро барои мақсадҳои дигар истифода баред, ин хосиятро хомӯш кунед. Ин хосият ба кори рамзҳо ва барчаспҳои кӯтоҳ таъсир намерасонад."
+
+#: classes/settings-fields.php:593
+msgid ""
+"This option determines the type of language script that the visitors sees "
+"when they first time come to your site."
+msgstr "Ин хосият навъи системаи навиштанро муайян мекунад, ки меҳмонон ҳангоми бори аввал ба сайти шумо ворид шуданашон мебинанд."
+
+#: classes/settings-fields.php:602
+msgid "Automatical"
+msgstr "Худкор"
+
+#: classes/settings-fields.php:623
+msgid ""
+"This option defines the language script. Automatic script detection is the "
+"best way but if you are using a WordPress installation in a language that "
+"does not match the scripts supported by this plugin, then choose on which "
+"script you want the transliteration to be performed."
+msgstr "Ин хосият системаи навиштанро муайян мекунад. Муайянкунии автоматии скрипт беҳтарин роҳ аст, аммо агар шумо насби WordPress-ро бо забоне истифода баред, ки ба скриптҳои дастгирӣшавандаи ин плагин мувофиқат накунад, пас интихоб кунед, ки дар кадом скрипт транслитератсия иҷро карда шавад."
+
+#: classes/settings-fields.php:649
+msgid ""
+"This option configures the operating mode of the entire plugin and affects "
+"all aspects of the site related to transliteration. Each mode has its own "
+"set of filters, which are activated based on your specific needs. It's "
+"important to take the time to review and customize these settings according "
+"to your preferences."
+msgstr "Ин хосият ҳолати кори тамоми плагинро танзим мекунад ва ба тамоми ҷанбаҳои сайти марбут ба транслитератсия таъсир мерасонад. Ҳар як режим маҷмӯи филтрҳои худро дорад, ки дар асоси ниёзҳои мушаххаси шумо фаъол карда мешаванд. Муҳим аст, ки вақт ҷудо кунед, то ин танзимотро мувофиқи афзалиятҳои худ баррасӣ кунед ва танзим кунед."
+
+#: classes/settings-fields.php:651
+msgid ""
+"Forced transliteration can sometimes cause problems if Latin is translated "
+"into Cyrillic in pages and posts. To this combination must be approached "
+"experimentally."
+msgstr "Транслитератсияи маҷбурӣ баъзан метавонад мушкилотро ба вуҷуд орад, агар дар саҳифаҳо ва мақолаҳо забони лотинӣ ба сириллик тарҷума шавад. Ба ин комбинат бояд ба таври таҷрибавӣ наздик шавад."
+
+#: classes/settings-fields.php:663
+msgid "Exclude filters you don't need (optional)"
+msgstr "Филтрҳоеро, ки ба шумо лозим нестанд, истисно кунед (ихтиёрӣ)"
+
+#: classes/settings-fields.php:669
+msgid "Select the transliteration filters you want to exclude."
+msgstr "Филтрҳои транслитератсияеро, ки мехоҳед хориҷ кунед, интихоб кунед."
+
+#: classes/settings-fields.php:670
+msgid ""
+"The filters you select here will not be transliterated (these filters do not "
+"work on forced transliteration)."
+msgstr "Филтрҳои интихобкардаи шумо дар ин ҷо транслитератсия карда намешаванд (ин филтрҳо дар транслитератсияи маҷбурӣ кор намекунанд)."
+
+#: classes/settings-fields.php:683
+msgid "TIPS & TRICKS:"
+msgstr "Маслиҳатҳо ва ҳилаҳо:"
+
+#: classes/settings-fields.php:684
+msgid "You can find details about some of the listed filters in this article:"
+msgstr "Шумо метавонед тафсилотро дар бораи баъзе аз филтрҳои номбаршуда дар ин мақола пайдо кунед:"
+
+#: classes/settings-fields.php:692
+#, php-format
+msgid ""
+"Since you are already a WooCommerce user, you also can see the following "
+"documentation: %s"
+msgstr "Азбаски шумо аллакай корбари WooCommerce ҳастед, шумо инчунин метавонед ҳуҷҷатҳои зеринро бубинед: %s"
+
+#: classes/settings-fields.php:711 classes/settings-fields.php:721
+#, php-format
+msgid ""
+"Separate words, phrases, names and expressions with the sign %s or put it in "
+"a new row. HTML is not allowed."
+msgstr "Калимаҳо, ибораҳо, номҳо ва ибораҳоро бо аломати %s ҷудо кунед ё онро дар сатри нав ҷойгир кунед. HTML иҷозат дода намешавад."
+
+#: classes/settings-fields.php:741
+msgid ""
+"JavaScript Dynamic Transliteration ensures that all dynamically loaded "
+"content is properly transliterated in real time. It processes AJAX, builder-"
+"generated, and frontend-rendered elements while preserving HTML structure, "
+"URLs, and excluded words. <b>This option is only needed if some content is "
+"not transliterated correctly.</b>"
+msgstr "Транслитератсияи динамикӣ бо JavaScript муҳтавоеро, ки тавассути AJAX бор мешавад, дар созандаҳои саҳифа сохта мешавад ё дар қисми оммавии сомона намоиш меёбад, дар вақти воқеӣ коркард мекунад. Сохтори HTML, суроғаҳои URL ва калимаҳои истисношуда нигоҳ дошта мешаванд. <b>Ин танзимотро танҳо вақте фаъол кунед, ки қисми муҳтаво дуруст транслитератсия нашавад.</b>"
+
+#: classes/settings-fields.php:761
+msgid ""
+"If you have a problem caching your pages, our plugin solves this problem by "
+"clearing the cache when changing the language script."
+msgstr "Агар шумо мушкилоти кэшкунии саҳифаҳои худро дошта бошед, плагини мо ин мушкилотро тавассути тоза кардани кэш ҳангоми тағир додани системаи навиштан ҳал мекунад."
+
+#: classes/settings-fields.php:781
+msgid ""
+"This option forces the widget to transliterate. There may be some unusual "
+"behaviour in the rare cases."
+msgstr "Ин хосият виҷетро маҷбур мекунад, ки транслитератсия кунад. Дар ҳолатҳои нодир метавонад рафтори ғайриоддӣ бошад."
+
+#: classes/settings-fields.php:800
+msgid ""
+"Enable this feature if you want to force transliteration of email content."
+msgstr "Агар шумо хоҳед, ки транслитератсияи мундариҷаи почтаи электрониро маҷбур кунед, ин хусусиятро фаъол созед."
+
+#: classes/settings-fields.php:819
+msgid ""
+"Enable this feature if you want to force transliteration of WordPress REST "
+"API calls. The WordPress REST API is also used in many AJAX calls, "
+"WooCommerce, and page builders. It is recommended to be enabled by default."
+msgstr "Агар шумо хоҳед, ки транслитератсияи зангҳои WordPress REST API -ро маҷбур кунед, ин хусусиятро фаъол созед. WordPress REST API инчунин дар бисёр зангҳои AJAX, WooCommerce ва созандагони саҳифа истифода мешавад. Тавсия дода мешавад, ки бо нобаёнӣ фаъол карда шавад."
+
+#: classes/settings-fields.php:838
+#, php-format
+msgid ""
+"Enable this feature if you want to force transliteration of AJAX calls. If "
+"you want to avoid transliteration of specific individual AJAX calls, you "
+"must add a new POST or GET parameter to your AJAX call: %s"
+msgstr "Агар шумо хоҳед, ки транслитератсияи зангҳои AJAX -ро маҷбур кунед, ин хусусиятро фаъол созед. Агар шумо хоҳед, ки аз транслитератсияи зангҳои мушаххаси AJAX канорагирӣ кунед, шумо бояд ба занги AJAX параметри нави POST ё GET илова кунед: %s"
+
+#: classes/settings-fields.php:861
+msgid "Enable if you want the WP-Admin area to be transliterated."
+msgstr "Агар шумо хоҳед, ки майдони WP-Admin транслитератсия карда шавад, фаъол созед."
+
+#: classes/settings-fields.php:880
+msgid "Allows to create users with usernames containing Cyrillic characters."
+msgstr "Иҷозат медиҳад, ки корбаронро бо номи корбарӣ, ки дорои аломатҳои сириллик доранд, эҷод кунед."
+
+#: classes/settings-fields.php:899
+msgid ""
+"This feature enables you to easily transliterate titles and content directly "
+"within the WordPress editor. This functionality is available for various "
+"content types, including categories, pages, posts, and custom post types, "
+"ensuring a seamless experience when managing multilingual content on your "
+"site. With just a few clicks, you can switch between scripts, making your "
+"content accessible to a broader audience."
+msgstr "Ин хусусият ба шумо имкон медиҳад, ки бевосита дар дохили муҳаррири WordPress унвонҳо ва мундариҷаро ба осонӣ тарҷума кунед. Ин функсия барои намудҳои гуногуни мундариҷа, аз ҷумла категорияҳо, саҳифаҳо, паёмҳо ва намудҳои интишори фармоишӣ дастрас аст, ки таҷрибаи бефосиларо ҳангоми идоракунии мундариҷаи бисёрзабона дар сайти шумо таъмин мекунад. Бо чанд клик, шумо метавонед байни скриптҳо гузаред ва мундариҷаи худро барои аудиторияи васеътар дастрас кунед."
+
+#: classes/settings-fields.php:921
+msgid "Enable if you want to force cyrillic permalinks to latin."
+msgstr "Агар шумо хоҳед, ки истинодҳои доимии сирилликро ба лотин маҷбур кунед, фаъол созед."
+
+#: classes/settings-fields.php:943
+msgid "Enable if you want to convert cyrillic filenames to latin."
+msgstr "Агар шумо хоҳед, ки номҳои файлҳои сирилликро ба лотин табдил диҳед, фаъол созед."
+
+#: classes/settings-fields.php:954
+msgid "hyphen (default)"
+msgstr "дефис (пешфарз)"
+
+#: classes/settings-fields.php:955
+msgid "underscore"
+msgstr "зеркашида"
+
+#: classes/settings-fields.php:956
+msgid "dot"
+msgstr "нуқта"
+
+#: classes/settings-fields.php:957
+msgid "tilde"
+msgstr "тилда"
+
+#: classes/settings-fields.php:958
+msgid "vartical bar"
+msgstr "сатри вартикӣ"
+
+#: classes/settings-fields.php:959
+msgid "asterisk"
+msgstr "ситорача"
+
+#: classes/settings-fields.php:970
+msgid "Filename delimiter, example:"
+msgstr "Маҳдудкунандаи номи файл, мисол:"
+
+#: classes/settings-fields.php:989
+msgid "Approve if you want transliteration for the search field."
+msgstr "Тасдиқ кунед, агар шумо мехоҳед транслитератсия барои майдони ҷустуҷӯ дошта бошед."
+
+#: classes/settings-fields.php:1008
+msgid "Try to fix the diacritics in the search field."
+msgstr "Кӯшиш кунед, ки диакритикаро дар майдони ҷустуҷӯ ислоҳ кунед."
+
+#: classes/settings-fields.php:1016
+msgid "Automatical (recommended)"
+msgstr "Автоматӣ (тавсия дода мешавад)"
+
+#: classes/settings-fields.php:1017
+msgid "Based on the plugin mode"
+msgstr "Дар асоси ҳолати плагин"
+
+#: classes/settings-fields.php:1027
+msgid ""
+"The search has two working modes. Choose the one that works best with your "
+"search."
+msgstr "Ҷустуҷӯ ду намуди корӣ дорад. Онеро, ки бо ҷустуҷӯи шумо беҳтар кор мекунад, интихоб кунед."
+
+#: classes/settings-fields.php:1035
+msgid "(safe)"
+msgstr "(бехатар)"
+
+#: classes/settings-fields.php:1036
+msgid "(standard)"
+msgstr "(стандартӣ)"
+
+#: classes/settings-fields.php:1037 classes/settings-fields.php:1038
+#: classes/settings-fields.php:1039 classes/settings-fields.php:1040
+#: classes/settings-fields.php:1041
+msgid "(optional)"
+msgstr "(ихтиёрӣ)"
+
+#: classes/settings-fields.php:1051
+msgid ""
+"This option dictates which URL parameter will be used to change the language."
+msgstr "Ин хосият дикта мекунад, ки кадом параметр URL барои тағир додани забон истифода мешавад."
+
+#: classes/settings-fields.php:1071
+msgid "This option transliterate the RSS feed."
+msgstr "Ин хосият хўроки RSS-ро тарҷума мекунад."
+
+#: classes/settings-fields.php:1078
+msgid "Omit the transliteration"
+msgstr "Транслитератсияро тарк кунед"
+
+#: classes/settings-fields.php:1109
+msgid ""
+"This option adds CSS classes to your body HTML tag. These CSS classes vary "
+"depending on the language script."
+msgstr "Ин хосият синфҳои CSS-ро ба теги HTML бадани шумо илова мекунад. Ин синфҳои CSS вобаста ба системаи навиштан фарқ мекунанд."
+
+#: classes/settings-fields.php:1117
+msgid "Enable Theme Support"
+msgstr "Дастгирии мавзӯъро фаъол созед"
+
+#: classes/settings-fields.php:1118
+msgid "Disable Theme Support"
+msgstr "Дастгирии мавзӯъро хомӯш кунед"
+
+#: classes/settings-fields.php:1128
+msgid ""
+"If you don't require transliteration support for your theme, you can disable "
+"it for your current theme here."
+msgstr "Агар шумо барои мавзӯи худ дастгирии транслитератсияро талаб накунед, шумо метавонед онро барои мавзӯи ҷории худ дар ин ҷо хомӯш кунед."
+
+#: classes/settings-fields.php:1179
+msgid "This mode has no filters."
+msgstr "Ин режим филтр надорад."
+
+#: classes/settings-sidebars.php:10
+msgid ""
+"Transliterator is free to use and actively maintained. Ongoing updates, "
+"performance improvements, and new features require continuous time and "
+"resources."
+msgstr "Transliterator барои истифода ройгон аст ва фаъолона нигоҳдорӣ мешавад. Навсозиҳои доимӣ, такмилдиҳии фаъолият ва хусусиятҳои нав вақт ва захираҳои пайвастаро талаб мекунанд."
+
+#: classes/settings-sidebars.php:11
+msgid ""
+"If the plugin adds value to your work, you are welcome to support its "
+"further development with a voluntary contribution."
+msgstr "Агар плагин ба кори шумо арзиши илова кунад, шумо хуш омадед бо саҳми ихтиёрӣ рушди минбаъдаи онро дастгирӣ кунед."
+
+#: classes/settings-sidebars.php:26
+msgid "Thank you for your support."
+msgstr "Ташаккур барои дастгирӣ."
+
+#: classes/settings-sidebars.php:43
+#, php-format
+msgid ""
+"If you want to support our work and effort, if you have new ideas or want to "
+"improve the existing code, %s."
+msgstr "Агар шумо хоҳед, ки кор ва кӯшишҳои моро дастгирӣ кунед, агар шумо идеяҳои нав дошта бошед ё мехоҳед рамзи мавҷударо такмил диҳед, %s."
+
+#: classes/settings-sidebars.php:43
+msgid "join our team"
+msgstr "ба дастаи мо ҳамроҳ шавед"
+
+#: classes/settings.php:64 serbian-transliteration.php:188
+msgid "Settings saved."
+msgstr "Танзимот захира карда шуданд."
+
+#: classes/settings.php:132 classes/settings.php:207
+msgid "Transliterate:"
+msgstr "Тарҷума:"
+
+#: classes/settings.php:133 classes/settings.php:175 classes/settings.php:208
+msgid "Loading..."
+msgstr "Бор карда мешавад..."
+
+#: classes/settings.php:173 classes/settings/page-permalinks.php:37
+msgid ""
+"Please wait! Do not close the window or leave the page until this operation "
+"is completed!"
+msgstr "Лутфан интизор шавед! То анҷоми ин амал тирезаро напӯшед ё саҳифаро тарк накунед!"
+
+#: classes/settings.php:174
+msgid "DONE!!!"
+msgstr "Иҷро шуд!!!"
+
+#: classes/settings.php:220
+msgid "PLEASE UPDATE PLUGIN SETTINGS"
+msgstr "ИЛТИМОС ТАНЗИМОТИ ПЛАГИНРО НАВЕД"
+
+#: classes/settings.php:221
+msgid ""
+"Carefully review the transliteration plugin settings and adjust how it fits "
+"your WordPress installation. It is important that every time you change the "
+"settings, you test the parts of the site that are affected by this plugin."
+msgstr "Танзимоти плагини транслитератсияро бодиққат аз назар гузаронед ва танзим кунед, ки он ба насби WordPress-и шумо чӣ гуна мувофиқат мекунад. Муҳим аст, ки ҳар дафъае, ки шумо танзимотро тағир медиҳед, шумо қисмҳои сайтро, ки аз ин плагин осеб дидаанд, санҷед."
+
+#: classes/settings.php:267
+msgid "General Settings"
+msgstr "Танзимоти умумӣ"
+
+#: classes/settings.php:283 classes/settings.php:660 classes/settings.php:762
+#: classes/settings/page-credits.php:60
+msgid "Credits"
+msgstr "Қарзҳо"
+
+#: classes/settings.php:438
+msgid "Available shortcodes"
+msgstr "Рамзҳои кӯтоҳ дастрас"
+
+#: classes/settings.php:476
+msgid "Available PHP Functions"
+msgstr "Функсияҳои дастрас PHP"
+
+#: classes/settings.php:514
+msgid "Available Tags"
+msgstr "Тегҳои дастрас"
+
+#: classes/settings.php:561
+msgid "Converter for transliterating Cyrillic into Latin and vice versa"
+msgstr "Табдилдиҳанда барои транслитератсияи кириллӣ ба лотинӣ ва баръакс"
+
+#: classes/settings.php:592
+msgid "Permalink Transliteration Tool"
+msgstr "Абзори транслитератсияи пайвандҳои доимӣ"
+
+#: classes/settings.php:630
+msgid "Debug information"
+msgstr "Маълумот оид ба ислоҳи хатогиҳо"
+
+#: classes/settings.php:715
+msgid "WordPress Transliterator"
+msgstr "Transliterator барои WordPress"
+
+#: classes/settings.php:756
+msgid "Quick Access:"
+msgstr "Дастрасии зуд:"
+
+#: classes/settings.php:767
+msgid "Current Settings:"
+msgstr "Танзимоти ҷорӣ:"
+
+#: classes/settings.php:769
+msgid "Transliteration Mode:"
+msgstr "Ҳолати транслитератсия:"
+
+#: classes/settings.php:770
+msgid "Cache Support:"
+msgstr "Дастгирии кэш:"
+
+#: classes/settings.php:771
+msgid "Media Transliteration:"
+msgstr "Транслитератсияи медиа:"
+
+#: classes/settings.php:772
+msgid "Permalink Transliteration:"
+msgstr "Транслитератсияи доимӣ:"
+
+#: classes/settings.php:775
+msgid ""
+"Transliterator plugin options are not yet available. Please update plugin "
+"settings!"
+msgstr "Transliterator имконоти плагин ҳанӯз дастрас нестанд. Лутфан танзимоти плагинро навсозӣ кунед!"
+
+#: classes/settings/page-credits.php:53
+msgid ""
+"This plugin is 100% free. If you want to buy us one coffee, beer or in "
+"general help the development of this plugin through a monetary donation, you "
+"can do it in the following ways:"
+msgstr "Ин афзун 100% ройгон аст. Агар хоҳед моро бо қаҳва ё пиво зиёфат диҳед ё бо кумаки молӣ рушди афзунро дастгирӣ кунед, метавонед яке аз роҳҳои зеринро истифода баред:"
+
+#: classes/settings/page-credits.php:56
+msgid "From Serbia"
+msgstr "Аз Сербия"
+
+#: classes/settings/page-credits.php:61
+msgid ""
+"This is a light weight, simple and easy plugin with which you can "
+"transliterate your WordPress installation from Cyrillic to Latin and vice "
+"versa in a few clicks. This transliteration plugin also supports special "
+"shortcodes that you can use to partially transliterate parts of the content."
+msgstr "Ин як плагини сабук, содда ва осон аст, ки шумо метавонед насби WordPress-и худро аз сириллик ба лотинӣ ва баръакс бо чанд клик транслитератсия кунед. Ин плагини транслитератсия инчунин рамзҳои кӯтоҳи махсусро дастгирӣ мекунад, ки шумо метавонед барои қисман тарҷума кардани қисмҳои мундариҷа истифода баред."
+
+#: classes/settings/page-credits.php:81
+msgid "Sponsors of this plugin:"
+msgstr "Сарпарастони ин плагин:"
+
+#: classes/settings/page-credits.php:85
+#, php-format
+msgid ""
+"If you want to help develop this plugin and be one of the sponsors, please "
+"contact us at: %s"
+msgstr "Агар шумо хоҳед, ки дар таҳияи ин плагин кумак кунед ва яке аз сарпарастон бошед, лутфан бо мо дар тамос шавед: %s"
+
+#: classes/settings/page-credits.php:111
+msgid "Special thanks to the contributors in the development of this plugin:"
+msgstr "Ташаккури махсус ба саҳмгузорон дар таҳияи ин плагин:"
+
+#: classes/settings/page-credits.php:117
+msgid "Copyright"
+msgstr "Ҳуқуқи муаллифӣ"
+
+#: classes/settings/page-credits.php:121
+#, php-format
+msgid "Copyright &copy; 2020 - %1$d %2$s by %3$s. All Right Reserved."
+msgstr "Copyright &copy; 2020 - %1$d %2$s аз ҷониби %3$s. Ҳама ҳуқуқ маҳфуз аст."
+
+#: classes/settings/page-credits.php:123
+msgid "Transliterator – WordPress Transliteration"
+msgstr "Transliterator – WordPress Транслитератсия"
+
+#: classes/settings/page-credits.php:128
+msgid ""
+"This program is free software; you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation; either version 2 of the License, or (at your option) "
+"any later version."
+msgstr "Ин барнома нармафзори ройгон аст; шумо метавонед онро аз нав тақсим кунед ва/ё онро тибқи шартҳои Литсензияи умумии ҷамъиятии GNU, ки аз ҷониби Фонди нармафзори озод нашр шудааст, тағир диҳед; ё версияи 2-и Литсензия, ё (бо ихтиёри шумо) ягон версияи дертар."
+
+#: classes/settings/page-credits.php:129
+msgid ""
+"This program is distributed in the hope that it will be useful, but WITHOUT "
+"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
+"FITNESS FOR A PARTICULAR PURPOSE."
+msgstr "Ин барнома ба умеди он ки муфид бошад, паҳн карда мешавад, аммо БЕ ЯГОН КАФОЛАТ; ҳатто бе кафолати пешбинишудаи МАВЪУЛИЯТ ё МУВОФИҚАТ БА МАҚСАДИ МАХСУС."
+
+#: classes/settings/page-credits.php:130
+msgid "See the GNU General Public License for more details."
+msgstr "Барои тафсилоти бештар ба Иҷозатномаи умумии ҷамъиятии GNU нигаред."
+
+#: classes/settings/page-credits.php:131
+msgid ""
+"You should have received a copy of the GNU General Public License along with "
+"this program; if not, write to the Free Software Foundation, Inc., 51 "
+"Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA."
+msgstr "Шумо бояд нусхаи Литсензияи умумии ҷамъиятии GNU-ро дар якҷоягӣ бо ин барнома гирифта бошед; агар не, ба Фонди нармафзори Free, Inc., 51 Franklin Street, Floor Floor, Бостон, MA 02110-1301, ИМА нависед."
+
+#: classes/settings/page-debug.php:13
+msgid "Plugin ID"
+msgstr "ID плагин"
+
+#: classes/settings/page-debug.php:17
+msgid "Plugin version"
+msgstr "Версияи плагин"
+
+#: classes/settings/page-debug.php:21
+msgid "WordPress version"
+msgstr "WordPress версияи"
+
+#: classes/settings/page-debug.php:25
+msgid "Last plugin update"
+msgstr "Навсозии охирини плагин"
+
+#: classes/settings/page-debug.php:29
+msgid "PHP version"
+msgstr "PHP версияи"
+
+#: classes/settings/page-debug.php:33
+msgid "PHP version ID"
+msgstr "PHP версияи ID"
+
+#: classes/settings/page-debug.php:37
+msgid "PHP architecture"
+msgstr "PHP меъморӣ"
+
+#: classes/settings/page-debug.php:38 classes/settings/page-debug.php:106
+#, php-format
+msgid "%d bit"
+msgstr "%d каме"
+
+#: classes/settings/page-debug.php:41
+msgid "WordPress debug"
+msgstr "WordPress ислоҳ"
+
+#: classes/settings/page-debug.php:42 classes/settings/page-debug.php:46
+#: classes/settings/page-debug.php:51
+msgid "Off"
+msgstr "Хомӯш"
+
+#: classes/settings/page-debug.php:45
+msgid "WordPress multisite"
+msgstr "WordPress бисёрсоҳавӣ"
+
+#: classes/settings/page-debug.php:50
+msgid "WooCommerce active"
+msgstr "WooCommerce фаъол"
+
+#: classes/settings/page-debug.php:55
+msgid "WooCommerce version"
+msgstr "WooCommerce версияи"
+
+#: classes/settings/page-debug.php:61
+msgid "Site title"
+msgstr "Унвони сайт"
+
+#: classes/settings/page-debug.php:69
+msgid "Tagline"
+msgstr "Шиори сомона"
+
+#: classes/settings/page-debug.php:77
+msgid "WordPress address (URL)"
+msgstr "WordPress суроға (URL)"
+
+#: classes/settings/page-debug.php:81
+msgid "Admin email"
+msgstr "почтаи электронии маъмур"
+
+#: classes/settings/page-debug.php:85
+msgid "Encoding for pages and feeds"
+msgstr "Рамзгузорӣ барои саҳифаҳо ва каналҳо"
+
+#: classes/settings/page-debug.php:93
+msgid "Site Language"
+msgstr "Забони сайт"
+
+#: classes/settings/page-debug.php:97
+msgid "Server time"
+msgstr "Вақти сервер"
+
+#: classes/settings/page-debug.php:101
+msgid "WordPress directory path"
+msgstr "WordPress роҳи феҳрист"
+
+#: classes/settings/page-debug.php:105
+msgid "Operting system"
+msgstr "Системаи амалиётӣ"
+
+#: classes/settings/page-debug.php:109
+msgid "User agent"
+msgstr "Агенти корбар"
+
+#: classes/settings/page-debug.php:113
+msgid "Plugin directory path"
+msgstr "Роҳи феҳристи плагин"
+
+#: classes/settings/page-debug.php:129
+msgid "Plugin settings"
+msgstr "Танзимоти плагин"
+
+#: classes/settings/page-functions.php:4
+msgid ""
+"These are available PHP functions that you can use in your themes and "
+"plugins."
+msgstr "Инҳо функсияҳои PHP дастрас мебошанд, ки шумо метавонед дар мавзӯъҳо ва плагинҳои худ истифода баред."
+
+#: classes/settings/page-functions.php:21
+msgid "Determines whether the site is already in Cyrillic."
+msgstr "Муайян мекунад, ки оё сайт аллакай бо ҳуруфи кириллӣ аст."
+
+#: classes/settings/page-functions.php:103
+msgid ""
+"This function provides information on whether the currently active language "
+"is excluded from transliteration."
+msgstr "Ин функсия маълумотро дар бораи он, ки забони ҳозира фаъол аз транслитератсия хориҷ карда шудааст, таъмин мекунад."
+
+#: classes/settings/page-functions.php:107
+msgid "Transliteration of some text or content into the desired script."
+msgstr "Транслитератсияи баъзе матн ё мундариҷа ба скрипти дилхоҳ."
+
+#: classes/settings/page-functions.php:109
+msgid ""
+"The <b><i>$type</i></b> parameter has two values: <code>cyr_to_lat</code> "
+"(Cyrillic to Latin) and <code>lat_to_cyr</code> (Latin to Cyrillic)"
+msgstr "Параметри <b><i>$type</i></b> ду арзиш дорад: <code>cyr_to_lat</code> (кириллӣ ба лотинӣ) ва <code>lat_to_cyr</code> (лотинӣ)"
+
+#: classes/settings/page-functions.php:112
+msgid "Transliteration from Cyrillic to Latin."
+msgstr "Транслитератсия аз кириллӣ ба лотинӣ."
+
+#: classes/settings/page-functions.php:116
+msgid "Transliteration from Latin to Cyrillic."
+msgstr "Транслитератсия аз лотинӣ ба сириллик."
+
+#: classes/settings/page-functions.php:120
+msgid ""
+"Transliterates Cyrillic characters to Latin, converting them to their basic "
+"ASCII equivalents by removing diacritics."
+msgstr "Аломатҳои сирилликро ба лотинӣ тарҷума мекунад ва онҳоро ба муодили асосии онҳо ASCII тавассути нест кардани диакритика табдил медиҳад."
+
+#: classes/settings/page-functions.php:124
+msgid "Get active script."
+msgstr "Системаи фаъоли хаттӣ гиред."
+
+#: classes/settings/page-functions.php:128
+msgid "This function displays a selector for the transliteration script."
+msgstr "Ин функсия селекторро барои системаи навиштан барои транслитератсия намоиш медиҳад."
+
+#: classes/settings/page-functions.php:130
+msgid "Parameters"
+msgstr "Параметрҳо"
+
+#: classes/settings/page-functions.php:131
+msgid ""
+"This attribute contains an associative set of parameters for this function:"
+msgstr "Ин атрибут маҷмӯи ассотсиативии параметрҳоро барои ин функсия дар бар мегирад:"
+
+#: classes/settings/page-functions.php:137
+#, php-format
+msgid ""
+"(string) The type of selector that will be displayed on the site. It can be: "
+"%1$s, %2$s, %3$s, %4$s, %5$s or %6$s. Default: %1$s"
+msgstr "(string) Навъи селектор, ки дар сайт намоиш дода мешавад. Он метавонад: %1$s, %2$s, %3$s, %4$s, %5$s ё %6$s. Пешфарз: %1$s"
+
+#: classes/settings/page-functions.php:149
+#, php-format
+msgid ""
+"(bool) determines whether it will be displayed through an echo or as a "
+"string. Default: %s"
+msgstr "(bool) Муайян мекунад, ки натиҷа тавассути echo бароварда шавад ё ҳамчун сатр баргардонда шавад. Қимати пешфарз: %s"
+
+#: classes/settings/page-functions.php:154
+#: classes/settings/page-shortcodes.php:55
+#, php-format
+msgid "(string) Separator to be used when the selector type is %s. Default: %s"
+msgstr "(string) Ҷудокунанда барои истифода ҳангоми навъи селектор %s. Пешфарз: %s"
+
+#: classes/settings/page-functions.php:159
+#, php-format
+msgid "(string) Text for Cyrillic link. Default: %s"
+msgstr "(string) Матн барои истиноди сириллик. Пешфарз: %s"
+
+#: classes/settings/page-functions.php:164
+#, php-format
+msgid "(string) Text for Latin link. Default: %s"
+msgstr "(string) Матн барои истиноди лотинӣ. Пешфарз: %s"
+
+#: classes/settings/page-permalinks.php:2
+msgid ""
+"This tool enables you to convert all existing Cyrillic permalinks in your "
+"database to Latin characters."
+msgstr "Ин асбоб ба шумо имкон медиҳад, ки ҳамаи истинодҳои доимии кириллӣ дар пойгоҳи додаи худ ба ҳарфҳои лотинӣ табдил диҳед."
+
+#: classes/settings/page-permalinks.php:4
+msgid "Warning:"
+msgstr "Огоҳӣ:"
+
+#: classes/settings/page-permalinks.php:7
+msgid ""
+"This option is dangerous and can create unexpected problems. Once you run "
+"this script, all permalinks in your database will be modified and this can "
+"affect on the SEO causing a 404 error."
+msgstr "Ин хосият хатарнок аст ва метавонад мушкилоти ғайричашмдошт эҷод кунад. Вақте ки шумо ин скриптро иҷро мекунед, ҳама истинодҳои доимӣ дар пойгоҳи додаи шумо тағир дода мешаванд ва ин метавонад ба SEO таъсир расонад ва боиси хатогии 404 гардад."
+
+#: classes/settings/page-permalinks.php:10
+msgid ""
+"Before proceeding, consult with your SEO specialist, as you will likely need "
+"to resubmit your sitemap and adjust other settings to update the permalinks "
+"in search engines."
+msgstr "Пеш аз идома додан, бо мутахассиси SEO машварат кунед, зеро эҳтимол ба шумо лозим меояд, ки харитаи сайти худро дубора пешниҳод кунед ва танзимоти дигарро барои навсозии истинодҳои доимӣ дар системаҳои ҷустуҷӯӣ танзим кунед."
+
+#: classes/settings/page-permalinks.php:12
+msgid ""
+"For advanced users, this function can also be executed via WP-CLI using the "
+"command"
+msgstr "Барои корбарони пешрафта, ин функсия инчунин метавонад тавассути WP-CLI бо истифода аз фармон иҷро карда шавад"
+
+#: classes/settings/page-permalinks.php:14
+#, php-format
+msgid "Important: Make sure to %s before running this script."
+msgstr "Муҳим: Пеш аз иҷро кардани ин скрипт боварӣ ҳосил кунед, ки %s."
+
+#: classes/settings/page-permalinks.php:14
+msgid "back up your database"
+msgstr "махзани маълумотҳои худро нусхабардорӣ кунед"
+
+#: classes/settings/page-permalinks.php:26
+#, php-format
+msgid "This tool will affect on the following post types: %s"
+msgstr "Ин асбоб ба намудҳои зерини паёмҳо таъсир мерасонад: %s"
+
+#: classes/settings/page-permalinks.php:40
+msgid "Let's do magic"
+msgstr "Биёед ҷодугарӣ кунем"
+
+#: classes/settings/page-permalinks.php:43
+msgid "Are you sure you want this?"
+msgstr "Шумо мутмаин ҳастед, ки инро мехоҳед?"
+
+#: classes/settings/page-permalinks.php:47
+msgid "Disclaimer"
+msgstr "Радди масъулият"
+
+#: classes/settings/page-permalinks.php:48
+msgid ""
+"While this tool is designed to operate safely, there is always a small risk "
+"of unpredictable issues."
+msgstr "Гарчанде ки ин асбоб барои бехатар кор кардан тарҳрезӣ шудааст, ҳамеша хатари ночизи мушкилоти пешгӯинашаванда вуҷуд дорад."
+
+#: classes/settings/page-permalinks.php:49
+msgid ""
+"Note: We do not guarantee that this tool will function correctly on your "
+"server. By using it, you assume all risks and responsibilities for any "
+"potential issues."
+msgstr "Эзоҳ: Мо кафолат намедиҳем, ки ин асбоб дар сервери шумо дуруст кор мекунад. Бо истифода аз он, шумо тамоми хатарҳо ва масъулиятҳоро барои ҳама гуна мушкилоти эҳтимолӣ ба дӯш мегиред."
+
+#: classes/settings/page-permalinks.php:50
+msgid "Backup your database before using this tool."
+msgstr "Пеш аз истифодаи ин асбоб махзани маълумотҳои худро нусхабардорӣ кунед."
+
+#: classes/settings/page-shortcodes.php:4
+msgid ""
+"These are available shortcodes that you can use in your content, visual "
+"editors, themes and plugins."
+msgstr "Инҳо рамзҳои кӯтоҳи дастрас мебошанд, ки шумо метавонед дар мундариҷа, муҳаррирони визуалӣ, мавзӯъҳо ва плагинҳои худ истифода баред."
+
+#: classes/settings/page-shortcodes.php:6 classes/settings/page-tags.php:6
+#: classes/settings/page-tags.php:9
+msgid "Keep this text exactly as written"
+msgstr "Ин матнро ҳамон тавре ки навишта шудааст, нигоҳ доред"
+
+#: classes/settings/page-shortcodes.php:9
+msgid "Display this text in the original site script"
+msgstr "Ин матнро дар системаи аслии навиштани сайт намоиш диҳед"
+
+#: classes/settings/page-shortcodes.php:14
+#: classes/settings/page-shortcodes.php:21
+msgid "(optional) correct HTML code."
+msgstr "(ихтиёрӣ) рамзи дуруст HTML."
+
+#: classes/settings/page-shortcodes.php:19
+#: classes/settings/page-shortcodes.php:36
+#: classes/settings/page-shortcodes.php:52
+msgid "Optional shortcode parameters"
+msgstr "Параметрҳои ихтиёрии рамзҳои кӯтоҳ"
+
+#: classes/settings/page-shortcodes.php:22
+msgid "(optional) correct diacritics."
+msgstr "(ихтиёрӣ) диакритикаи дуруст."
+
+#: classes/settings/page-shortcodes.php:25
+msgid "Add an image depending on the language script"
+msgstr "Вобаста ба системаи навиштан тасвир илова кунед"
+
+#: classes/settings/page-shortcodes.php:26
+msgid ""
+"With this shortcode you can manipulate images and display images in Latin or "
+"Cyrillic depending on the setup."
+msgstr "Бо ин рамзи кӯтоҳ шумо метавонед вобаста ба танзимот тасвирҳоро идора кунед ва тасвирҳоро бо ҳуруфи лотинӣ ё кириллӣ намоиш диҳед."
+
+#: classes/settings/page-shortcodes.php:28
+msgid "Example"
+msgstr "Мисол"
+
+#: classes/settings/page-shortcodes.php:30
+msgid "Main shortcode parameters"
+msgstr "Параметрҳои асосии рамзҳои кӯтоҳ"
+
+#: classes/settings/page-shortcodes.php:32
+msgid "URL (src) as shown in the Latin language"
+msgstr "URL (src) тавре ки дар системаи навиштани лотинӣ нишон дода шудааст"
+
+#: classes/settings/page-shortcodes.php:33
+msgid "URL (src) as shown in the Cyrillic language"
+msgstr "URL (src) тавре ки дар системаи навиштани сириллик нишон дода шудааст"
+
+#: classes/settings/page-shortcodes.php:34
+msgid ""
+"(optional) URL (src) to the default image if Latin and Cyrillic are "
+"unavailable"
+msgstr "(ихтиёрӣ) URL (src) ба тасвири пешфарз, агар лотинӣ ва кириллӣ дастрас набошад"
+
+#: classes/settings/page-shortcodes.php:38
+msgid "(optional) title (alt) description of the image for Cyrillic"
+msgstr "(ихтиёрӣ) унвон (alt) тавсифи тасвир барои кириллӣ"
+
+#: classes/settings/page-shortcodes.php:39
+msgid "(optional) caption description of the image for Cyrillic"
+msgstr "(ихтиёрӣ) тавсифи сарлавҳаи тасвир барои сириллик"
+
+#: classes/settings/page-shortcodes.php:40
+msgid "(optional) title (alt) description of the image for Latin"
+msgstr "(ихтиёрӣ) сарлавҳа (alt) тавсифи тасвир барои лотинӣ"
+
+#: classes/settings/page-shortcodes.php:41
+msgid "(optional) caption description of the image for Latin"
+msgstr "(ихтиёрӣ) тавсифи сарлавҳаи тасвир барои лотинӣ"
+
+#: classes/settings/page-shortcodes.php:42
+msgid ""
+"(optional) title (alt) description of the image if Latin and Cyrillic are "
+"unavailable"
+msgstr "(ихтиёрӣ) сарлавҳаи (alt) тавсифи тасвир, агар лотинӣ ва кириллӣ дастрас набошад"
+
+#: classes/settings/page-shortcodes.php:43
+msgid ""
+"(optional) caption description of the imag if Latin and Cyrillic are "
+"unavailable"
+msgstr "(ихтиёрӣ) тавсифи сарлавҳаи тасвир, агар лотинӣ ва кириллӣ дастрас набошад"
+
+#: classes/settings/page-shortcodes.php:45
+msgid "Shortcode return"
+msgstr "Бозгашти рамзи кӯтоҳ"
+
+#: classes/settings/page-shortcodes.php:46
+msgid "HTML image corresponding to the parameters set in this shortcode."
+msgstr "HTML тасвири мувофиқи параметрҳои дар ин рамзи кӯтоҳ муқарраршуда."
+
+#: classes/settings/page-shortcodes.php:49
+msgid "Language script menu"
+msgstr "менюи системаи навиштан"
+
+#: classes/settings/page-shortcodes.php:50
+msgid "This shortcode displays a selector for the transliteration script."
+msgstr "Ин рамзи кӯтоҳ селекторро барои системаи навиштан барои транслитератсия нишон медиҳад."
+
+#: classes/settings/page-shortcodes.php:54
+#, php-format
+msgid ""
+"(string) The type of selector that will be displayed on the site. It can be: "
+"\"%1$s\", \"%2$s\", \"%3$s\" or \"%4$s\""
+msgstr "(string) Навъи селектор, ки дар сайт намоиш дода мешавад. Он метавонад: \"%1$s\", \"%2$s\", \"%3$s\" ё \"%4$s\""
+
+#: classes/settings/page-shortcodes.php:56
+msgid "(string) Text for Cyrillic link. Default: Cyrillic"
+msgstr "(string) Матни пайванди гузариш ба хатти кириллӣ. Қимати пешфарз: Хатти кириллӣ"
+
+#: classes/settings/page-shortcodes.php:57
+msgid "(string) Text for Latin link. Default: Latin"
+msgstr "(string) Матни пайванди гузариш ба хатти лотинӣ. Қимати пешфарз: Хатти лотинӣ"
+
+#: classes/settings/page-shortcodes.php:60
+msgid ""
+"This shortcodes work independently of the plugin settings and can be used "
+"anywhere within WordPress pages, posts, taxonomies and widgets (if they "
+"support it)."
+msgstr "Ин рамзҳои кӯтоҳ новобаста аз танзимоти афзун кор мекунанд. Онҳоро дар саҳифаҳо, навиштаҳо, таксономияҳо ва виҷетҳои WordPress, ки рамзҳои кӯтоҳро дастгирӣ мекунанд, истифода бурдан мумкин аст."
+
+#: classes/settings/page-tags.php:4
+msgid ""
+"These tags have a special purpose and work separately from short codes and "
+"can be used in fields where short codes cannot be used."
+msgstr "Ин барчаспҳо ҳадафи махсус доранд ва аз рамзҳои кӯтоҳ алоҳида кор мекунанд ва метавонанд дар соҳаҳое истифода шаванд, ки рамзҳои кӯтоҳ истифода намешаванд."
+
+#: classes/settings/page-tags.php:4
+msgid ""
+"These tags have no additional settings and can be applied in plugins, "
+"themes, widgets and within other short codes."
+msgstr "Ин барчаспҳо танзимоти иловагӣ надоранд ва онҳоро дар плагинҳо, мавзӯъҳо, виджетҳо ва дар дохили дигар рамзҳои кӯтоҳ истифода бурдан мумкин аст."
+
+#: classes/settings/page-transliteration.php:4
+msgid ""
+"Copy the desired text into one field and press the desired key to convert "
+"the text."
+msgstr "Матни дилхоҳро ба як майдон нусхабардорӣ кунед ва тугмаи дилхоҳро барои табдил додани матн пахш кунед."
+
+#: classes/settings/page-transliteration.php:8
+msgid "Convert to Latin"
+msgstr "Табдил додан ба лотин"
+
+#: classes/settings/page-transliteration.php:9
+msgid "Convert to Cyrillic"
+msgstr "Табдил додан ба сириллик"
+
+#: classes/settings/page-transliteration.php:13
+msgid "Reset"
+msgstr "Бозсозӣ"
+
+#: classes/shortcodes.php:59 classes/shortcodes.php:89
+#: classes/shortcodes.php:121 classes/shortcodes.php:143
+#, php-format
+msgid ""
+"The %1$s shortcode has been deprecated as of version %2$s. Please update "
+"your content and use the new %3$s shortcode."
+msgstr "Рамзи кӯтоҳи %1$s аз версияи %2$s бекор карда шудааст. Лутфан мундариҷаи худро навсозӣ кунед ва рамзи нави %3$s -ро истифода баред."
+
+#: classes/shortcodes.php:169
+msgid ""
+"Transliteration shortcode does not have adequate parameters and translation "
+"is not possible. Please check the documentation."
+msgstr "Рамзи кӯтоҳи транслитератсия параметрҳои мувофиқ надорад ва тарҷума имконнопазир аст. Лутфан ҳуҷҷатҳоро тафтиш кунед."
+
+#: classes/tools.php:27
+msgid ""
+"An error occurred while converting. Please refresh the page and try again."
+msgstr "Ҳангоми табдилдиҳӣ хатогӣ рух дод. Лутфан саҳифаро навсозӣ кунед ва бори дигар кӯшиш кунед."
+
+#: classes/tools.php:34
+msgid "The field is empty."
+msgstr "Майдон холӣ аст."
+
+#: classes/tools.php:67
+msgid ""
+"There was a communication problem. Please refresh the page and try again. If "
+"this does not solve the problem, contact the author of the plugin."
+msgstr "Мушкилоти иртиботӣ вуҷуд дошт. Лутфан саҳифаро навсозӣ кунед ва бори дигар кӯшиш кунед. Агар ин мушкилотро ҳал накунад, бо муаллифи плагин тамос гиред."
+
+#: classes/utilities.php:248
+msgid "Phantom Mode (ultra fast DOM-based transliteration)"
+msgstr "Ҳолати Phantom (транслитератсияи ултра зуд дар асоси DOM)"
+
+#: classes/utilities.php:249
+msgid "Light mode (basic parts of the site)"
+msgstr "Ҳолати рӯшноӣ (қисмҳои асосии сайт)"
+
+#: classes/utilities.php:250
+msgid "Standard mode (content, themes, plugins, translations, menu)"
+msgstr "Ҳолати стандартӣ (мӯҳтаво, мавзӯъҳо, плагинҳо, тарҷумаҳо, меню)"
+
+#: classes/utilities.php:251
+msgid ""
+"Advanced mode (content, widgets, themes, plugins, translations, menu, "
+"permalinks, media)"
+msgstr "Ҳолати пешрафта (мӯҳтаво, виджетҳо, мавзӯъҳо, плагинҳо, тарҷумаҳо, меню, истинодҳои доимӣ, медиа)"
+
+#: classes/utilities.php:252
+msgid "Forced transliteration (everything)"
+msgstr "Транслитератсияи маҷбурӣ (ҳама чиз)"
+
+#: classes/utilities.php:253
+msgid ""
+"Only WooCommerce (It bypasses all other transliterations and focuses only on "
+"WooCommerce)"
+msgstr "Танҳо WooCommerce (Он ҳама транслитератсияҳои дигарро аз байн мебарад ва танҳо ба WooCommerce тамаркуз мекунад)"
+
+#: classes/utilities.php:254
+msgid "Dev Mode (Only for developers and testers)"
+msgstr "Ҳолати Dev (Танҳо барои таҳиягарон ва озмоишгарон)"
+
+#: classes/utilities.php:1267
+msgid " degrees "
+msgstr " дараҷа "
+
+#: classes/utilities.php:1268
+msgid " divided by "
+msgstr " аз ҷониби тақсим карда мешавад "
+
+#: classes/utilities.php:1269
+msgid " times "
+msgstr " маротиба "
+
+#: classes/utilities.php:1270
+msgid " plus-minus "
+msgstr " плюс-минус "
+
+#: classes/utilities.php:1271
+msgid " square root "
+msgstr " решаи мураббаъ "
+
+#: classes/utilities.php:1272
+msgid " infinity "
+msgstr " беохир "
+
+#: classes/utilities.php:1273
+msgid " almost equal to "
+msgstr " қариб баробар аст "
+
+#: classes/utilities.php:1274
+msgid " not equal to "
+msgstr " баробар нест "
+
+#: classes/utilities.php:1275
+msgid " identical to "
+msgstr " якхела "
+
+#: classes/utilities.php:1276
+msgid " less than or equal to "
+msgstr " камтар ё баробар "
+
+#: classes/utilities.php:1277
+msgid " greater than or equal to "
+msgstr " бузургтар аз ё баробар "
+
+#: classes/utilities.php:1278
+msgid " left "
+msgstr " чап "
+
+#: classes/utilities.php:1279
+msgid " right "
+msgstr " рост "
+
+#: classes/utilities.php:1280
+msgid " up "
+msgstr " боло "
+
+#: classes/utilities.php:1281
+msgid " down "
+msgstr " поён "
+
+#: classes/utilities.php:1282
+msgid " left and right "
+msgstr " чап ва рост "
+
+#: classes/utilities.php:1283
+msgid " up and down "
+msgstr " боло ва поён "
+
+#: classes/utilities.php:1284
+msgid " care of "
+msgstr " нигоҳубин "
+
+#: classes/utilities.php:1285
+msgid " estimated "
+msgstr " тахмин карда шудааст "
+
+#: classes/utilities.php:1286
+msgid " ohm "
+msgstr " ом "
+
+#: classes/utilities.php:1287
+msgid " female "
+msgstr " зан "
+
+#: classes/utilities.php:1288
+msgid " male "
+msgstr " мард "
+
+#: classes/utilities.php:1289
+msgid " Copyright "
+msgstr " Ҳуқуқи муаллифӣ "
+
+#: classes/utilities.php:1290
+msgid " Registered "
+msgstr " Ба қайд гирифта шудааст "
+
+#: classes/utilities.php:1291
+msgid " Trademark "
+msgstr " Тамғаи молӣ "
+
+#: classes/utilities.php:1620
+msgid "Option name"
+msgstr "Номи интихоб"
+
+#: classes/utilities.php:1621 classes/utilities.php:1635
+msgid "Value"
+msgstr "Арзиш"
+
+#: classes/utilities.php:1634
+msgid "Key"
+msgstr "Калид"
+
+#: classes/utilities.php:1665
+msgid "Automatic"
+msgstr "Худкор"
+
+#: classes/wp-cli.php:60
+msgid ""
+"Please wait! Do not close the terminal or terminate the script until this "
+"operation is completed!"
+msgstr "Лутфан интизор шавед! То ба охир расидани ин амал терминалро напӯшед ё скриптро қатъ накунед!"
+
+#: classes/wp-cli.php:62
+msgid "Progress:"
+msgstr "Пешрафт:"
+
+#: classes/wp-cli.php:111
+#, php-format
+msgid "Updated page ID %1$d, (%2$s) at URL: %3$s"
+msgstr "ID саҳифаи навшуда %1$d, (%2$s) дар URL: %3$s"
+
+#: classes/wp-cli.php:128
+msgid "No changes to the permalink have been made."
+msgstr "Ҳеҷ гуна тағирот ба пайванди доимӣ анҷом дода нашудааст."
+
+#: functions.php:485
+#, php-format
+msgid ""
+"Choose one of the display types: \"%1$s\", \"%2$s\", \"%3$s\", \"%4$s\", "
+"\"%5$s\" or \"%6$s\""
+msgstr "Яке аз намудҳои намоишро интихоб кунед: \"%1$s\", \"%2$s\", \"%3$s\", \"%4$s\", \"%5$s\" ё \"%6$s\""
+
+#: serbian-transliteration.php:172
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Шумо барои дастрасӣ ба ин саҳифа иҷозати кофӣ надоред."
+
+#: serbian-transliteration.php:195
+msgid "Security check failed. Please try again."
+msgstr "Санҷиши амният ноком шуд. Лутфан бори дигар кӯшиш кунед."
+
+#: serbian-transliteration.php:224
+msgid "Transliterator - Network Settings"
+msgstr "Transliterator - Танзимоти шабака"
+
+#: serbian-transliteration.php:231
+msgid "Select sites where the plugin should run when it is network-activated."
+msgstr "Сайтҳоеро интихоб кунед, ки плагин ҳангоми фаъол кардани шабака бояд кор кунад."
+
+#: serbian-transliteration.php:238
+msgid "Domain"
+msgstr "Домен"
+
+#: serbian-transliteration.php:239
+msgid "Path"
+msgstr "Роҳ"
+
+#: serbian-transliteration.php:254
+#, php-format
+msgid "Site #%d"
+msgstr "Сайти №%d"
+
+#: serbian-transliteration.php:261
+#, php-format
+msgid "Enable Transliterator on site ID %d"
+msgstr "Фаъол кардани Transliterator дар ID сайт %d"
+
+#: serbian-transliteration.php:280
+msgid "No sites found."
+msgstr "Ягон сайт ёфт нашуд."
+
+#: serbian-transliteration.php:289
+msgid "Save changes"
+msgstr "Тағиротро захира кунед"
+
+#. Plugin Name of the plugin/theme
+msgid "Transliterator – Multilingual and Multi-script Text Conversion"
+msgstr "Transliterator - Табдилдиҳии матнҳои бисёрзабона ва бисёрскрипт"
+
+#. Description of the plugin/theme
+msgid ""
+"Universal WordPress transliteration for multilingual and non-Latin URLs, "
+"permalinks, media, search and full site content into SEO-friendly readable "
+"text."
+msgstr "Транслитератсияи универсалии WordPress барои URL-ҳои бисёрзабона ва ғайри лотинӣ, истинодҳои доимӣ, медиа, ҷустуҷӯ ва мундариҷаи пурраи сайт ба матни барои хондан мувофиқ SEO."
+
+#: classes/settings-sidebars.php:58
+msgid "Developers"
+msgstr "Таҳиягарон"
+
+#: classes/settings-sidebars.php:70
+msgid "Contributors"
+msgstr "Саҳмгузорон"
+
+#: classes/settings/page-debug.php:30
+msgid "Current rstr_script cookie"
+msgstr "Кукии ҷорӣ rstr_script"
+
+#: classes/settings/page-debug.php:34
+msgid "Resolved frontend script"
+msgstr "Скрипти интерфейси ҳалшуда"
+
+#: classes/settings/page-debug.php:38
+msgid "Configured transliteration direction"
+msgstr "Самти транслитератсияи танзимшуда"
+
+#: classes/settings/page-debug.php:42
+msgid "Transliteration currently disabled"
+msgstr "Транслитератсия айни замон ғайрифаъол аст"
+
+#: classes/settings/page-debug.php:46
+msgid "Current request detected as editor"
+msgstr "Дархости ҷорӣ ҳамчун муҳаррир муайян карда шуд"
+
+#: classes/settings/page-debug.php:50
+msgid "Detected editor type"
+msgstr "Навъи муҳаррири ошкоршуда"
+
+#: classes/settings/page-debug.php:54
+msgid "Current REST request"
+msgstr "Дархости REST ҷорӣ"
+
+#: classes/settings/page-debug.php:58
+msgid "Current AJAX request"
+msgstr "Дархости ҷорӣ AJAX"
+
+#: functions.php:98
+msgid "This function is deprecated and will be removed. Replace it with the `get_script()` function"
+msgstr "Ин функсия бекор карда шудааст ва хориҷ карда мешавад. Онро бо функсияи `get_script()` иваз кунед"
+
+#: classes/settings-sidebars.php:96
+msgid "Discover a few other free WordPress plugins you may find useful."
+msgstr "Якчанд плагинҳои ройгони WordPress-ро, ки шумо метавонед муфид ёбед, кашф кунед."
+
+#: classes/site-health.php:43 classes/site-health.php:89
+msgid "Transliterator requires PHP mbstring"
+msgstr "Transliterator талаб мекунад PHP mbstring"
+
+#: classes/site-health.php:53 classes/site-health.php:128
+msgid "Transliterator cannot start the selected mode"
+msgstr "Transliterator ҳолати интихобшударо оғоз карда наметавонад"
+
+#: classes/site-health.php:72 classes/site-health.php:158
+msgid "Transliterator cannot load the selected language map"
+msgstr "Transliterator харитаи забони интихобшударо бор карда наметавонад"
+
+#: classes/site-health.php:90
+msgid "Required multibyte string functions are unavailable. Transliteration can fail when processing Unicode text."
+msgstr "Функсияҳои сатри бисёрбайтаи зарурӣ дастнорасанд. Ҳангоми коркарди матн Unicode транслитератсия метавонад ноком шавад."
+
+#: classes/site-health.php:91
+msgid "Ask your hosting provider to enable the PHP mbstring extension for this website."
+msgstr "Аз провайдери хостинги худ пурсед, ки тамдиди PHP mbstring-ро барои ин вебсайт фаъол созад."
+
+#: classes/site-health.php:106
+msgid "Phantom Mode is selected, but the PHP DOM extension is unavailable. This mode cannot initialize correctly."
+msgstr "Ҳолати Phantom интихоб шудааст, аммо тамдиди PHP DOM дастнорас аст. Ин режим наметавонад дуруст оғоз кунад."
+
+#: classes/site-health.php:109
+msgid "WooCommerce-only Mode is selected, but Transliterator does not detect WooCommerce as active. This mode is unavailable."
+msgstr "WooCommerce-танҳо Ҳолати интихоб шудааст, аммо Transliterator WooCommerce-ро фаъол муайян намекунад. Ин режим дастнорас аст."
+
+#. translators: %s: transliteration mode identifier.
+#: classes/site-health.php:114
+#, php-format
+msgid "The selected transliteration mode \"%s\" is not available. Transliteration may not initialize correctly."
+msgstr "Ҳолати транслитератсияи интихобшудаи \"%s\" дастрас нест. Транслитератсия метавонад дуруст оғоз нашавад."
+
+#: classes/site-health.php:123
+msgid "Review Transliterator settings and choose an available mode"
+msgstr "Танзимоти Transliterator-ро аз назар гузаронед ва ҳолати дастрасро интихоб кунед"
+
+#. translators: %s: language scheme identifier.
+#: classes/site-health.php:146
+#, php-format
+msgid "The configured language map \"%s\" cannot be loaded. Transliteration for this language will not work correctly."
+msgstr "Харитаи забони танзимшудаи \"%s\" бор карда намешавад. Транслитератсия барои ин забон дуруст кор намекунад."
+
+#: classes/site-health.php:153
+msgid "Select an available language map or restore the missing map file"
+msgstr "Харитаи забони дастрасро интихоб кунед ё файли харитаи гумшударо барқарор кунед"
+
+#: classes/site-health.php:197
+msgid "For complex configuration or compatibility problems, professional assistance is available from"
+msgstr "Барои конфигуратсияи мураккаб ё мушкилоти мутобиқат, кӯмаки касбӣ аз он дастрас аст"
