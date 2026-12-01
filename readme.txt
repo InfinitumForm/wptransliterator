@@ -4,7 +4,7 @@ Tags: cyrillic, latin, transliteration, latinisation, cyr2lat
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.5.19
+Stable tag: 2.5.20
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,11 @@ Make your multilingual content readable, searchable, and SEO-friendly - **Transl
 9. Automated test
 
 == Changelog ==
+
+= 2.5.20 =
+* Security: Fixed a stored XSS vulnerability in the rstr_img shortcode (CVE-2026-141270).
+* Improved shortcode attribute validation, sanitization, and output escaping.
+* Hardened rstr_link and rstr_img shortcode security.
 
 = 2.5.19 =
 * Improved and completed translations for all 19 supported languages.
@@ -212,28 +217,10 @@ Make your multilingual content readable, searchable, and SEO-friendly - **Transl
 
 == Upgrade Notice ==
 
-= 2.5.19 =
-* Improved and completed translations for all 19 supported languages.
-* Added the [rstr_link] shortcode for script-specific URLs and document links.
-* Updated shortcode documentation.
-
-= 2.5.18 =
-* Fixed incorrect Serbian Latin-to-Cyrillic conversion of the "dz" letter combination.
-* Removed non-Serbian character mappings from the Serbian language scheme.
-* Fixed uppercase digraph transliteration in the Montenegrin language scheme.
-
-= 2.5.17 =
-* Security: Fixed a stored cross-site scripting vulnerability (CVE-2026-136937).
-
-= 2.5.16 =
-* Fixed XSS vulnerability and improved HTML processing security and stability.
-
-= 2.5.15 =
-* Fixed Astra theme compatibility issues across all transliteration modes.
-
-= 2.5.14 =
-* Security: Fixed potential SQL injection in permalink sanitization.
-* Security: Improved post slug sanitization and validation.
+= 2.5.20 =
+* Security: Fixed a stored XSS vulnerability in the rstr_img shortcode (CVE-2026-141270).
+* Improved shortcode attribute validation, sanitization, and output escaping.
+* Hardened rstr_link and rstr_img shortcode security.
 
 == Frequently Asked Questions ==
 

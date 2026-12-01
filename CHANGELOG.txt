@@ -1,3 +1,8 @@
+= 2.5.20 =
+* Security: Fixed a stored XSS vulnerability in the rstr_img shortcode (CVE-2026-141270).
+* Improved shortcode attribute validation, sanitization, and output escaping.
+* Hardened rstr_link and rstr_img shortcode security.
+
 = 2.5.19 =
 * Improved and completed translations for all 19 supported languages.
 * Added the [rstr_link] shortcode for script-specific URLs and document links.

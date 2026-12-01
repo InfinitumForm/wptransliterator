@@ -205,9 +205,21 @@ class Transliteration_Shortcodes extends Transliteration
 			'lat'  => '',
 			'text' => '',
 		], $attr, 'rstr_link');
+		
+		// Reject unexpected attribute value types.
+		foreach ($attr as $value) {
+			if (!is_string($value)) {
+				return '';
+			}
+		}
 
 		$script = Transliteration_Utilities::get_current_script();
-		$url    = trim((string) ($attr[$script] ?? ''));
+
+		if (!in_array($script, ['cyr', 'lat'], true)) {
+			return '';
+		}
+
+		$url = trim($attr[$script]);
 
 		// Accept HTML-escaped ampersands from editor content.
 		$url = html_entity_decode($url, ENT_QUOTES | ENT_HTML5, 'UTF-8');
@@ -377,48 +389,210 @@ class Transliteration_Shortcodes extends Transliteration
 		);
 	}
 
-    /*
-     * Image shortcode
-     */
-    public function img($attr = [], $content = '', $shortcode_tag = ''): string
-    {
-        $attr = (object) shortcode_atts([
-            'cyr'             => '',
-            'cyr_title'       => '',
-            'cyr_caption'     => '',
-            'lat'             => '',
-            'lat_title'       => '',
-            'lat_caption'     => '',
-            'default'         => '',
-            'default_title'   => '',
-            'default_caption' => '',
-            'img_attributes'  => '',
-        ], $attr);
+    /**
+	 * Render an image based on the visitor's active script.
+	 *
+	 * @param array  $attr          Shortcode attributes.
+	 * @param string $content       Shortcode content.
+	 * @param string $shortcode_tag Shortcode tag.
+	 * @return string Sanitized image or figure HTML.
+	 */
+	public function img($attr = [], $content = '', $shortcode_tag = ''): string
+	{
+		$attr = is_array($attr) ? $attr : [];
 
-        switch (Transliteration_Utilities::get_current_script()) {
-            case 'lat':
-                if ($attr->lat_caption) {
-                    return sprintf('<figure><img src="%1$s" alt="%2$s" %4$s/><figcaption>%3$s</figcaption></figure>', esc_attr($attr->lat), esc_attr($attr->lat_title), wp_kses_post($attr->lat_caption), wp_kses_post($attr->img_attributes));
-                }
-                return sprintf('<img src="%1$s" alt="%2$s" %3$s/>', esc_attr($attr->lat), esc_attr($attr->lat_title), wp_kses_post($attr->img_attributes));
+		$attr = (object) shortcode_atts([
+			'cyr'             => '',
+			'cyr_title'       => '',
+			'cyr_caption'     => '',
+			'lat'             => '',
+			'lat_title'       => '',
+			'lat_caption'     => '',
+			'default'         => '',
+			'default_title'   => '',
+			'default_caption' => '',
+			'img_attributes'  => '',
+		], $attr);
+		
+		// Reject unexpected attribute value types.
+		foreach ($attr as $value) {
+			if (!is_string($value)) {
+				return '';
+			}
+		}
 
-                break;
+		// Select image properties based on the active script.
+		switch (Transliteration_Utilities::get_current_script()) {
+			case 'lat':
+				$src     = $attr->lat;
+				$title   = $attr->lat_title;
+				$caption = $attr->lat_caption;
+				break;
 
-            case 'cyr':
-                if ($attr->cyr_caption) {
-                    return sprintf('<figure><img src="%1$s" alt="%2$s" %4$s/><figcaption>%3$s</figcaption></figure>', esc_attr($attr->cyr), esc_attr($attr->cyr_title), wp_kses_post($attr->cyr_caption), wp_kses_post($attr->img_attributes));
-                }
-                return sprintf('<img src="%1$s" alt="%2$s" %3$s/>', esc_attr($attr->cyr), esc_attr($attr->cyr_title), wp_kses_post($attr->img_attributes));
+			case 'cyr':
+				$src     = $attr->cyr;
+				$title   = $attr->cyr_title;
+				$caption = $attr->cyr_caption;
+				break;
 
-                break;
+			default:
+				$src     = $attr->default;
+				$title   = $attr->default_title;
+				$caption = $attr->default_caption;
+				break;
+		}
 
-            default:
-                if ($attr->default_caption) {
-                    return sprintf('<figure><img src="%1$s" alt="%2$s" %4$s/><figcaption>%3$s</figcaption></figure>', esc_attr($attr->default), esc_attr($attr->default_title), wp_kses_post($attr->default_caption), wp_kses_post($attr->img_attributes));
-                }
-                return sprintf('<img src="%1$s" alt="%2$s" %3$s/>', esc_attr($attr->default), esc_attr($attr->default_title), wp_kses_post($attr->img_attributes));
+		// Explicitly allowed additional image attributes.
+		$allowed_attributes = [
+			'id',
+			'class',
+			'title',
+			'width',
+			'height',
+			'loading',
+			'decoding',
+			'fetchpriority',
+			'crossorigin',
+			'referrerpolicy',
+			'role',
+			'tabindex',
+			'lang',
+			'dir',
+			'style',
+		];
 
-                break;
-        }
-    }
+		$html_attributes = [];
+
+		// Parse custom attributes instead of rendering raw HTML fragments.
+		if (is_string($attr->img_attributes) && $attr->img_attributes !== '') {
+			$parsed_attributes = wp_kses_hair(
+				$attr->img_attributes,
+				['http', 'https']
+			);
+
+			foreach ($parsed_attributes as $attribute) {
+				if (
+					!isset($attribute['name'], $attribute['value']) ||
+					!is_string($attribute['name']) ||
+					!is_scalar($attribute['value'])
+				) {
+					continue;
+				}
+
+				$name  = strtolower($attribute['name']);
+				$value = (string) $attribute['value'];
+
+				// Allow only explicitly supported attributes and valid
+				// custom data-* or aria-* attributes.
+				if (
+					!in_array($name, $allowed_attributes, true) &&
+					!preg_match('/^(?:data|aria)-[a-z0-9][a-z0-9_-]*$/D', $name)
+				) {
+					continue;
+				}
+
+				// Validate attributes with restricted values.
+				switch ($name) {
+					case 'width':
+					case 'height':
+						if (!preg_match('/^[0-9]+$/D', $value)) {
+							continue 2;
+						}
+						break;
+
+					case 'loading':
+						if (!in_array($value, ['lazy', 'eager'], true)) {
+							continue 2;
+						}
+						break;
+
+					case 'decoding':
+						if (!in_array($value, ['async', 'sync', 'auto'], true)) {
+							continue 2;
+						}
+						break;
+
+					case 'fetchpriority':
+						if (!in_array($value, ['high', 'low', 'auto'], true)) {
+							continue 2;
+						}
+						break;
+
+					case 'crossorigin':
+						if (!in_array($value, ['', 'anonymous', 'use-credentials'], true)) {
+							continue 2;
+						}
+						break;
+
+					case 'dir':
+						if (!in_array($value, ['ltr', 'rtl', 'auto'], true)) {
+							continue 2;
+						}
+						break;
+
+					case 'tabindex':
+						if (!preg_match('/^-?[0-9]+$/D', $value)) {
+							continue 2;
+						}
+						break;
+
+					case 'referrerpolicy':
+						if (!in_array($value, [
+							'no-referrer',
+							'no-referrer-when-downgrade',
+							'origin',
+							'origin-when-cross-origin',
+							'same-origin',
+							'strict-origin',
+							'strict-origin-when-cross-origin',
+							'unsafe-url',
+						], true)) {
+							continue 2;
+						}
+						break;
+
+					case 'style':
+						// Sanitize inline CSS using WordPress core.
+						$value = safecss_filter_attr($value);
+
+						if ($value === '') {
+							continue 2;
+						}
+						break;
+				}
+
+				$html_attributes[$name] = $value;
+			}
+		}
+
+		// Escape each additional attribute independently.
+		$attributes = '';
+
+		foreach ($html_attributes as $name => $value) {
+			$attributes .= sprintf(
+				' %s="%s"',
+				esc_attr($name),
+				esc_attr($value)
+			);
+		}
+
+		// Generate the image using context-appropriate escaping.
+		$image = sprintf(
+			'<img src="%1$s" alt="%2$s"%3$s/>',
+			esc_url($src, ['http', 'https']),
+			esc_attr($title),
+			$attributes
+		);
+
+		// Preserve the existing figure and caption functionality.
+		if ($caption) {
+			return sprintf(
+				'<figure>%1$s<figcaption>%2$s</figcaption></figure>',
+				$image,
+				wp_kses_post($caption)
+			);
+		}
+
+		return $image;
+	}
 }
