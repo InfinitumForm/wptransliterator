@@ -181,15 +181,7 @@ class Transliteration_Plugin_Woocommerce extends Transliteration
      */
     public function html($content)
     {
-        if (!is_string($content) || $content === '') {
-            return $content;
-        }
-
-        if (stripos($content, '<') === false) {
-            return $this->text($content);
-        }
-
-        return Transliteration_Controller::get()->transliterate_html($content);
+        return Transliteration_Controller::get()->transliterate_html_fragment($content);
     }
 
     /**

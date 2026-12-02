@@ -59,8 +59,6 @@ class Transliteration_Mode_Phantom extends Transliteration
 			'document_title_parts'           => 'array_content',
 			'bloginfo'                       => 'no_html_content',
 			'get_bloginfo'                   => 'no_html_content',
-			'language_attributes'            => 'transliterate_html',
-			'the_generator'                  => 'transliterate_html',
 
 			// WooCommerce titles and common labels.
 			
@@ -271,11 +269,18 @@ class Transliteration_Mode_Phantom extends Transliteration
 			return $buffer;
 		}
 
-		if ($this->has_non_html_content_type() || !$this->looks_like_html_output($buffer)) {
+		if ($this->has_non_html_content_type()) {
 			return $buffer;
 		}
 
-		return Transliteration_Controller::get()->transliterate_html($buffer);
+		$kind = $this->html_output_kind($buffer);
+		if ($kind === null) {
+			return $buffer;
+		}
+
+		$controller = Transliteration_Controller::get();
+
+		return $kind === 'document' ? $controller->transliterate_html($buffer) : $controller->transliterate_html_fragment($buffer);
 	}
 
     /**
@@ -405,27 +410,25 @@ class Transliteration_Mode_Phantom extends Transliteration
 	}
 
     /**
-     * Check whether buffer looks like HTML or visible text output.
+     * Identify complete HTML documents and fragments in buffered output.
      *
      * @param string $buffer Buffered output.
      *
-     * @return bool
+     * @return string|null
      */
-	private function looks_like_html_output(string $buffer): bool
+	private function html_output_kind(string $buffer): ?string
 	{
 		$content = ltrim($buffer);
-
 		if (strncmp($content, "\xEF\xBB\xBF", 3) === 0) {
 			$content = ltrim(substr($content, 3));
 		}
 
-		if ($content === '' || stripos($content, '<?xml') === 0) {
-			return false;
+		$pattern = '~^(?:<!--.*?-->\s*)*(?:(?<document><!doctype\s+html(?:\s|>)|<(?:html|head|body)(?:\s|>))'
+			. '|<(?:main|section|article|div|span|p|h[1-6]|header|footer|nav|aside|form|table|ul|ol|picture|figure)(?:\s|>))~is';
+		if (preg_match($pattern, $content, $matches) !== 1) {
+			return null;
 		}
 
-		return preg_match(
-			'~^(?:<!--.*?-->\s*)*(?:<!doctype\s+html(?:\s|>)|<(?:html|head|body|main|section|article|div|span|p|h[1-6]|header|footer|nav|aside|form|table|ul|ol|picture|figure)(?:\s|>))~is',
-			$content
-		) === 1;
+		return empty($matches['document']) ? 'fragment' : 'document';
 	}
 }

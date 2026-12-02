@@ -811,7 +811,203 @@ final class Transliteration_Controller extends Transliteration
         return $result ?: $content;
     }
 
-    /**
+	/**
+	 * Transliterate visible text in a fragment in its original HTML context.
+	 *
+	 * @param mixed $html Input fragment.
+	 * @return mixed
+	 */
+	public function transliterate_html_fragment($html)
+	{
+		if (!is_string($html) || $html === '') {
+			return $html;
+		}
+
+		$skipTags = $this->dom_skip_tags();
+		$voidTags = ['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'param', 'source', 'track', 'wbr'];
+		$rawTags = ['script', 'style', 'textarea', 'title', 'iframe', 'xmp', 'noembed', 'noframes', 'noscript'];
+		$space = '[ \t\n\f\r]';
+		$name = '[a-z][^\x00 \t\n\f\r/<>]*+';
+		$attribute = $space . '++(?<name>[^\x00 \t\n\f\r"\'<>/=]++)(?:' . $space . '*+=' . $space
+			. '*+(?<value>"[^"]*+"|\'[^\']*+\'|[^ \t\n\f\r"\'<>=' . "\x60" . ']++))?';
+		$token = '~\G(?:'
+			. '<!--(?:>|->|[\s\S]*?--!?>)|<!\[CDATA\[[\s\S]*?\]\]>|<(?:[!?])(?!\x2d\x2d)[^>]*+>'
+			. '|</(?<end>' . $name . ')' . $space . '*+>'
+			. '|<(?<start>' . $name . ')(?<attrs>(?:' . $attribute . ')*+)' . $space . '*+(?<slash>/)?>'
+			. '|(?<text>[^<]++|<(?![a-z!?/]))'
+			. ')~i';
+
+		$protected = $this->dom_protected_ranges($html);
+		if ($protected === null) {
+			return $html;
+		}
+
+		$stack = [];
+		$skip = false;
+		$foreign = false;
+		$raw = null;
+		$output = '';
+		$length = strlen($html);
+		for ($offset = 0; $offset < $length;) {
+			if ($raw !== null) {
+				// An HTML raw-text element ends only at its own closing tag.
+				if (!preg_match('~</' . $raw . '(?=[ \t\n\f\r/>])~i', $html, $close, PREG_OFFSET_CAPTURE, $offset)) {
+					return $output . substr($html, $offset);
+				}
+				$end = $close[0][1];
+				$body = substr($html, $offset, $end - $offset);
+				// Script comments can put the HTML tokenizer in the double-escaped state.
+				if ($raw === 'script' && preg_match('~<!--[\s\S]*<script(?=[ \t\n\f\r/>])~i', $body)) {
+					return $html;
+				}
+				$output .= $body;
+				$offset = $end;
+				$raw = null;
+			}
+
+			if (!preg_match($token, $html, $match, PREG_UNMATCHED_AS_NULL, $offset)) {
+				// An incomplete or ambiguous tag may change the context of subsequent text.
+				return $html;
+			}
+
+			$markup = $match[0];
+			$end = $offset + strlen($markup);
+			if ($match['end'] !== null) {
+				$parent = end($stack);
+				if ($parent === false || $parent[0] !== strtolower($match['end'])) {
+					return $html;
+				}
+				[, $skip, $foreign] = array_pop($stack);
+			} elseif ($match['start'] !== null) {
+				$tag = strtolower($match['start']);
+				if ($tag === 'plaintext') {
+					return $output . substr($html, $offset);
+				}
+				$isForeign = $foreign || $tag === 'svg' || $tag === 'math';
+				if (!in_array($tag, $voidTags, true) && !($isForeign && $match['slash'] !== null)) {
+					$stack[] = [$tag, $skip, $foreign];
+					$foreign = $isForeign;
+					$raw = in_array($tag, $rawTags, true) ? $tag : null;
+					$skip = $skip || $foreign || $raw !== null || in_array($tag, $skipTags, true)
+						|| $this->fragment_has_skip_attribute($match['attrs'], $attribute);
+				}
+			} elseif ($match['text'] === '<' && !$skip) {
+				$markup = '&lt;';
+			} elseif ($match['text'] !== null && !$skip) {
+				$markup = '';
+				$position = $offset;
+				while (key($protected) !== null && key($protected) < $end) {
+					$start = key($protected);
+					$protectedEnd = current($protected);
+					if ($protectedEnd > $position) {
+						if ($start > $position) {
+							$markup .= $this->transliterate_fragment_text(substr($html, $position, $start - $position));
+							$position = $start;
+						}
+						$boundary = min($end, $protectedEnd);
+						$markup .= substr($html, $position, $boundary - $position);
+						$position = $boundary;
+					}
+					if ($protectedEnd > $end) {
+						break;
+					}
+					next($protected);
+				}
+				$markup .= $this->transliterate_fragment_text(substr($html, $position, $end - $position));
+			}
+			$output .= $markup;
+			$offset = $end;
+		}
+
+		return $output;
+	}
+
+	/**
+	 * Read exclusion attributes without changing their original spelling or quoting.
+	 *
+	 * @param string $attributes The original attribute list.
+	 * @param string $pattern Attribute token pattern.
+	 * @return bool
+	 */
+	private function fragment_has_skip_attribute(string $attributes, string $pattern): bool
+	{
+		preg_match_all('~' . $pattern . '~i', $attributes, $matches, PREG_SET_ORDER);
+		$seen = [];
+		foreach ($matches as $match) {
+			$name = strtolower($match['name']);
+			if (isset($seen[$name])) {
+				continue;
+			}
+			$seen[$name] = true;
+			$value = $match['value'] ?? '';
+			if ($value !== '' && ($value[0] === '"' || $value[0] === "'")) {
+				$value = substr($value, 1, -1);
+			}
+			$value = preg_replace('/&#(x[0-9a-f]++|[0-9]++);?/i', '&#$1;', $value) ?? $value;
+			$value = html_entity_decode($value, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+			if ($name === 'data-rstr-skip' || ($name === 'contenteditable' && $value === 'true')
+				|| ($name === 'class' && preg_match('~(?:^|[ \t\n\r\f])rstr-skip(?:[ \t\n\r\f]|$)~', $value))) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	/**
+	 * Update text only, keeping existing entities and edge whitespace intact.
+	 *
+	 * @param string $text A text token in the fragment.
+	 * @return string
+	 */
+	private function transliterate_fragment_text(string $text): string
+	{
+		$result = preg_replace_callback(
+			'~&(?:\#[0-9]++|\#[xX][0-9a-fA-F]++|[a-zA-Z][a-zA-Z0-9]*+);?|[^&]++~',
+			function (array $parts): string {
+				$value = $parts[0];
+				if ($value[0] === '&') {
+					$decoded = html_entity_decode($value, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+					if (!preg_match('~^\p{L}[\p{L}\p{M}]*$~uD', $decoded)) {
+						return $value;
+					}
+				} else {
+					$decoded = $value;
+				}
+
+				$converted = $this->transliterate_html_text($decoded);
+				return $converted === $decoded ? $value : htmlspecialchars($converted, ENT_NOQUOTES | ENT_SUBSTITUTE | ENT_HTML5, 'UTF-8');
+			},
+			$text
+		);
+
+		return $result ?? $text;
+	}
+
+	/**
+	 * Preserve surrounding whitespace when the language map trims its input.
+	 *
+	 * @param string $text Visible text.
+	 * @return string
+	 */
+	private function transliterate_html_text(string $text): string
+	{
+		$whitespace = " \t\n\r\f\v";
+		$bom = strncmp($text, "\xEF\xBB\xBF", 3) === 0 ? 3 : 0;
+		$leading = $bom + strspn($text, $whitespace, $bom);
+		$trimmed = rtrim(substr($text, $leading), $whitespace);
+		if ($trimmed === '') {
+			return $text;
+		}
+
+		$converted = $this->transliterate($trimmed, 'auto', false);
+		if (!is_string($converted) || $converted === $trimmed) {
+			return $text;
+		}
+
+		return substr($text, 0, $leading) . $converted . substr($text, $leading + strlen($trimmed));
+	}
+
+	/**
 	 * Transliterate full HTML output using DOM, while protecting fragile blocks
 	 * and inline transliteration tags from DOMDocument rewriting.
 	 *
@@ -829,78 +1025,74 @@ final class Transliteration_Controller extends Transliteration
 			return $html;
 		}
 
-		$placeholders = [];
-
-		$tokenPrefix = '<!--~' . (string) time() . (string) random_int(100000, 999999) . '~';
-		$tokenSuffix = '~-->';
-
-		$protectPatterns = apply_filters('transliteration_dom_protect_blocks', [
-			// Protect inline transliteration tags before global DOM transliteration.
-			'~\{cyr_to_lat\}[^<>"\']*?\{/cyr_to_lat\}~is',
-			'~\{lat_to_cyr\}[^<>"\']*?\{/lat_to_cyr\}~is',
-			'~\{rstr_skip\}[^<>"\']*?\{/rstr_skip\}~is',
-
-			// Protect fragile HTML blocks.
-			'~<script\b[^>]*>.*?</script>~is',
-			'~<style\b[^>]*>.*?</style>~is',
-			'~<noscript\b[^>]*>.*?</noscript>~is',
-			'~<svg\b[^>]*>.*?</svg>~is',
-			'~<template\b[^>]*>.*?</template>~is',
-
-			// Protect head-only tags.
-			'~<link\b[^>]*>~is',
-			'~<meta\b[^>]*>~is',
-		]);
-
-		foreach ($protectPatterns as $pattern) {
-			if (!is_string($pattern) || $pattern === '') {
-				continue;
-			}
-
-			$html = preg_replace_callback($pattern, static function ($matches) use (&$placeholders, $tokenPrefix, $tokenSuffix): string {
-				$key = $tokenPrefix . (string) count($placeholders) . $tokenSuffix;
-				$placeholders[$key] = $matches[0];
-
-				return $key;
-			}, $html);
+		$protected = $this->dom_protected_ranges($html);
+		if ($protected === null) {
+			return $html;
 		}
+
+		do {
+			$nonce = bin2hex(random_bytes(16));
+		} while (strpos($html, $nonce) !== false);
+
+		$placeholders = [];
+		$masked = '';
+		$bom = strncmp($html, "\xEF\xBB\xBF", 3) === 0 ? 3 : 0;
+		$position = $bom;
+		foreach ($protected as $start => $end) {
+			if ($start < $bom) {
+				return $html;
+			}
+			$key = '~' . $nonce . '~' . count($placeholders) . '~';
+			$placeholders[$key] = substr($html, $start, $end - $start);
+			$masked .= substr($html, $position, $start - $position) . '<!--' . $key . '-->';
+			$position = $end;
+		}
+		$masked .= substr($html, $position);
 
 		$dom = new DOMDocument('1.0', 'UTF-8');
 
+		$encoding = 'encoding="UTF-8" rstr="' . $nonce . '"';
 		$previous = libxml_use_internal_errors(true);
-
-		$wrapped = '<?xml encoding="UTF-8">' . $html;
-
-		if (!$dom->loadHTML($wrapped, LIBXML_HTML_NODEFDTD)) {
+		try {
+			$loaded = $dom->loadHTML('<?xml ' . $encoding . '>' . $masked, LIBXML_HTML_NODEFDTD | LIBXML_NONET);
+		} finally {
 			libxml_clear_errors();
 			libxml_use_internal_errors($previous);
+		}
 
-			return strtr($html, $placeholders);
+		if (!$loaded) {
+			return $html;
+		}
+
+		// libxml may place the DOCTYPE ahead of the injected node.
+		$node = $dom->firstChild;
+		if ($node instanceof DOMDocumentType) {
+			$node = $node->nextSibling;
+		}
+		if ($node instanceof DOMProcessingInstruction && $node->target === 'xml' && $node->data === $encoding) {
+			$dom->removeChild($node);
 		}
 
 		$dom->encoding = 'UTF-8';
-
-		libxml_clear_errors();
-		libxml_use_internal_errors($previous);
-
 		$xpath = new DOMXPath($dom);
 
-		$skipTags = apply_filters('transliteration_html_avoid_tags', [
-			'script',
-			'style',
-			'noscript',
-			'textarea',
-			'input',
-			'select',
-			'option',
-			'code',
-			'pre',
-			'svg',
-			'template',
-			'head',
-			'meta',
-			'link',
-		], 'dom');
+		// Only restore protected markup through actual comment nodes. A match inside
+		// an attribute or raw-text element cannot safely be restored after parsing.
+		$restore = [];
+		if ($placeholders !== []) {
+			foreach ($xpath->query('//comment()') as $comment) {
+				$key = $comment->data;
+				if (isset($placeholders[$key])) {
+					$restore['<!--' . $key . '-->'] = $placeholders[$key];
+					unset($placeholders[$key]);
+				}
+			}
+			if ($placeholders !== []) {
+				return $html;
+			}
+		}
+
+		$skipTags = $this->dom_skip_tags();
 
 		$ancestorGuards = [];
 
@@ -934,15 +1126,106 @@ final class Transliteration_Controller extends Transliteration
 			}
 		}
 
-		$output = (string) $dom->saveHTML();
-
-		if ($placeholders !== []) {
-			$output = strtr($output, $placeholders);
+		$output = $dom->saveHTML();
+		if ($output === false) {
+			return $html;
 		}
-		
-		$output = $this->cleanup_placeholders($output);
 
-		return $output;
+		return substr($html, 0, $bom) . strtr($output, $restore);
+	}
+
+	/**
+	 * Collect non-overlapping protected byte ranges against the original HTML.
+	 *
+	 * @param string $html Original HTML.
+	 * @return array|null Protected range starts and ends, or null on a pattern error.
+	 */
+	private function dom_protected_ranges(string $html): ?array
+	{
+		$protected = [];
+		foreach ($this->dom_protect_patterns() as $pattern) {
+			if (!is_string($pattern) || $pattern === '') {
+				continue;
+			}
+			if (preg_match_all($pattern, $html, $matches, PREG_OFFSET_CAPTURE) === false) {
+				return null;
+			}
+			foreach ($matches[0] as [$value, $offset]) {
+				$protected[$offset] = max($protected[$offset] ?? $offset, $offset + strlen($value));
+			}
+		}
+		ksort($protected, SORT_NUMERIC);
+		$ranges = [];
+		$previousStart = null;
+		foreach ($protected as $start => $end) {
+			if ($end === $start) {
+				continue;
+			}
+			if ($previousStart !== null && $start < $ranges[$previousStart]) {
+				$ranges[$previousStart] = max($ranges[$previousStart], $end);
+				continue;
+			}
+			$ranges[$start] = $end;
+			$previousStart = $start;
+		}
+
+		return $ranges;
+	}
+
+	private function dom_protect_patterns(): array
+	{
+		$tagEnd = '(?=[ \t\n\f\r/>])';
+		$attributes = '(?:"[^"]*+"|\'[^\']*+\'|[^"\'<>/]++|/(?!>))*+';
+		$raw = '<(?<raw>script|style|textarea|title|xmp|iframe|noembed|noframes|noscript)' . $tagEnd
+			. $attributes . '/?>.*?</\k<raw>[ \t\n\f\r]*+>';
+		// Balance nested SVG and template elements without matching tag names in quoted or raw text.
+		$nestedBlock = static function (string $tag, bool $selfClosing) use ($tagEnd, $attributes, $raw): string {
+			$body = '(?:(?&block)|<!--(?:>|->|.*?--!?>)|<!\[CDATA\[.*?\]\]>|' . $raw
+				. '|<(?!/?' . $tag . $tagEnd . ')/?[a-z][a-z0-9_.:-]*+' . $attributes . '/?>'
+				. '|[^<]++|<(?!/?' . $tag . $tagEnd . '))*+';
+			$element = $body . '</' . $tag . '[ \t\n\f\r]*+>';
+			$tail = $selfClosing ? '(?:/>|>' . $element . ')' : '/?>' . $element;
+
+			return '~(?<block><' . $tag . $tagEnd . $attributes . $tail . ')~is';
+		};
+
+		return apply_filters('transliteration_dom_protect_blocks', [
+			// Protect inline transliteration tags before global DOM transliteration.
+			'~\{cyr_to_lat\}[^<>"\']*?\{/cyr_to_lat\}~is',
+			'~\{lat_to_cyr\}[^<>"\']*?\{/lat_to_cyr\}~is',
+			'~\{rstr_skip\}[^<>"\']*?\{/rstr_skip\}~is',
+
+			// Protect fragile HTML blocks.
+			'~<script\b[^>]*>.*?</script>~is',
+			'~<style\b[^>]*>.*?</style>~is',
+			'~<noscript\b[^>]*>.*?</noscript>~is',
+			$nestedBlock('svg', true),
+			$nestedBlock('template', false),
+
+			// Protect head-only tags.
+			'~<link\b[^>]*>~is',
+			'~<meta\b[^>]*>~is',
+		]);
+	}
+
+	private function dom_skip_tags(): array
+	{
+		return apply_filters('transliteration_html_avoid_tags', [
+			'script',
+			'style',
+			'noscript',
+			'textarea',
+			'input',
+			'select',
+			'option',
+			'code',
+			'pre',
+			'svg',
+			'template',
+			'head',
+			'meta',
+			'link',
+		], 'dom');
 	}
 
     /**
