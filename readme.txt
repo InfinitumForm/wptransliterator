@@ -1,14 +1,14 @@
-﻿=== Transliterator – Multilingual and Multi-script Text Conversion ===
+﻿=== Transliterator - Cyrillic to Latin, URLs & Content ===
 Contributors: ivijanstefan, creativform, tihi, boka003, mtoptech, odisej
 Tags: cyrillic, latin, transliteration, latinisation, cyr2lat
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.5.20
+Stable tag: 2.5.21
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Universal WordPress transliteration for multilingual and non-Latin URLs, permalinks, media, search and SEO-friendly content.
+Convert WordPress content, URLs and filenames between Cyrillic and Latin. Includes script switching, multilingual search and SEO-friendly permalinks.
 
 == Description ==
 
@@ -89,6 +89,11 @@ Make your multilingual content readable, searchable, and SEO-friendly - **Transl
 9. Automated test
 
 == Changelog ==
+
+= 2.5.21 =
+* Fixed unwanted XML declarations and HTML wrappers in WooCommerce content.
+* Improved HTML fragment processing across all transliteration modes.
+* Improved Phantom mode HTML document handling.
 
 = 2.5.20 =
 * Security: Fixed a stored XSS vulnerability in the rstr_img shortcode (CVE-2026-141270).
@@ -217,6 +222,11 @@ Make your multilingual content readable, searchable, and SEO-friendly - **Transl
 
 == Upgrade Notice ==
 
+= 2.5.21 =
+* Fixed unwanted XML declarations and HTML wrappers in WooCommerce content.
+* Improved HTML fragment processing across all transliteration modes.
+* Improved Phantom mode HTML document handling.
+
 = 2.5.20 =
 * Security: Fixed a stored XSS vulnerability in the rstr_img shortcode (CVE-2026-141270).
 * Improved shortcode attribute validation, sanitization, and output escaping.
@@ -329,5 +339,3 @@ We welcome contributions from the community! If you're a developer or a user wit
 
 = Credits =
 Special thanks to all contributors and beta testers who helped in developing and refining this plugin. Your feedback and support are invaluable.
-
-8h32vlrybwjrxlfztl6wilrbfmsthlxx
