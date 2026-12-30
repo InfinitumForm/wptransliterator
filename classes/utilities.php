@@ -1178,7 +1178,7 @@ class Transliteration_Utilities
     {
         return self::cached_static('is_divi_editor', function (): bool {
             foreach ([ 'et_fb', 'et_bfb', 'app_window', 'et_tb', 'et_pb_preview' ] as $param) {
-                if (self::request_param_exists($param)) {
+                if (self::request_scalar($param) !== null) {
                     return true;
                 }
             }
@@ -1201,7 +1201,8 @@ class Transliteration_Utilities
             }
 
             $is_ajax_or_rest = self::is_ajax_request() || self::is_rest_request()
-                || strpos($path, 'admin-ajax.php') !== false
+                || basename($path) === 'admin-ajax.php'
+                || strpos($rest_route, '/') === 0
                 || strpos($path, '/wp-json/') !== false;
 
             if (!$is_ajax_or_rest) {
@@ -1215,9 +1216,10 @@ class Transliteration_Utilities
 
             $referer = self::request_server_value('HTTP_REFERER');
 
-            return strpos($referer, 'et_fb=1') !== false
-                || strpos($referer, 'et_bfb=1') !== false
-                || strpos($referer, 'page=et_theme_builder') !== false;
+            $query   = wp_parse_url($referer, PHP_URL_QUERY);
+
+            return is_string($query)
+                && preg_match('/(?:^|&)(?:et_b?fb=1|page=et_theme_builder)(?:&|$)/', $query) === 1;
         });
     }
 
@@ -1226,8 +1228,16 @@ class Transliteration_Utilities
      */
     private static function request_value(string $key): string
     {
+        return self::request_scalar($key) ?? '';
+    }
+
+    /**
+     * Distinguish a bare flag such as ?et_fb from a missing parameter.
+     */
+    private static function request_scalar(string $key): ?string
+    {
         if (!isset($_REQUEST[$key]) || !is_scalar($_REQUEST[$key])) {
-            return '';
+            return null;
         }
 
         return sanitize_text_field(wp_unslash((string) $_REQUEST[$key]));
@@ -1239,14 +1249,6 @@ class Transliteration_Utilities
     private static function request_is_truthy(string $value): bool
     {
         return in_array(strtolower($value), ['1', 'true', 'yes', 'on'], true);
-    }
-
-    /**
-     * Check whether a scalar parameter is present in the current request.
-     */
-    private static function request_param_exists(string $key): bool
-    {
-        return isset($_REQUEST[$key]) && is_scalar($_REQUEST[$key]);
     }
 
     /**
