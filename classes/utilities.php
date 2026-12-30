@@ -975,7 +975,8 @@ class Transliteration_Utilities
                 self::is_elementor_editor() ||
                 self::is_oxygen_editor() ||
                 self::is_wpbakery_editor() ||
-                self::is_avada_editor()
+                self::is_avada_editor() ||
+                self::is_divi_editor()
             ) {
                 return true;
             }
@@ -1166,6 +1167,61 @@ class Transliteration_Utilities
     }
 
     /**
+     * Check if the current request belongs to Divi Visual Builder, Theme Builder,
+     * or a Divi REST/AJAX request initiated from the builder.
+     *
+     * Query-string flags cover page and iframe navigation, while path and
+     * referer checks cover the background endpoints those builders call. Normal
+     * frontend URLs and unrelated REST/AJAX requests are left untouched.
+     */
+    public static function is_divi_editor(): bool
+    {
+        return self::cached_static('is_divi_editor', function (): bool {
+            foreach ([ 'et_fb', 'et_bfb', 'app_window', 'et_tb', 'et_pb_preview' ] as $param) {
+                if (self::request_param_exists($param)) {
+                    return true;
+                }
+            }
+
+            if (self::request_value('page') === 'et_theme_builder') {
+                return true;
+            }
+
+            $rest_route = self::request_value('rest_route');
+            if (strpos($rest_route, '/divi/') === 0) {
+                return true;
+            }
+
+            $server_uri = self::request_server_value('REQUEST_URI');
+            $path_query = explode('?', $server_uri, 2)[0];
+            $path       = strtolower($path_query);
+
+            if (strpos($path, '/wp-json/divi/') !== false) {
+                return true;
+            }
+
+            $is_ajax_or_rest = self::is_ajax_request() || self::is_rest_request()
+                || strpos($path, 'admin-ajax.php') !== false
+                || strpos($path, '/wp-json/') !== false;
+
+            if (!$is_ajax_or_rest) {
+                return false;
+            }
+
+            $action = self::request_value('action');
+            if (strpos($action, 'divi_') === 0) {
+                return true;
+            }
+
+            $referer = self::request_server_value('HTTP_REFERER');
+
+            return strpos($referer, 'et_fb=1') !== false
+                || strpos($referer, 'et_bfb=1') !== false
+                || strpos($referer, 'page=et_theme_builder') !== false;
+        });
+    }
+
+    /**
      * Return a sanitized scalar request value for editor context detection.
      */
     private static function request_value(string $key): string
@@ -1183,6 +1239,26 @@ class Transliteration_Utilities
     private static function request_is_truthy(string $value): bool
     {
         return in_array(strtolower($value), ['1', 'true', 'yes', 'on'], true);
+    }
+
+    /**
+     * Check whether a scalar parameter is present in the current request.
+     */
+    private static function request_param_exists(string $key): bool
+    {
+        return isset($_REQUEST[$key]) && is_scalar($_REQUEST[$key]);
+    }
+
+    /**
+     * Return a sanitized server header or URI value for builder context detection.
+     */
+    private static function request_server_value(string $key): string
+    {
+        if (!isset($_SERVER[$key]) || !is_string($_SERVER[$key])) {
+            return '';
+        }
+
+        return sanitize_text_field(wp_unslash($_SERVER[$key]));
     }
 
     /**
@@ -1204,6 +1280,10 @@ class Transliteration_Utilities
 
         if (self::is_avada_editor()) {
             return 'Avada Live Builder';
+        }
+
+        if (self::is_divi_editor()) {
+            return 'Divi Builder';
         }
 
         return self::is_editor() ? 'WordPress editor' : '';
